@@ -1,5 +1,13 @@
 <!-- MES | Technical Library -->
 
+<p align="center">
+  <img src="Images/GitHub-Assets/MES-Hero-Banner.svg" width="100%" alt="MES — Memar Electronic Sanat">
+</p>
+
+<p align="center">
+  <img src="Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES Section Divider">
+</p>
+
 <div dir="rtl" align="right">
 
 # کتابخانه جامع مستندات فنی MES
@@ -10,6 +18,14 @@
 
 هدف این مخزن، گردآوری، دسته‌بندی، نمایه‌سازی و نگهداری منابع فنی ارزشمند از سازندگان قطعات، شرکت‌های فناوری، مهندسان و منابع معتبر است. نسخه اصلی انگلیسی و ترجمه فارسی هر سند، در صورت موجود بودن و با رعایت حقوق ناشر، در کنار اطلاعات منبع نگهداری می‌شوند.
 
+<p align="center">
+  <img src="Images/GitHub-Assets/MES-Status-Strip.svg" width="100%" alt="MES Engineering Resources">
+</p>
+
+<p align="center">
+  <img src="Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="حوزه‌های محتوایی">
+</p>
+
 ## حوزه‌های اصلی
 
 - اپلیکیشن‌نوت‌ها و یادداشت‌های کاربردی
@@ -18,6 +34,10 @@
 - طرح‌های مرجع و مدارهای نمونه
 - مقالات تخصصی
 - ترجمه‌ها و توضیحات تکمیلی فارسی
+
+<p align="center">
+  <img src="Images/GitHub-Assets/MES-Project-Card.svg" width="100%" alt="MES Technical Library">
+</p>
 
 ## ساختار مخزن
 
@@ -29,8 +49,14 @@
 | `Reference-Designs/` | طرح‌ها و مدارهای مرجع |
 | `Articles/` | مقالات تخصصی |
 | `Translations-FA/` | ترجمه‌های فارسی |
-| `Images/GitHub-Assets/` | تصاویر و دارایی‌های گرافیکی مخزن |
+| `Images/GitHub-Assets/` | تصاویر و دارایی‌های گرافیکی MES |
 | `Index/` | فهرست و نمایه اسناد |
+
+## نمایه اسناد
+
+- [Application Notes](Index/Application-Notes.md)
+- [Technical Guides](Index/Technical-Guides.md)
+- [Persian Translations](Index/Translations.md)
 
 ## اصول ثبت هر سند
 
@@ -47,7 +73,7 @@
 
 حقوق هر سند متعلق به ناشر، سازنده یا صاحب اثر آن است. درج لینک یا مشخصات یک سند در این مخزن به معنی اعطای مجوز بازنشر آن نیست. فایل‌های دارای حق نشر فقط در صورتی نگهداری یا بازتوزیع می‌شوند که مجوز یا اجازه لازم وجود داشته باشد. ترجمه‌ها نیز باید با رعایت شرایط مجوز منبع اصلی منتشر شوند.
 
-فایل `LICENSE` در ریشه مخزن، مجوز انتخاب‌شده برای محتوای اصیل مخزن را مشخص می‌کند و نباید به‌عنوان مجوزی برای اسناد اشخاص ثالث یا شرکت‌ها تلقی شود؛ مگر آنکه مجوز همان سند صراحتاً چنین اجازه‌ای بدهد.
+فایل `LICENSE` در ریشه مخزن، مجوز انتخاب‌شده برای محتوای اصیل مخزن را مشخص می‌کند و نباید به‌عنوان مجوزی برای اسناد اشخاص ثالث یا شرکت‌ها تلقی شود؛ مگر آنکه مجوز همان سند صراحتاً چنین اجازه‌ای بدهد. توضیحات تکمیلی در [LICENSE-NOTES.md](LICENSE-NOTES.md) آمده است.
 
 ## مشارکت
 
@@ -55,7 +81,9 @@
 
 </div>
 
----
+<p align="center">
+  <img src="Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES Section Divider">
+</p>
 
 <div dir="ltr" align="left">
 
@@ -67,6 +95,10 @@ A curated and organized collection of engineering application notes, technical g
 
 This repository collects, categorizes, indexes, and preserves valuable technical resources from component manufacturers, technology companies, engineers, and other reliable sources. Where available and legally permitted, the original English document and its Persian translation are organized together with their source information.
 
+<p align="center">
+  <img src="Images/GitHub-Assets/MES-Status-Strip.svg" width="100%" alt="MES Engineering Resources">
+</p>
+
 ## Main content areas
 
 - Application notes
@@ -76,6 +108,25 @@ This repository collects, categorizes, indexes, and preserves valuable technical
 - Engineering articles
 - Persian translations and supplementary explanations
 
+## Repository structure
+
+| Path | Content |
+|---|---|
+| `Application-Notes/` | Application notes by technical category |
+| `Technical-Guides/` | Technical and design guides |
+| `Datasheets/` | Component datasheets |
+| `Reference-Designs/` | Reference designs and example circuits |
+| `Articles/` | Engineering articles |
+| `Translations-FA/` | Persian translations |
+| `Images/GitHub-Assets/` | MES visual assets |
+| `Index/` | Document indexes |
+
+## Document indexes
+
+- [Application Notes](Index/Application-Notes.md)
+- [Technical Guides](Index/Technical-Guides.md)
+- [Persian Translations](Index/Translations.md)
+
 ## Document metadata
 
 Where applicable, each entry should include the document title, publisher or author, original source URL, document number, revision/date, technical category, Persian translation status, and applicable copyright or redistribution terms.
@@ -84,7 +135,7 @@ Where applicable, each entry should include the document title, publisher or aut
 
 Copyright remains with the respective authors and publishers. Linking to or cataloguing a document does not grant permission to redistribute it. Copyrighted files are hosted only when the applicable license or permission allows it. Translations must also comply with the original work's licensing terms.
 
-The root `LICENSE` applies to original repository content only to the extent stated there. It does not override third-party document licenses or grant additional rights to their materials.
+The root `LICENSE` applies to original repository content only to the extent stated there. It does not override third-party document licenses or grant additional rights to their materials. See [LICENSE-NOTES.md](LICENSE-NOTES.md) for clarification.
 
 ## Contributing
 
@@ -92,7 +143,9 @@ Suggestions, corrections, new references, and translation contributions are welc
 
 </div>
 
----
+<p align="center">
+  <img src="Images/GitHub-Assets/MES-Thank-You-Footer.svg" width="100%" alt="Thank you for visiting MES">
+</p>
 
 <div align="center">
 
@@ -103,3 +156,7 @@ Suggestions, corrections, new references, and translation contributions are welc
 [GitHub](https://github.com/MEMAR-ELECTRONIC-SANAT) · [Telegram](https://t.me/Memar_Electronic) · [Instagram](https://www.instagram.com/Memar.Electronic)
 
 </div>
+
+<p align="center">
+  <img src="Images/GitHub-Assets/MES_Animated_Logo_640x480.svg" width="160" alt="MES Animated Logo">
+</p>
