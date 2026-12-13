@@ -8,6 +8,10 @@
   <img src="../../../Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES Section Divider">
 </p>
 
+<p align="center">
+  <img src="../../../Images/GitHub-Assets/MES-Status-Strip.svg" width="100%" alt="MES engineering workspace — technical guides and design resources">
+</p>
+
 <div dir="rtl" align="right">
 
 # یادداشت‌ها و منابع فنی خازن‌ها | Capacitors (CAP)
@@ -15,6 +19,11 @@
 این بخش به گردآوری و معرفی منابع کاربردی درباره **خازن‌ها، پارامترهای الکتریکی، جریان ریپل (Ripple Current)، تلفات و گرمایش داخلی، مکانیزم‌های خرابی و ملاحظات انتخاب و طراحی** اختصاص دارد. هدف، فراهم‌کردن دسترسی منظم به اسناد مرجع، راهنماهای فارسی و تصاویر آموزشی مرتبط با کاربرد خازن‌ها در مدارهای الکترونیکی است.
 
 ## فهرست اسناد
+
+<p align="center">
+  <img src="../../../Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="MES engineering section heading">
+</p>
+
 
 ### ۱. مکانیزم‌های خرابی خازن | Capacitor Failure Modes
 
@@ -92,6 +101,11 @@
 
 ## نکات مهم در انتخاب و ارزیابی خازن
 
+<p align="center">
+  <img src="../../../Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="MES engineering section heading">
+</p>
+
+
 - **ظرفیت و تلرانس (Capacitance & Tolerance):** مقدار ظرفیت واقعی را در شرایط بایاس، دما و فرکانس کاری بررسی کنید.
 - **ولتاژ نامی (Rated Voltage):** تنش ولتاژی مدار و گذراهای احتمالی را در نظر بگیرید و حاشیه طراحی مناسب داشته باشید.
 - **جریان ریپل (Ripple Current):** جریان RMS عبوری از خازن نباید از مقدار مجاز با لحاظ شرایط دمایی و فرکانسی تجاوز کند.
@@ -101,6 +115,11 @@
 
 ## راهنمای استفاده
 
+<p align="center">
+  <img src="../../../Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="MES engineering section heading">
+</p>
+
+
 1. برای آشنایی با حالت‌های خرابی، ابتدا راهنمای فارسی یا انگلیسی را مطالعه کنید.
 2. برای درک اثر جریان ریپل و گرمایش داخلی، اینفوگرافیک‌های بخش دوم را همراه با توضیحات فنی مرور کنید.
 3. تصاویر و جداول را به‌عنوان ابزار کمکی مطالعه به کار ببرید؛ برای طراحی نهایی به تصویر به‌تنهایی اتکا نکنید.
@@ -108,6 +127,11 @@
 5. خطاها یا پیشنهادهای اصلاحی را از طریق بخش [Issues](https://github.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/issues) گزارش کنید.
 
 ## حقوق نشر و شرایط استفاده
+
+<p align="center">
+  <img src="../../../Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="MES engineering section heading">
+</p>
+
 
 حقوق اسناد و تصاویر اشخاص ثالث متعلق به صاحبان اصلی آن‌ها است. قرارگرفتن منابع در این مخزن به‌تنهایی مجوز بازنشر یا استفاده تجاری ایجاد نمی‌کند. شرایط استفاده و مجوز هر سند باید جداگانه بررسی شود. مجوز ریشه مخزن MES به‌صورت خودکار بر محتوای اشخاص ثالث اعمال نمی‌شود.
 
@@ -128,6 +152,11 @@
 This directory collects practical references about **capacitors, electrical parameters, ripple current, internal power dissipation and heating, failure mechanisms, and component selection**. It provides organized access to technical documents, Persian guides, and supporting educational illustrations.
 
 ## Document Catalog
+
+<p align="center">
+  <img src="../../../Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="MES engineering section heading">
+</p>
+
 
 ### 1. Capacitor Failure Modes
 
@@ -205,6 +234,11 @@ The following images provide supporting information, technical notes, and tabula
 
 ## Key Capacitor Selection Considerations
 
+<p align="center">
+  <img src="../../../Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="MES engineering section heading">
+</p>
+
+
 - **Capacitance and tolerance:** Check the effective capacitance under actual bias, temperature, and frequency conditions.
 - **Rated voltage:** Consider the circuit's steady-state voltage and possible transients; apply an appropriate design margin.
 - **Ripple current:** Ensure the RMS current does not exceed the rated limit after accounting for temperature and frequency conditions.
@@ -214,6 +248,11 @@ The following images provide supporting information, technical notes, and tabula
 
 ## Usage Guidelines
 
+<p align="center">
+  <img src="../../../Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="MES engineering section heading">
+</p>
+
+
 1. Start with the Persian or English guide when reviewing capacitor failure mechanisms.
 2. Use the ripple-current infographics together with the technical explanations to understand internal heating.
 3. Treat the images and tables as study aids; do not rely on an illustration alone for a final design decision.
@@ -221,6 +260,11 @@ The following images provide supporting information, technical notes, and tabula
 5. Report errors or suggested improvements through the repository [Issues](https://github.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/issues).
 
 ## Copyright and Licensing
+
+<p align="center">
+  <img src="../../../Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="MES engineering section heading">
+</p>
+
 
 Third-party documents and images remain the property of their respective copyright holders. Their presence in this repository does not, by itself, grant redistribution or commercial-use rights. Check the applicable terms for each document separately. The root MES repository license does not automatically apply to third-party content.
 
