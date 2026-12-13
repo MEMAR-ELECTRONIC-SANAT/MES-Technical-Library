@@ -18,8 +18,19 @@
 
 ### ۱. مرجع مهندسی آنالوگ | Analog Engineer's Pocket Reference
 
+**معرفی چهار جلد ترجمه فارسی:**
+
+<table>
+  <tr>
+    <td align="center"><a href="./MES-Analog%20Engineer's%20Pocket%20Reference-FA-Part1%20v1_0.pdf"><img src="./Ref%20FA-Part1%20v1_0.jpg" width="110" alt="جلد اول ترجمه فارسی"></a><br><sub>بخش اول</sub></td>
+    <td align="center"><a href="./MES-Analog%20Engineer's%20Pocket%20Reference-FA-Part2%20v1_0.pdf"><img src="./Ref%20FA-Part2%20v1_0.jpg" width="110" alt="جلد دوم ترجمه فارسی"></a><br><sub>بخش دوم</sub></td>
+    <td align="center"><a href="./MES-Analog%20Engineer's%20Pocket%20Reference-FA-Part3%20v1_0.pdf"><img src="./Ref%20FA-Part3%20v1_0.jpg" width="110" alt="جلد سوم ترجمه فارسی"></a><br><sub>بخش سوم</sub></td>
+    <td align="center"><a href="./MES-Analog%20Engineer's%20Pocket%20Reference-FA-Part4%20v1_0.pdf"><img src="./Ref%20FA-Part4%20v1_0.jpg" width="110" alt="جلد چهارم ترجمه فارسی"></a><br><sub>بخش چهارم</sub></td>
+  </tr>
+</table>
+
 <p align="center">
-  <img src="Ref EN v1_0.jpg" width="34%" alt="Analog Engineer's Pocket Reference — English cover">
+  <img src="Ref EN v1_0.jpg" width="25%" alt="Analog Engineer's Pocket Reference — English cover">
 </p>
 
 **عنوان اصلی:** Analog Engineer's Pocket Reference  
@@ -89,8 +100,19 @@ This directory organizes technical references related to **analog circuit design
 
 ### 1. Analog Engineer's Pocket Reference
 
+**Four-volume Persian translation — cover thumbnails:**
+
+<table>
+  <tr>
+    <td align="center"><a href="./MES-Analog%20Engineer's%20Pocket%20Reference-FA-Part1%20v1_0.pdf"><img src="./Ref%20FA-Part1%20v1_0.jpg" width="110" alt="Persian translation cover — Part 1"></a><br><sub>Part 1</sub></td>
+    <td align="center"><a href="./MES-Analog%20Engineer's%20Pocket%20Reference-FA-Part2%20v1_0.pdf"><img src="./Ref%20FA-Part2%20v1_0.jpg" width="110" alt="Persian translation cover — Part 2"></a><br><sub>Part 2</sub></td>
+    <td align="center"><a href="./MES-Analog%20Engineer's%20Pocket%20Reference-FA-Part3%20v1_0.pdf"><img src="./Ref%20FA-Part3%20v1_0.jpg" width="110" alt="Persian translation cover — Part 3"></a><br><sub>Part 3</sub></td>
+    <td align="center"><a href="./MES-Analog%20Engineer's%20Pocket%20Reference-FA-Part4%20v1_0.pdf"><img src="./Ref%20FA-Part4%20v1_0.jpg" width="110" alt="Persian translation cover — Part 4"></a><br><sub>Part 4</sub></td>
+  </tr>
+</table>
+
 <p align="center">
-  <img src="Ref EN v1_0.jpg" width="34%" alt="Analog Engineer's Pocket Reference — English cover">
+  <img src="Ref EN v1_0.jpg" width="25%" alt="Analog Engineer's Pocket Reference — English cover">
 </p>
 
 **Original title:** Analog Engineer's Pocket Reference  
