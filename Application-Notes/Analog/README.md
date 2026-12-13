@@ -1,11 +1,15 @@
 <!-- MES | Analog Application Notes -->
 
 <p align="center">
-  <img src="../../../Images/GitHub-Assets/MES-Hero-Banner.svg" width="100%" alt="MES — Memar Electronic Sanat">
+  <img src="../../Images/GitHub-Assets/MES-Hero-Banner.svg" width="100%" alt="MES — Memar Electronic Sanat">
 </p>
 
 <p align="center">
-  <img src="../../../Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES Section Divider">
+  <img src="../../Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES Section Divider">
+</p>
+
+<p align="center">
+  <img src="../../Images/GitHub-Assets/MES-Status-Strip.svg" width="100%" alt="MES technical library status strip">
 </p>
 
 <div dir="rtl" align="right">
@@ -13,6 +17,10 @@
 # یادداشت‌ها و مراجع کاربردی آنالوگ | Analog
 
 این بخش به گردآوری و معرفی منابع فنی مرتبط با **مدارهای آنالوگ، طراحی تقویت‌کننده‌ها، پردازش سیگنال، مدارهای مرجع ولتاژ، فیلترها، مبدل‌های داده و مبانی طراحی آنالوگ** اختصاص دارد. اسناد اصلی و ترجمه‌ها یا راهنماهای فارسی MES، در صورت وجود و با رعایت حقوق ناشر، در کنار یکدیگر نگهداری می‌شوند.
+
+<p align="center">
+  <img src="../../Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="MES — فهرست اسناد">
+</p>
 
 ## فهرست اسناد
 
@@ -57,6 +65,10 @@
 
 > **یادداشت ترجمه:** نسخه فارسی با هدف تسهیل مطالعه و استفاده آموزشی تهیه شده است. اصطلاحات تخصصی انگلیسی در کنار معادل‌های فارسی حفظ می‌شوند تا ارتباط مطالب با دیتاشیت‌ها و مستندات بین‌المللی برقرار بماند. هنگام استفاده مهندسی، مقادیر، روابط و شرایط کاربردی را با نسخه اصلی و اسناد رسمی قطعات تطبیق دهید.
 
+<p align="center">
+  <img src="../../Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="MES — حوزه‌های موضوعی">
+</p>
+
 ## حوزه‌های موضوعی این بخش
 
 - مبانی و تحلیل مدارهای آنالوگ
@@ -69,6 +81,10 @@
 
 این فهرست، دامنه موضوعی این دسته را نشان می‌دهد و به معنی وجود سند مستقل برای تمام موارد بالا نیست؛ اسناد جدید با تکمیل کتابخانه به فهرست افزوده خواهند شد.
 
+<p align="center">
+  <img src="../../Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="MES — راهنمای استفاده">
+</p>
+
 ## راهنمای استفاده
 
 1. برای مطالعه مبانی و اصطلاحات، نسخه اصلی یا ترجمه فارسی مرجع را انتخاب کنید.
@@ -76,9 +92,17 @@
 3. برای طراحی عملی، مشخصات الکتریکی، شرایط تست، محدوده دما و محدودیت‌های قطعه را از دیتاشیت و مستندات رسمی سازنده کنترل کنید.
 4. در صورت مشاهده خطای تایپی، ابهام فنی یا مغایرت ترجمه، از بخش Issues مخزن گزارش دهید.
 
+<p align="center">
+  <img src="../../Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="MES — حقوق نشر و شرایط استفاده">
+</p>
+
 ## حقوق نشر و شرایط استفاده
 
 حقوق نسخه اصلی متعلق به ناشر و صاحب اثر آن است. درج فایل یا لینک در این مخزن به‌تنهایی مجوز بازنشر یا استفاده تجاری ایجاد نمی‌کند. ترجمه فارسی نیز باید با رعایت حقوق و شرایط مجوز اثر اصلی استفاده و توزیع شود. مجوز ریشه مخزن MES به‌صورت خودکار بر اسناد اشخاص ثالث اعمال نمی‌شود. پیش از بازتوزیع، چاپ یا استفاده تجاری، شرایط رسمی ناشر را بررسی کنید.
+
+<p align="center">
+  <img src="../../Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="MES — مشارکت و پیشنهاد سند">
+</p>
 
 ## مشارکت و پیشنهاد سند
 
@@ -87,7 +111,7 @@
 </div>
 
 <p align="center">
-  <img src="../../../Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES Section Divider">
+  <img src="../../Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES Section Divider">
 </p>
 
 <div dir="ltr" align="left">
@@ -95,6 +119,10 @@
 # Analog Application Notes & References
 
 This directory organizes technical references related to **analog circuit design, signal conditioning, amplifiers, voltage references, filters, data converters, and practical analog engineering**. Original publications and MES Persian translations are listed together whenever available and legally permitted.
+
+<p align="center">
+  <img src="../../Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="MES — Document Catalog">
+</p>
 
 ## Document Catalog
 
@@ -139,6 +167,10 @@ This pocket reference is intended for quick access to commonly used analog engin
 
 **Translation note:** The Persian edition is provided as an educational aid. Key English technical terms are retained alongside Persian equivalents to maintain consistency with international datasheets and engineering documentation. For engineering decisions, verify equations, values, and operating conditions against the original publication and official component documentation.
 
+<p align="center">
+  <img src="../../Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="MES — Subject Areas">
+</p>
+
 ## Subject Areas
 
 - Analog circuit fundamentals and analysis
@@ -151,6 +183,10 @@ This pocket reference is intended for quick access to commonly used analog engin
 
 This list describes the scope of the category; it does not imply that a separate document is currently available for every subject. Additional references will be indexed as the library grows.
 
+<p align="center">
+  <img src="../../Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="MES — Usage Guidelines">
+</p>
+
 ## Usage Guidelines
 
 1. Use the original or Persian edition for background study and terminology.
@@ -158,9 +194,17 @@ This list describes the scope of the category; it does not imply that a separate
 3. For an actual design, verify electrical characteristics, test conditions, temperature range, and device limitations using official datasheets and manufacturer documentation.
 4. Report typographical errors, technical ambiguities, or translation issues through the repository's Issues section.
 
+<p align="center">
+  <img src="../../Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="MES — Copyright and Licensing">
+</p>
+
 ## Copyright and Licensing
 
 The original publication remains the property of its publisher and copyright holder. Listing or hosting a document does not, by itself, grant redistribution or commercial-use rights. The Persian translation must also be used and distributed in accordance with the original work's applicable terms. The root MES repository license does not automatically apply to third-party publications. Review the publisher's terms before redistribution, printing, or commercial use.
+
+<p align="center">
+  <img src="../../Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="MES — Contributions">
+</p>
 
 ## Contributions
 
@@ -169,7 +213,7 @@ To suggest a new application note, submit a reliable reference, correct document
 </div>
 
 <p align="center">
-  <img src="../../../Images/GitHub-Assets/MES-Thank-You-Footer.svg" width="100%" alt="Thank you for visiting MES">
+  <img src="../../Images/GitHub-Assets/MES-Thank-You-Footer.svg" width="100%" alt="Thank you for visiting MES">
 </p>
 
 <div align="center">
@@ -183,5 +227,5 @@ To suggest a new application note, submit a reliable reference, correct document
 </div>
 
 <p align="center">
-  <img src="../../../Images/GitHub-Assets/MES_Animated_Logo_640x480.svg" width="160" alt="MES Animated Logo">
+  <img src="../../Images/GitHub-Assets/MES_Animated_Logo_640x480.svg" width="160" alt="MES Animated Logo">
 </p>
