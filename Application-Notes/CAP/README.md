@@ -22,7 +22,7 @@
 
 <p align="center">
   <a href="./Capacitor%20Failure%20Modes%20Infographic.jpg">
-    <img src="./Capacitor%20Failure%20Modes%20Infographic.jpg" width="72%" alt="اینفوگرافیک حالت‌های خرابی خازن">
+    <img src="./Capacitor%20Failure%20Modes%20Infographic.jpg" width="60%" alt="اینفوگرافیک حالت‌های خرابی خازن">
   </a>
 </p>
 <p align="center"><sub>اینفوگرافیک حالت‌های خرابی خازن — برای مشاهده اندازه کامل روی تصویر کلیک کنید.</sub></p>
@@ -41,14 +41,14 @@
 
 <p align="center">
   <a href="./Capacitor%20Ripple%20Current%20Infographic-1.jpg">
-    <img src="./Capacitor%20Ripple%20Current%20Infographic-1.jpg" width="72%" alt="اینفوگرافیک جریان ریپل خازن — بخش اول">
+    <img src="./Capacitor%20Ripple%20Current%20Infographic-1.jpg" width="60%" alt="اینفوگرافیک جریان ریپل خازن — بخش اول">
   </a>
 </p>
 <p align="center"><sub>اینفوگرافیک جریان ریپل خازن — بخش اول</sub></p>
 
 <p align="center">
   <a href="./Capacitor%20Ripple%20Current%20Infographic-2.jpg">
-    <img src="./Capacitor%20Ripple%20Current%20Infographic-2.jpg" width="72%" alt="اینفوگرافیک جریان ریپل خازن — بخش دوم">
+    <img src="./Capacitor%20Ripple%20Current%20Infographic-2.jpg" width="60%" alt="اینفوگرافیک جریان ریپل خازن — بخش دوم">
   </a>
 </p>
 <p align="center"><sub>اینفوگرافیک جریان ریپل خازن — بخش دوم</sub></p>
@@ -60,31 +60,31 @@
 <table>
   <tr>
     <td align="center" width="50%">
-      <a href="./Info%20FA.jpg"><img src="./Info%20FA.jpg" width="100%" alt="اطلاعات تکمیلی خازن‌ها — فارسی"></a>
+      <a href="./Info%20FA.jpg"><img src="./Info%20FA.jpg" width="88%" alt="اطلاعات تکمیلی خازن‌ها — فارسی"></a>
       <sub>اطلاعات تکمیلی — فارسی</sub>
     </td>
     <td align="center" width="50%">
-      <a href="./Info%20EN.jpg"><img src="./Info%20EN.jpg" width="100%" alt="Capacitor information — English"></a>
+      <a href="./Info%20EN.jpg"><img src="./Info%20EN.jpg" width="88%" alt="Capacitor information — English"></a>
       <sub>اطلاعات تکمیلی — انگلیسی</sub>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <a href="./Note%201.jpg"><img src="./Note%201.jpg" width="100%" alt="یادداشت فنی شماره یک"></a>
+      <a href="./Note%201.jpg"><img src="./Note%201.jpg" width="88%" alt="یادداشت فنی شماره یک"></a>
       <sub>یادداشت فنی</sub>
     </td>
     <td align="center">
-      <a href="./Table.jpg"><img src="./Table.jpg" width="100%" alt="جدول مرجع خازن‌ها"></a>
+      <a href="./Table.jpg"><img src="./Table.jpg" width="88%" alt="جدول مرجع خازن‌ها"></a>
       <sub>جدول مرجع</sub>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <a href="./Table%20A.jpg"><img src="./Table%20A.jpg" width="100%" alt="جدول A"></a>
+      <a href="./Table%20A.jpg"><img src="./Table%20A.jpg" width="88%" alt="جدول A"></a>
       <sub>جدول A</sub>
     </td>
     <td align="center">
-      <a href="./Table%20B.jpg"><img src="./Table%20B.jpg" width="100%" alt="جدول B"></a>
+      <a href="./Table%20B.jpg"><img src="./Table%20B.jpg" width="88%" alt="جدول B"></a>
       <sub>جدول B</sub>
     </td>
   </tr>
@@ -135,7 +135,7 @@ This guide introduces common capacitor failure modes and factors that affect com
 
 <p align="center">
   <a href="./Capacitor%20Failure%20Modes%20Infographic.jpg">
-    <img src="./Capacitor%20Failure%20Modes%20Infographic.jpg" width="72%" alt="Capacitor failure modes infographic">
+    <img src="./Capacitor%20Failure%20Modes%20Infographic.jpg" width="60%" alt="Capacitor failure modes infographic">
   </a>
 </p>
 <p align="center"><sub>Capacitor failure modes infographic — click to view the full-size image.</sub></p>
@@ -154,14 +154,14 @@ Ripple current is the AC component of current flowing through a capacitor. Curre
 
 <p align="center">
   <a href="./Capacitor%20Ripple%20Current%20Infographic-1.jpg">
-    <img src="./Capacitor%20Ripple%20Current%20Infographic-1.jpg" width="72%" alt="Capacitor ripple current infographic — part 1">
+    <img src="./Capacitor%20Ripple%20Current%20Infographic-1.jpg" width="60%" alt="Capacitor ripple current infographic — part 1">
   </a>
 </p>
 <p align="center"><sub>Capacitor ripple current infographic — Part 1</sub></p>
 
 <p align="center">
   <a href="./Capacitor%20Ripple%20Current%20Infographic-2.jpg">
-    <img src="./Capacitor%20Ripple%20Current%20Infographic-2.jpg" width="72%" alt="Capacitor ripple current infographic — part 2">
+    <img src="./Capacitor%20Ripple%20Current%20Infographic-2.jpg" width="60%" alt="Capacitor ripple current infographic — part 2">
   </a>
 </p>
 <p align="center"><sub>Capacitor ripple current infographic — Part 2</sub></p>
@@ -173,31 +173,31 @@ The following images provide supporting information, technical notes, and tabula
 <table>
   <tr>
     <td align="center" width="50%">
-      <a href="./Info%20FA.jpg"><img src="./Info%20FA.jpg" width="100%" alt="Additional capacitor information — Persian"></a>
+      <a href="./Info%20FA.jpg"><img src="./Info%20FA.jpg" width="88%" alt="Additional capacitor information — Persian"></a>
       <sub>Additional information — Persian</sub>
     </td>
     <td align="center" width="50%">
-      <a href="./Info%20EN.jpg"><img src="./Info%20EN.jpg" width="100%" alt="Additional capacitor information — English"></a>
+      <a href="./Info%20EN.jpg"><img src="./Info%20EN.jpg" width="88%" alt="Additional capacitor information — English"></a>
       <sub>Additional information — English</sub>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <a href="./Note%201.jpg"><img src="./Note%201.jpg" width="100%" alt="Technical note 1"></a>
+      <a href="./Note%201.jpg"><img src="./Note%201.jpg" width="88%" alt="Technical note 1"></a>
       <sub>Technical note</sub>
     </td>
     <td align="center">
-      <a href="./Table.jpg"><img src="./Table.jpg" width="100%" alt="Capacitor reference table"></a>
+      <a href="./Table.jpg"><img src="./Table.jpg" width="88%" alt="Capacitor reference table"></a>
       <sub>Reference table</sub>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <a href="./Table%20A.jpg"><img src="./Table%20A.jpg" width="100%" alt="Table A"></a>
+      <a href="./Table%20A.jpg"><img src="./Table%20A.jpg" width="88%" alt="Table A"></a>
       <sub>Table A</sub>
     </td>
     <td align="center">
-      <a href="./Table%20B.jpg"><img src="./Table%20B.jpg" width="100%" alt="Table B"></a>
+      <a href="./Table%20B.jpg"><img src="./Table%20B.jpg" width="88%" alt="Table B"></a>
       <sub>Table B</sub>
     </td>
   </tr>
