@@ -41,11 +41,25 @@
 
 **[ورود به مجموعه مستندات CAP](./CAP/README.md)**
 
+### ۳. وریستورها | Varistor / VDR
+
+**حوزه موضوعی:** انتخاب و کاربرد وریستورهای اکسید فلزی (MOV)، حفاظت در برابر اضافه‌ولتاژهای گذرا، تفسیر پارامترهای دیتاشیت و اصول طراحی حفاظتی.
+
+**مستندات موجود:**
+- راهنمای جامع انتخاب و کاربرد وریستور، نسخه فارسی PDF 1.4.
+- معرفی ساختار MOV، منحنی V–I و پارامترهای MCOV، ولتاژ کلمپینگ، جریان ضربه‌ای و انرژی.
+- شش اینفوگرافیک آموزشی، تصویر جلد و مجموعه فایل‌های گرافیکی SVG اختصاصی MES.
+- راهنماهای فارسی، انگلیسی و چینی (README).
+
+<p align="center"><a href="./Varistor-VDR/README.md"><img src="../Images/GitHub-Assets/MES-Project-Card.svg" width="88%" alt="Varistor-VDR — Document Collection"></a></p>
+
+**[ورود به مجموعه مستندات Varistor-VDR](./Varistor-VDR/README.md)**
+
 <p align="center"><img src="../Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="ساختار دسته‌بندی‌ها"></p>
 
 ## ساختار دسته‌بندی‌ها
 
-بر اساس محتوای ثبت‌شده و صفحه‌های معرفی موجود، در حال حاضر دو دسته **Analog** و **CAP** دارای مجموعه مستندات معرفی‌شده در این نمایه هستند. ایجاد یک پوشه یا نام‌گذاری یک دسته به‌تنهایی به معنی وجود سند در آن نیست؛ دسته‌های دیگر پس از اضافه‌شدن و ثبت مستندات به این صفحه افزوده خواهند شد.
+بر اساس محتوای ثبت‌شده و صفحه‌های معرفی موجود، در حال حاضر سه دسته **Analog**، **CAP** و **Varistor-VDR** دارای مجموعه مستندات معرفی‌شده در این نمایه هستند. ایجاد یک پوشه یا نام‌گذاری یک دسته به‌تنهایی به معنی وجود سند در آن نیست؛ دسته‌های دیگر پس از اضافه‌شدن و ثبت مستندات به این صفحه افزوده خواهند شد.
 
 ## راهنمای افزودن مستندات
 
@@ -103,11 +117,25 @@ This section of the **MES Technical Library** collects and organizes manufacture
 
 **[Open the CAP document collection](./CAP/README.md)**
 
+### 3. Varistors | Varistor / VDR
+
+**Scope:** Metal-oxide varistor (MOV) selection and application, transient-overvoltage protection, datasheet interpretation, and protection-circuit design.
+
+**Available material:**
+- Persian Varistor Selection and Application Guide, PDF Version 1.4.
+- MOV construction, V–I characteristics, and key parameters including MCOV, clamping voltage, surge current, and energy rating.
+- Six educational infographics, guide cover image, and MES-branded SVG graphic assets.
+- Persian, English, and Chinese README guides.
+
+<p align="center"><a href="./Varistor-VDR/README.md"><img src="../Images/GitHub-Assets/MES-Project-Card.svg" width="88%" alt="Varistor-VDR — Document Collection"></a></p>
+
+**[Open the Varistor-VDR document collection](./Varistor-VDR/README.md)**
+
 <p align="center"><img src="../Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="Category structure"></p>
 
 ## Category Structure
 
-Based on the registered content and available category index pages, **Analog** and **CAP** are currently the two categories with documented collections listed here. A directory name alone does not indicate that documents are available. Other categories will be added to this index as their material is published and documented.
+Based on the registered content and available category index pages, **Analog**, **CAP**, and **Varistor-VDR** are currently the three categories with documented collections listed here. A directory name alone does not indicate that documents are available. Other categories will be added to this index as their material is published and documented.
 
 ## Adding New Documents
 
