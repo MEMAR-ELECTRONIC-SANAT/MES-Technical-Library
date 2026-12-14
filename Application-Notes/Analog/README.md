@@ -30,12 +30,12 @@
 
 <table align="center">
   <tr>
-    <td align="center"><a href="./MES-Analog%20Engineer's%20Pocket%20Reference-FA-Part1%20v1_0.pdf"><img src="./Ref%20FA-Part1%20v1_0.jpg" width="180" alt="جلد اول ترجمه فارسی"></a><br><sub>بخش اول</sub></td>
-    <td align="center"><a href="./MES-Analog%20Engineer's%20Pocket%20Reference-FA-Part2%20v1_0.pdf"><img src="./Ref%20FA-Part2%20v1_0.jpg" width="180" alt="جلد دوم ترجمه فارسی"></a><br><sub>بخش دوم</sub></td>
+    <td align="center"><a href="./MES-Analog%20Engineer's%20Pocket%20Reference-FA-Part1%20v1_0.pdf"><img src="./Ref%20FA-Part1%20v1_0.jpg" width="300" alt="جلد اول ترجمه فارسی"></a><br><sub>بخش اول</sub></td>
+    <td align="center"><a href="./MES-Analog%20Engineer's%20Pocket%20Reference-FA-Part2%20v1_0.pdf"><img src="./Ref%20FA-Part2%20v1_0.jpg" width="300" alt="جلد دوم ترجمه فارسی"></a><br><sub>بخش دوم</sub></td>
   </tr>
   <tr>
-    <td align="center"><a href="./MES-Analog%20Engineer's%20Pocket%20Reference-FA-Part3%20v1_0.pdf"><img src="./Ref%20FA-Part3%20v1_0.jpg" width="180" alt="جلد سوم ترجمه فارسی"></a><br><sub>بخش سوم</sub></td>
-    <td align="center"><a href="./MES-Analog%20Engineer's%20Pocket%20Reference-FA-Part4%20v1_0.pdf"><img src="./Ref%20FA-Part4%20v1_0.jpg" width="180" alt="جلد چهارم ترجمه فارسی"></a><br><sub>بخش چهارم</sub></td>
+    <td align="center"><a href="./MES-Analog%20Engineer's%20Pocket%20Reference-FA-Part3%20v1_0.pdf"><img src="./Ref%20FA-Part3%20v1_0.jpg" width="300" alt="جلد سوم ترجمه فارسی"></a><br><sub>بخش سوم</sub></td>
+    <td align="center"><a href="./MES-Analog%20Engineer's%20Pocket%20Reference-FA-Part4%20v1_0.pdf"><img src="./Ref%20FA-Part4%20v1_0.jpg" width="300" alt="جلد چهارم ترجمه فارسی"></a><br><sub>بخش چهارم</sub></td>
   </tr>
 </table>
 
@@ -134,12 +134,12 @@ This directory organizes technical references related to **analog circuit design
 
 <table align="center">
   <tr>
-    <td align="center"><a href="./MES-Analog%20Engineer's%20Pocket%20Reference-FA-Part1%20v1_0.pdf"><img src="./Ref%20FA-Part1%20v1_0.jpg" width="180" alt="Persian translation cover — Part 1"></a><br><sub>Part 1</sub></td>
-    <td align="center"><a href="./MES-Analog%20Engineer's%20Pocket%20Reference-FA-Part2%20v1_0.pdf"><img src="./Ref%20FA-Part2%20v1_0.jpg" width="180" alt="Persian translation cover — Part 2"></a><br><sub>Part 2</sub></td>
+    <td align="center"><a href="./MES-Analog%20Engineer's%20Pocket%20Reference-FA-Part1%20v1_0.pdf"><img src="./Ref%20FA-Part1%20v1_0.jpg" width="300" alt="Persian translation cover — Part 1"></a><br><sub>Part 1</sub></td>
+    <td align="center"><a href="./MES-Analog%20Engineer's%20Pocket%20Reference-FA-Part2%20v1_0.pdf"><img src="./Ref%20FA-Part2%20v1_0.jpg" width="300" alt="Persian translation cover — Part 2"></a><br><sub>Part 2</sub></td>
   </tr>
   <tr>
-    <td align="center"><a href="./MES-Analog%20Engineer's%20Pocket%20Reference-FA-Part3%20v1_0.pdf"><img src="./Ref%20FA-Part3%20v1_0.jpg" width="180" alt="Persian translation cover — Part 3"></a><br><sub>Part 3</sub></td>
-    <td align="center"><a href="./MES-Analog%20Engineer's%20Pocket%20Reference-FA-Part4%20v1_0.pdf"><img src="./Ref%20FA-Part4%20v1_0.jpg" width="180" alt="Persian translation cover — Part 4"></a><br><sub>Part 4</sub></td>
+    <td align="center"><a href="./MES-Analog%20Engineer's%20Pocket%20Reference-FA-Part3%20v1_0.pdf"><img src="./Ref%20FA-Part3%20v1_0.jpg" width="300" alt="Persian translation cover — Part 3"></a><br><sub>Part 3</sub></td>
+    <td align="center"><a href="./MES-Analog%20Engineer's%20Pocket%20Reference-FA-Part4%20v1_0.pdf"><img src="./Ref%20FA-Part4%20v1_0.jpg" width="300" alt="Persian translation cover — Part 4"></a><br><sub>Part 4</sub></td>
   </tr>
 </table>
 
