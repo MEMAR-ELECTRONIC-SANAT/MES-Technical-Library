@@ -16,8 +16,35 @@
 
 # یادداشت‌ها و منابع فنی خازن‌ها | Capacitors (CAP)
 
-این بخش به گردآوری و معرفی منابع کاربردی درباره **خازن‌ها، پارامترهای الکتریکی، جریان ریپل (Ripple Current)، تلفات و گرمایش داخلی، مکانیزم‌های خرابی و ملاحظات انتخاب و طراحی** اختصاص دارد. هدف، فراهم‌کردن دسترسی منظم به اسناد مرجع، راهنماهای فارسی و تصاویر آموزشی مرتبط با کاربرد خازن‌ها در مدارهای الکترونیکی است.
+این بخش به گردآوری و معرفی منابع کاربردی درباره **خازن‌ها، پارامترهای الکتریکی، جریان ریپل (Ripple Current)، تلفات و گرمایش داخلی، سازوکارهای خرابی، قابلیت اطمینان و برآورد طول عمر** اختصاص دارد. در این مجموعه، راهنماهای فنی، ترجمه‌های فارسی و تصاویر آموزشی برای پشتیبانی از انتخاب، طراحی و بهره‌برداری ایمن خازن‌ها ارائه می‌شوند.
 
+### راهنمای اصلی این مجموعه: حالت‌های خرابی خازن و طول عمر
+
+**Capacitor Failure Modes and Lifetime**، راهنمایی تخصصی درباره شناخت حالت‌ها و سازوکارهای خرابی خازن و ارزیابی طول عمر آن‌ها است. نسخه فارسی این سند با الگوی آموزشی MES تنظیم شده و برای استفاده مهندسان، طراحان مدار و کارشناسان تعمیر و نگهداری در دسترس قرار گرفته است.
+
+| مشخصه | اطلاعات |
+|---|---|
+| عنوان سند اصلی | *Capacitor Failure Modes and Lifetime* |
+| ناشر / تولیدکننده سند | AIC tech Inc.، ژاپن |
+| ناظر علمی سند اصلی | Kazuyuki Iida |
+| ویرایش و تاریخ انتشار | ویرایش اول، دسامبر ۲۰۲۴ |
+| حجم سند اصلی | ۶۸ صفحه |
+| موضوع اصلی | حالت‌های خرابی، سازوکارهای خرابی و برآورد طول عمر خازن‌ها |
+| نسخه‌های موجود در این مخزن | ترجمه فارسی MES و سند انگلیسی |
+| وضعیت تصاویر و جداول | شکل‌ها و معادله‌ها از سند اصلی حفظ شده‌اند؛ جدول‌ها در نسخه فارسی بازنویسی شده‌اند |
+| ارجاع متقابل | شماره‌گذاری شکل‌ها، جدول‌ها و معادله‌ها با سند اصلی یکسان نگه داشته شده است |
+
+### سرفصل‌ها و مباحث فنی
+
+- **مبانی خازن‌ها:** پیشگفتار، خواص پایه، انواع خازن و قلمرو کاربرد هر فناوری.
+- **ساختار و فرایند ساخت:** بررسی ساختار و فرایند تولید خازن‌های آلومینیومی الکترولیتی (Al-Ecap)، فیلم فلزی‌شده (MF-cap) و سرامیکی چندلایه (MLCC).
+- **حالت خرابی در برابر سازوکار خرابی:** تفکیک نشانه یا حالت بروز خرابی از سازوکار فیزیکی آن، همراه با جداول عوامل تنش.
+- **قابلیت اطمینان:** منحنی وان (Bathtub Curve)، نرخ خرابی و شاخص FIT و روش‌های آماری برآورد طول عمر.
+- **عوامل مؤثر بر طول عمر:** قانون تقریبی دوبرابرشدن طول عمر با کاهش ۱۰ درجه سانتی‌گراد دما و بررسی اثر دما، ولتاژ، جریان ریپل و رطوبت در مدل‌های شتاب‌دهی.
+- **محاسبه و طراحی:** روابط و فرمول‌های تخمین طول عمر برای خانواده‌های مختلف خازن، پراکندگی مشخصه‌ها و اصول کاهش تنش (Derating).
+- **بهره‌برداری ایمن:** ملاحظات انتخاب قطعه، حاشیه طراحی و شرایط کاری برای افزایش قابلیت اطمینان و پیشگیری از خرابی زودرس.
+
+**درباره ترجمه فارسی:** این نسخه بر پایه سند اصلی AIC tech Inc. تهیه و با ساختار آموزشی MES تنظیم شده است. شکل‌ها و معادله‌ها مستقیماً از سند اصلی حفظ شده‌اند و جدول‌ها به فارسی بازنویسی شده‌اند. یکسان‌بودن شماره شکل‌ها، جدول‌ها و معادله‌ها با نسخه اصلی، تطبیق و ارجاع به منبع را آسان می‌کند.
 ## فهرست اسناد
 
 <p align="center">
@@ -149,8 +176,35 @@
 
 # Capacitor Application Notes & Technical References
 
-This directory collects practical references about **capacitors, electrical parameters, ripple current, internal power dissipation and heating, failure mechanisms, and component selection**. It provides organized access to technical documents, Persian guides, and supporting educational illustrations.
+This directory collects practical references on **capacitors, electrical parameters, ripple current, internal power dissipation and heating, failure mechanisms, reliability, and lifetime estimation**. It provides technical guides, Persian translations, and educational illustrations to support capacitor selection, circuit design, and safe operation.
 
+### Featured Guide: Capacitor Failure Modes and Lifetime
+
+**Capacitor Failure Modes and Lifetime** is a technical guide to understanding capacitor failure modes and mechanisms and evaluating component lifetime. The Persian edition in this repository has been formatted according to the MES educational documentation style for engineers, circuit designers, and maintenance specialists.
+
+| Document information | Details |
+|---|---|
+| Original title | *Capacitor Failure Modes and Lifetime* |
+| Publisher / document origin | AIC tech Inc., Japan |
+| Scientific supervisor of the original document | Kazuyuki Iida |
+| Edition and publication date | First edition, December 2024 |
+| Original document length | 68 pages |
+| Main subject | Capacitor failure modes, failure mechanisms, and lifetime estimation |
+| Editions in this repository | MES Persian translation and English document |
+| Figures and tables | Original figures and equations are retained; tables are rewritten in Persian in the translated edition |
+| Cross-reference | Figure, table, and equation numbering is kept consistent with the original document |
+
+### Technical Scope
+
+- **Capacitor fundamentals:** Introduction, basic properties, capacitor technologies, and their application areas.
+- **Construction and manufacturing:** Structure and manufacturing processes of aluminum electrolytic capacitors (Al-Ecap), metallized film capacitors (MF-cap), and multilayer ceramic capacitors (MLCC).
+- **Failure modes vs. failure mechanisms:** Distinguishing observable failure modes from their underlying physical mechanisms, supported by stress-factor tables.
+- **Reliability engineering:** The bathtub curve, failure rate and FIT, and statistical methods for lifetime estimation.
+- **Lifetime stress factors:** The approximate 10°C lifetime-doubling rule and acceleration models addressing temperature, voltage, ripple current, and humidity.
+- **Lifetime calculation and design:** Estimation formulas for each capacitor family, characteristic variation, and derating principles.
+- **Safe operation:** Component selection, design margins, and operating conditions that help improve reliability and prevent premature failure.
+
+**About the Persian translation:** The translation is based on the original AIC tech Inc. document and arranged using the MES educational format. Original figures and equations are retained, while tables are rewritten in Persian. Figure, table, and equation numbering follows the source document to make cross-referencing easier.
 ## Document Catalog
 
 <p align="center">
