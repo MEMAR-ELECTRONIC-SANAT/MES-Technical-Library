@@ -22,6 +22,20 @@
 
 **Capacitor Failure Modes and Lifetime**، راهنمایی تخصصی درباره شناخت حالت‌ها و سازوکارهای خرابی خازن و ارزیابی طول عمر آن‌ها است. نسخه فارسی این سند با الگوی آموزشی MES تنظیم شده و برای استفاده مهندسان، طراحان مدار و کارشناسان تعمیر و نگهداری در دسترس قرار گرفته است.
 
+<p align="center">
+  <a href="./Capacitor%20Reliability_%20Failure%20Modes%20and%20Lifetime.jpg">
+    <img src="./Capacitor%20Reliability_%20Failure%20Modes%20and%20Lifetime.jpg" width="72%" alt="جلد راهنمای قابلیت اطمینان خازن، حالت‌های خرابی و طول عمر">
+  </a>
+</p>
+<p align="center"><sub>جلد راهنمای Capacitor Reliability: Failure Modes and Lifetime</sub></p>
+
+<p align="center">
+  <a href="./Table%20of%20Contents%20FA.jpg">
+    <img src="./Table%20of%20Contents%20FA.jpg" width="88%" alt="فهرست مطالب فارسی راهنمای قابلیت اطمینان خازن">
+  </a>
+</p>
+<p align="center"><sub>فهرست مطالب نسخه فارسی — برای مشاهده تصویر با وضوح کامل کلیک کنید.</sub></p>
+
 | مشخصه | اطلاعات |
 |---|---|
 | عنوان سند اصلی | *Capacitor Failure Modes and Lifetime* |
@@ -181,6 +195,20 @@ This directory collects practical references on **capacitors, electrical paramet
 ### Featured Guide: Capacitor Failure Modes and Lifetime
 
 **Capacitor Failure Modes and Lifetime** is a technical guide to understanding capacitor failure modes and mechanisms and evaluating component lifetime. The Persian edition in this repository has been formatted according to the MES educational documentation style for engineers, circuit designers, and maintenance specialists.
+
+<p align="center">
+  <a href="./Capacitor%20Reliability_%20Failure%20Modes%20and%20Lifetime.jpg">
+    <img src="./Capacitor%20Reliability_%20Failure%20Modes%20and%20Lifetime.jpg" width="72%" alt="Capacitor reliability, failure modes, and lifetime guide cover">
+  </a>
+</p>
+<p align="center"><sub>Cover — Capacitor Reliability: Failure Modes and Lifetime</sub></p>
+
+<p align="center">
+  <a href="./Table%20of%20Contents%20FA.jpg">
+    <img src="./Table%20of%20Contents%20FA.jpg" width="88%" alt="Persian table of contents for the capacitor reliability guide">
+  </a>
+</p>
+<p align="center"><sub>Persian edition — table of contents (click to view full resolution).</sub></p>
 
 | Document information | Details |
 |---|---|
