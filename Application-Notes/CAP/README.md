@@ -77,6 +77,13 @@
 </p>
 <p align="center"><sub>اینفوگرافیک حالت‌های خرابی خازن — برای مشاهده اندازه کامل روی تصویر کلیک کنید.</sub></p>
 
+<p align="center">
+  <a href="./Capacitor%20Failure%20Modes%20Infographic-01.jpg">
+    <img src="./Capacitor%20Failure%20Modes%20Infographic-01.jpg" width="60%" alt="اینفوگرافیک تکمیلی حالت‌های خرابی خازن — نسخه ۰۱">
+  </a>
+</p>
+<p align="center"><sub>اینفوگرافیک تکمیلی حالت‌های خرابی خازن — نسخه ۰۱</sub></p>
+
 | نسخه | توضیحات | فایل |
 |---|---|---|
 | فارسی | راهنمای فارسی حالت‌های خرابی خازن | [Capacitor Failure Modes-FA.pdf](./Capacitor%20Failure%20Modes-FA.pdf) |
@@ -250,6 +257,13 @@ This guide introduces common capacitor failure modes and factors that affect com
   </a>
 </p>
 <p align="center"><sub>Capacitor failure modes infographic — click to view the full-size image.</sub></p>
+
+<p align="center">
+  <a href="./Capacitor%20Failure%20Modes%20Infographic-01.jpg">
+    <img src="./Capacitor%20Failure%20Modes%20Infographic-01.jpg" width="60%" alt="Additional capacitor failure modes infographic — version 01">
+  </a>
+</p>
+<p align="center"><sub>Additional capacitor failure modes infographic — Version 01</sub></p>
 
 | Edition | Description | File |
 |---|---|---|
