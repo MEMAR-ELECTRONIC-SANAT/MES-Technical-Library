@@ -110,6 +110,36 @@
 </p>
 <p align="center"><sub>اینفوگرافیک جریان ریپل خازن — بخش دوم</sub></p>
 
+### ۳. مقاومت سری معادل و اندوکتانس سری معادل | ESR & ESL
+
+سند زیر به بررسی دو پارامتر پارازیتی مهم خازن‌ها، یعنی **مقاومت سری معادل (ESR)** و **اندوکتانس سری معادل (ESL)** می‌پردازد. این پارامترها بر امپدانس خازن در حوزه فرکانس، تلفات، پاسخ گذرا، نویز و عملکرد خازن در مدارهای سوئیچینگ و فرکانس بالا اثر می‌گذارند.
+
+| موضوع | فایل |
+|---|---|
+| مقاومت سری معادل و اندوکتانس سری معادل | [Equivalent Series Resistance & Equivalent Series Inductance.pdf](./Equivalent%20Series%20Resistance%20%26%20Equivalent%20Series%20Inductance.pdf) |
+
+### ۴. منحنی وان و قابلیت اطمینان خازن‌ها | Bathtub Curve
+
+منحنی وان (Bathtub Curve) تغییرات نرخ خرابی قطعه را در سه ناحیه اصلی نمایش می‌دهد: خرابی‌های اولیه، دوره نرخ خرابی تقریباً ثابت و دوره فرسودگی. این مفهوم برای تحلیل قابلیت اطمینان و درک ارتباط سازوکارهای خرابی با طول عمر قطعات، از جمله خازن‌های الکترولیتی، کاربرد دارد.
+
+<p align="center">
+  <a href="./Bathtub_Curve.jpg"><img src="./Bathtub_Curve.jpg" width="78%" alt="منحنی وان و سه ناحیه نرخ خرابی"></a>
+</p>
+<p align="center"><sub>منحنی وان — نمایش نواحی خرابی اولیه، عمر مفید و فرسودگی</sub></p>
+
+<p align="center">
+  <a href="./Bathtub_Curve_Electrolytic_Capacitors_FA.jpg"><img src="./Bathtub_Curve_Electrolytic_Capacitors_FA.jpg" width="88%" alt="منحنی وان برای خازن‌های الکترولیتی — نسخه فارسی"></a>
+</p>
+<p align="center"><sub>تفسیر منحنی وان برای خازن‌های الکترولیتی — نسخه فارسی</sub></p>
+
+| نسخه / موضوع | توضیحات | فایل |
+|---|---|---|
+| فارسی | توضیح منحنی وان و کاربرد آن در تحلیل خرابی خازن‌ها | [MES-BATHTUB-FA.pdf](./MES-BATHTUB-FA.pdf) |
+| تصویر مرجع | منحنی عمومی وان | [Bathtub_Curve.jpg](./Bathtub_Curve.jpg) |
+| تصویر آموزشی | منحنی وان برای خازن‌های الکترولیتی | [Bathtub_Curve_Electrolytic_Capacitors_FA.jpg](./Bathtub_Curve_Electrolytic_Capacitors_FA.jpg) |
+
+**نکته مهندسی:** منحنی وان یک مدل مفهومی از رفتار آماری نرخ خرابی در جمعیت قطعات است؛ نباید آن را به‌عنوان پیش‌بینی قطعی عمر یک قطعه منفرد یا جایگزین داده‌های قابلیت اطمینان و شرایط آزمون سازنده در نظر گرفت.
+
 ### ۳. تصاویر و جداول تکمیلی
 
 تصاویر زیر برای مرور سریع نکات، مشاهده اطلاعات جدولی و استفاده در کنار اسناد اصلی ارائه شده‌اند. برای مشاهده نسخه با وضوح کامل، روی هر تصویر کلیک کنید.
@@ -290,6 +320,36 @@ Ripple current is the AC component of current flowing through a capacitor. Curre
   </a>
 </p>
 <p align="center"><sub>Capacitor ripple current infographic — Part 2</sub></p>
+
+### 3. Equivalent Series Resistance and Equivalent Series Inductance | ESR & ESL
+
+This document discusses two important parasitic parameters of capacitors: **equivalent series resistance (ESR)** and **equivalent series inductance (ESL)**. They affect frequency-dependent impedance, power dissipation, transient response, noise, and capacitor performance in switching and high-frequency circuits.
+
+| Topic | File |
+|---|---|
+| Equivalent series resistance and equivalent series inductance | [Equivalent Series Resistance & Equivalent Series Inductance.pdf](./Equivalent%20Series%20Resistance%20%26%20Equivalent%20Series%20Inductance.pdf) |
+
+### 4. Bathtub Curve and Capacitor Reliability
+
+The bathtub curve illustrates the variation of component failure rate across three broad regions: early-life failures, a relatively constant-rate useful-life period, and wear-out. It is a useful reliability-engineering model for understanding failure mechanisms and component lifetime, including those of electrolytic capacitors.
+
+<p align="center">
+  <a href="./Bathtub_Curve.jpg"><img src="./Bathtub_Curve.jpg" width="78%" alt="Bathtub curve showing the three failure-rate regions"></a>
+</p>
+<p align="center"><sub>Bathtub curve — early failures, useful life, and wear-out regions</sub></p>
+
+<p align="center">
+  <a href="./Bathtub_Curve_Electrolytic_Capacitors_FA.jpg"><img src="./Bathtub_Curve_Electrolytic_Capacitors_FA.jpg" width="88%" alt="Bathtub curve for electrolytic capacitors — Persian edition"></a>
+</p>
+<p align="center"><sub>Bathtub curve applied to electrolytic capacitors — Persian educational image</sub></p>
+
+| Edition / subject | Description | File |
+|---|---|---|
+| Persian | Persian explanation of the bathtub curve and its application to capacitor failure analysis | [MES-BATHTUB-FA.pdf](./MES-BATHTUB-FA.pdf) |
+| Reference image | General bathtub curve | [Bathtub_Curve.jpg](./Bathtub_Curve.jpg) |
+| Educational image | Bathtub curve for electrolytic capacitors | [Bathtub_Curve_Electrolytic_Capacitors_FA.jpg](./Bathtub_Curve_Electrolytic_Capacitors_FA.jpg) |
+
+**Engineering note:** The bathtub curve is a conceptual model of the statistical failure-rate behavior of a component population. It should not be treated as a guaranteed lifetime prediction for an individual component or as a substitute for manufacturer reliability data and test conditions.
 
 ### 3. Additional Images and Reference Tables
 
