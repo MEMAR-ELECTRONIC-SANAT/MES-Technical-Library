@@ -61,9 +61,12 @@
 **محتوای موجود:**
 - راهنمای **Capacitor Failure Modes** در دو نسخه فارسی و انگلیسی PDF.
 - اینفوگرافیک حالت‌های خرابی خازن.
-- محتوای آموزشی درباره جریان ریپل و ارتباط آن با ESR و افزایش دمای داخلی.
+- محتوای آموزشی درباره جریان ریپل، ESR، تلفات توان و افزایش دمای داخلی.
+- سند تخصصی **Equivalent Series Resistance & Equivalent Series Inductance** درباره پارامترهای ESR و ESL.
+- راهنمای فارسی **MES-BATHTUB-FA.pdf** درباره منحنی وان و قابلیت اطمینان خازن‌ها.
+- تصاویر منحنی وان عمومی و منحنی وان ویژه خازن‌های الکترولیتی.
 - دو بخش اینفوگرافیک جریان ریپل خازن.
-- تصاویر و جداول تکمیلی فارسی و انگلیسی.
+- تصاویر، یادداشت‌ها و جداول تکمیلی فارسی و انگلیسی.
 
 <p align="center"><a href="./CAP/README.md"><img src="../Images/GitHub-Assets/MES-Project-Card.svg" width="88%" alt="Capacitors — Document Collection"></a></p>
 
@@ -163,7 +166,10 @@ Currently, **Analog**, **CAP**, and **Varistor-VDR** contain documented collecti
 **Available material:**
 - **Capacitor Failure Modes** guide in Persian and English PDF editions.
 - Capacitor failure modes infographic.
-- Educational material explaining ripple current, ESR, and internal temperature rise.
+- Educational material on ripple current, ESR, power dissipation, and internal temperature rise.
+- **Equivalent Series Resistance & Equivalent Series Inductance** document covering ESR and ESL.
+- Persian **MES-BATHTUB-FA.pdf** guide to the bathtub curve and capacitor reliability.
+- General bathtub-curve image and a dedicated electrolytic-capacitor illustration.
 - Two-part capacitor ripple-current infographic.
 - Additional Persian and English images, notes, and reference tables.
 
