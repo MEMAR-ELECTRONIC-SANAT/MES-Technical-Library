@@ -170,7 +170,7 @@ The currently populated technical material is primarily located under **Applicat
 | Category | Current contents | Status |
 |---|---|---|
 | [Analog](Application-Notes/Analog/README.md) | Texas Instruments' *Analog Engineer's Pocket Reference*, the original English reference, and the four-part MES Persian translation with cover images | Documents and Persian translation available |
-| [CAP](Application-Notes/CAP/README.md) | Capacitor Failure Modes guide in Persian and English, failure-mode infographic, and educational material on ripple current, ESR, power loss, internal heating, and supporting tables/images | Documents and educational material available |
+| [CAP](Application-Notes/CAP/README.md) | Capacitor failure and lifetime guides in Persian and English, ESR/ESL reference, ripple-current and heating material, bathtub-curve reliability guide for electrolytic capacitors, infographics, and reference tables | PDF documents and educational material available |
 | [Diode-TVS](Application-Notes/Diode-TVS/) | TVS diodes and transient protection | Directory prepared; documents pending |
 | [Diode-Zener](Application-Notes/Diode-Zener/) | Zener diodes and voltage reference/clamping applications | Directory prepared; documents pending |
 | [Diode](Application-Notes/Diode/) | General-purpose diodes and applications | Directory prepared; documents pending |
