@@ -18,7 +18,7 @@
 | ردیف | دسته‌بندی | حوزه و موضوعات اصلی | وضعیت محتوا |
 |:---:|---|---|:---:|
 | ۱ | [Analog](./Analog/README.md) | مدارهای آنالوگ، تقویت‌کننده‌ها، فیلترها، مراجع ولتاژ، مبدل‌های داده، اندازه‌گیری، نویز و دقت طراحی | دارای مستندات |
-| ۲ | [CAP — Capacitors](./CAP/README.md) | فناوری خازن‌ها، پارامترهای دیتاشیت، جریان ریپل، ESR، تلفات، گرمایش و مکانیزم‌های خرابی | دارای مستندات |
+| ۲ | [CAP — Capacitors](./CAP/README.md) | فناوری و پارامترهای خازن‌ها، جریان ریپل، ESR و ESL، تلفات و گرمایش، مکانیزم‌های خرابی، منحنی وان و قابلیت اطمینان | دارای مستندات |
 | ۳ | [Diode](./Diode/) | دیودهای نیمه‌هادی، یکسوسازی، سوئیچینگ، مشخصه‌های الکتریکی و کاربردهای عمومی | در انتظار محتوا |
 | ۴ | [Diode-TVS](./Diode-TVS/) | دیودهای TVS، مهار اضافه‌ولتاژهای گذرا، حفاظت ESD و حفاظت ورودی مدار | در انتظار محتوا |
 | ۵ | [Diode-Zener](./Diode-Zener/) | دیودهای زنر، تثبیت و مرجع ولتاژ، رگولاسیون ساده و مدارهای محدودکننده | در انتظار محتوا |
@@ -123,7 +123,7 @@ Currently, **Analog**, **CAP**, and **Varistor-VDR** contain documented collecti
 | No. | Category | Scope and main topics | Content status |
 |:---:|---|---|:---:|
 | 1 | [Analog](./Analog/README.md) | Analog circuit design, amplifiers, filters, voltage references, data converters, measurement, noise, and accuracy | Available |
-| 2 | [CAP — Capacitors](./CAP/README.md) | Capacitor technologies, datasheet parameters, ripple current, ESR, power loss, heating, and failure mechanisms | Available |
+| 2 | [CAP — Capacitors](./CAP/README.md) | Capacitor technologies and parameters, ripple current, ESR and ESL, power loss and heating, failure mechanisms, bathtub curve, and reliability | Available |
 | 3 | [Diode](./Diode/) | Semiconductor diodes, rectification, switching, electrical characteristics, and general applications | Planned |
 | 4 | [Diode-TVS](./Diode-TVS/) | TVS diodes, transient-voltage suppression, ESD, and circuit-input protection | Planned |
 | 5 | [Diode-Zener](./Diode-Zener/) | Zener diodes, voltage references and regulation, and limiter circuits | Planned |
