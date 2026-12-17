@@ -132,6 +132,21 @@
 </p>
 <p align="center"><sub>تفسیر منحنی وان برای خازن‌های الکترولیتی — نسخه فارسی</sub></p>
 
+
+<p align="center">
+  <a href="./BATHTUB%20Table%20of%20Contents%20FA.jpg">
+    <img src="./BATHTUB%20Table%20of%20Contents%20FA.jpg" width="88%" alt="فهرست مطالب فارسی راهنمای آموزشی منحنی وان">
+  </a>
+</p>
+<p align="center"><sub>فهرست مطالب راهنمای فارسی منحنی وان — برای مشاهده وضوح کامل کلیک کنید.</sub></p>
+
+<p align="center">
+  <a href="./BATHTUB-poster%20Help%20FA.jpg">
+    <img src="./BATHTUB-poster%20Help%20FA.jpg" width="88%" alt="پوستر آموزشی و راهنمای تصویری منحنی وان برای خازن‌های الکترولیتی">
+  </a>
+</p>
+<p align="center"><sub>پوستر آموزشی و راهنمای تصویری منحنی وان — مرور سریع مراحل خرابی اولیه، عمر مفید و فرسودگی و نکات مرتبط با خازن‌های الکترولیتی.</sub></p>
+
 | نسخه / موضوع | توضیحات | فایل |
 |---|---|---|
 | فارسی | توضیح منحنی وان و کاربرد آن در تحلیل خرابی خازن‌ها | [MES-BATHTUB-FA.pdf](./MES-BATHTUB-FA.pdf) |
@@ -342,6 +357,21 @@ The bathtub curve illustrates the variation of component failure rate across thr
   <a href="./Bathtub_Curve_Electrolytic_Capacitors_FA.jpg"><img src="./Bathtub_Curve_Electrolytic_Capacitors_FA.jpg" width="88%" alt="Bathtub curve for electrolytic capacitors — Persian edition"></a>
 </p>
 <p align="center"><sub>Bathtub curve applied to electrolytic capacitors — Persian educational image</sub></p>
+
+
+<p align="center">
+  <a href="./BATHTUB%20Table%20of%20Contents%20FA.jpg">
+    <img src="./BATHTUB%20Table%20of%20Contents%20FA.jpg" width="88%" alt="Persian table of contents for the Bathtub Curve educational guide">
+  </a>
+</p>
+<p align="center"><sub>Persian guide table of contents — click to view the full-resolution image.</sub></p>
+
+<p align="center">
+  <a href="./BATHTUB-poster%20Help%20FA.jpg">
+    <img src="./BATHTUB-poster%20Help%20FA.jpg" width="88%" alt="Educational poster and visual guide to the bathtub curve in electrolytic capacitors">
+  </a>
+</p>
+<p align="center"><sub>Educational poster and visual reference — a quick overview of early failures, useful life, wear-out, and related electrolytic capacitor considerations.</sub></p>
 
 | Edition / subject | Description | File |
 |---|---|---|
