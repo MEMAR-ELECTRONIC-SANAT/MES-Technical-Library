@@ -41,7 +41,7 @@
 | [IGBT](Application-Notes/IGBT/) | ترانزیستورهای دوقطبی با گیت عایق | پوشه آماده؛ در انتظار افزودن سند |
 | [Transistor](Application-Notes/Transistor/) | ترانزیستورها و مدارهای کاربردی | پوشه آماده؛ در انتظار افزودن سند |
 | [Varistor-VDR](Application-Notes/Varistor-VDR/README.md) | راهنمای انتخاب و کاربرد MOV، نسخه فارسی PDF 1.4، شش اینفوگرافیک و فایل‌های گرافیکی MES؛ README فارسی، انگلیسی و چینی | دارای راهنما و محتوای آموزشی |
-| [Power-Management](Application-Notes/Power-Management/) | مدیریت توان، منابع تغذیه و مدارهای کنترل توان | پوشه آماده؛ در انتظار افزودن سند |
+| [Power-Management](Application-Notes/Power-Management/README.md) | مقاله 20 Power Tips به زبان انگلیسی و ترجمه فارسی MES، همراه با تصاویر معرفی و فهرست مطالب | دارای سند و ترجمه فارسی |
 | [Protection](Application-Notes/Protection/) | حفاظت الکتریکی و الکترونیکی مدارها | پوشه آماده؛ در انتظار افزودن سند |
 | [Microcontrollers](Application-Notes/Microcontrollers/) | میکروکنترلرها و نکات کاربردی طراحی | پوشه آماده؛ در انتظار افزودن سند |
 | [Sensors](Application-Notes/Sensors/) | حسگرها و مدارهای واسط | پوشه آماده؛ در انتظار افزودن سند |
@@ -178,7 +178,7 @@ The currently populated technical material is primarily located under **Applicat
 | [IGBT](Application-Notes/IGBT/) | Insulated-gate bipolar transistors | Directory prepared; documents pending |
 | [Transistor](Application-Notes/Transistor/) | Transistors and practical circuits | Directory prepared; documents pending |
 | [Varistor-VDR](Application-Notes/Varistor-VDR/README_EN.md) | MOV selection and application guide, Persian PDF Version 1.4, six infographics, and MES graphic assets; Persian, English, and Chinese READMEs | Guide and educational material available |
-| [Power-Management](Application-Notes/Power-Management/) | Power management, supplies, and power-control circuits | Directory prepared; documents pending |
+| [Power-Management](Application-Notes/Power-Management/README.md) | 20 Power Tips article and MES Persian translation, with introduction and contents graphics | Documents and Persian translation available |
 | [Protection](Application-Notes/Protection/) | Electrical and electronic circuit protection | Directory prepared; documents pending |
 | [Microcontrollers](Application-Notes/Microcontrollers/) | Microcontrollers and application notes | Directory prepared; documents pending |
 | [Sensors](Application-Notes/Sensors/) | Sensors and interface circuits | Directory prepared; documents pending |
