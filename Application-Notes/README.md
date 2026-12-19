@@ -8,7 +8,7 @@
 
 این بخش از **کتابخانه فنی MES** به گردآوری و دسته‌بندی یادداشت‌های کاربردی سازندگان (Application Notes)، مراجع مهندسی، راهنماهای تخصصی و محتوای آموزشی مرتبط با طراحی و تحلیل مدارهای الکترونیکی اختصاص دارد. ساختار این بخش بر اساس موضوع فنی تنظیم شده است تا دسترسی به اسناد، راهنماها، ترجمه‌ها و منابع تکمیلی آسان باشد.
 
-در حال حاضر، مجموعه‌های **Analog**، **CAP** و **Varistor-VDR** دارای محتوای مستند هستند. سایر پوشه‌ها به‌عنوان ساختار موضوعی کتابخانه ایجاد شده‌اند و پس از انتشار اسناد مربوط، فهرست آن‌ها تکمیل خواهد شد.
+در حال حاضر، مجموعه‌های **Analog**، **CAP**، **Power-Management** و **Varistor-VDR** دارای محتوای مستند هستند. سایر پوشه‌ها به‌عنوان ساختار موضوعی کتابخانه ایجاد شده‌اند و پس از انتشار اسناد مربوط، فهرست آن‌ها تکمیل خواهد شد.
 
 <p align="center"><img src="../Images/GitHub-Assets/MES-Status-Strip.svg" width="100%" alt="MES Technical Library — Application Notes"></p>
 <p align="center"><img src="../Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="فهرست دسته‌بندی‌ها"></p>
@@ -27,7 +27,7 @@
 | ۸ | [Microcontrollers](./Microcontrollers/) | میکروکنترلرها، معماری و واحدهای جانبی (Peripherals)، طراحی سخت‌افزار، تغذیه، کلاک و رابط‌های ارتباطی | در انتظار محتوا |
 | ۹ | [Motor](./Motor/) | اصول و انواع موتورهای الکتریکی، مشخصه‌های عملکردی، انتخاب موتور و ملاحظات کاربردی | در انتظار محتوا |
 | ۱۰ | [Motor-Driver](./Motor-Driver/) | درایور موتور، پل H، کنترل سرعت و جهت، حفاظت و طراحی طبقه قدرت | در انتظار محتوا |
-| ۱۱ | [Power-Management](./Power-Management/) | مدیریت توان، منابع تغذیه، مبدل‌های DC-DC، رگولاتورها، شارژ و توزیع توان | در انتظار محتوا |
+| ۱۱ | [Power-Management](./Power-Management/README.md) | طراحی منابع تغذیه و مدیریت توان؛ شامل مجموعه 20 Power Tips و ترجمه فارسی MES | دارای مستندات |
 | ۱۲ | [Protection](./Protection/) | حفاظت الکتریکی و الکترونیکی، اضافه‌ولتاژ، اضافه‌جریان، اتصال معکوس، ESD و حفاظت ورودی/خروجی | در انتظار محتوا |
 | ۱۳ | [Sensors](./Sensors/) | حسگرها و مبدل‌های اندازه‌گیری، اصول عملکرد، Conditioning، رابط‌ها و طراحی مدار واسط | در انتظار محتوا |
 | ۱۴ | [Servo-Motor](./Servo-Motor/) | سرووموتورها، فیدبک موقعیت، کنترل حرکت، سیگنال فرمان و راه‌اندازی | در انتظار محتوا |
@@ -87,6 +87,20 @@
 
 **[ورود به مجموعه مستندات Varistor-VDR](./Varistor-VDR/README.md)**
 
+### ۴. مدیریت توان و طراحی منابع تغذیه | Power Management
+
+**حوزه موضوعی:** طراحی منابع تغذیه، مدیریت توان، انتخاب قطعات، مسیرهای جریان و زمین، ملاحظات PCB، تلفات و مدیریت حرارتی، اندازه‌گیری و عیب‌یابی.
+
+**محتوای موجود:**
+- مقاله اصلی انگلیسی **20 Power Tips**.
+- ترجمه فارسی تهیه‌شده توسط MES با شناسه مجموعه **MES-PWR20-FA**.
+- تصاویر معرفی، چکیده، فهرست مطالب و نمای کلی نکات به فارسی و انگلیسی.
+- README اختصاصی دوزبانه برای معرفی مجموعه و دسترسی به فایل‌ها.
+
+<p align="center"><a href="./Power-Management/README.md"><img src="../Images/GitHub-Assets/MES-Project-Card.svg" width="88%" alt="Power Management — 20 Power Tips"></a></p>
+
+**[ورود به مجموعه Power Management و 20 Power Tips](./Power-Management/README.md)**
+
 <p align="center"><img src="../Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="راهنمای ساختار و توسعه"></p>
 
 ## ساختار و اصول نگهداری مستندات
@@ -113,7 +127,7 @@
 
 This section of the **MES Technical Library** organizes manufacturer application notes, engineering references, technical guides, and educational resources related to electronic design and analysis. Its directory structure is grouped by technical subject to make documents, translations, and supporting resources easier to find.
 
-Currently, **Analog**, **CAP**, and **Varistor-VDR** contain documented collections. The remaining directories establish the subject taxonomy for future additions; their presence does not imply that documents have already been published.
+Currently, **Analog**, **CAP**, **Power-Management**, and **Varistor-VDR** contain documented collections. The remaining directories establish the subject taxonomy for future additions; their presence does not imply that documents have already been published.
 
 <p align="center"><img src="../Images/GitHub-Assets/MES-Status-Strip.svg" width="100%" alt="MES Technical Library — Application Notes"></p>
 <p align="center"><img src="../Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="Category index"></p>
@@ -132,7 +146,7 @@ Currently, **Analog**, **CAP**, and **Varistor-VDR** contain documented collecti
 | 8 | [Microcontrollers](./Microcontrollers/) | MCU architecture and peripherals, hardware design, power, clocking, and communication interfaces | Planned |
 | 9 | [Motor](./Motor/) | Electric motor principles and types, performance characteristics, selection, and applications | Planned |
 | 10 | [Motor-Driver](./Motor-Driver/) | Motor drivers, H-bridges, speed/direction control, protection, and power-stage design | Planned |
-| 11 | [Power-Management](./Power-Management/) | Power management, supplies, DC-DC converters, regulators, charging, and power distribution | Planned |
+| 11 | [Power-Management](./Power-Management/README.md) | Power-supply design and power management; includes the 20 Power Tips collection and MES Persian translation | Available |
 | 12 | [Protection](./Protection/) | Electrical/electronic protection, overvoltage, overcurrent, reverse polarity, ESD, and I/O protection | Planned |
 | 13 | [Sensors](./Sensors/) | Sensors and transducers, operating principles, signal conditioning, interfaces, and interface circuits | Planned |
 | 14 | [Servo-Motor](./Servo-Motor/) | Servo motors, position feedback, motion control, command signals, and implementation | Planned |
@@ -191,6 +205,20 @@ Currently, **Analog**, **CAP**, and **Varistor-VDR** contain documented collecti
 <p align="center"><a href="./Varistor-VDR/README.md"><img src="../Images/GitHub-Assets/MES-Project-Card.svg" width="88%" alt="Varistor-VDR — Document Collection"></a></p>
 
 **[Open the Varistor-VDR document collection](./Varistor-VDR/README.md)**
+
+### 4. Power Management & Power Supply Design | Power-Management
+
+**Scope:** Power-supply design, power management, component selection, current and ground paths, PCB considerations, power loss and thermal management, measurement, and troubleshooting.
+
+**Available material:**
+- Original English **20 Power Tips** article.
+- MES Persian translation, collection ID **MES-PWR20-FA**.
+- Persian and English introduction, abstract, table-of-contents, and overview graphics.
+- A dedicated bilingual README linking to the collection files.
+
+<p align="center"><a href="./Power-Management/README.md"><img src="../Images/GitHub-Assets/MES-Project-Card.svg" width="88%" alt="Power Management — 20 Power Tips"></a></p>
+
+**[Open the Power Management and 20 Power Tips collection](./Power-Management/README.md)**
 
 <p align="center"><img src="../Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="Documentation guidelines"></p>
 
