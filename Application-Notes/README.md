@@ -4,118 +4,104 @@
 
 <div dir="rtl" align="right">
 
-# یادداشت‌ها و مراجع کاربردی | Application Notes
+# یادداشت‌های کاربردی و مراجع فنی | Application Notes
 
-این بخش از **کتابخانه فنی MES** به گردآوری و دسته‌بندی یادداشت‌های کاربردی سازندگان (Application Notes)، مراجع مهندسی، راهنماهای تخصصی و محتوای آموزشی مرتبط با طراحی و تحلیل مدارهای الکترونیکی اختصاص دارد. ساختار این بخش بر اساس موضوع فنی تنظیم شده است تا دسترسی به اسناد، راهنماها، ترجمه‌ها و منابع تکمیلی آسان باشد.
+این بخش از **کتابخانه فنی MES** مجموعه‌ای از Application Noteهای سازندگان، مراجع مهندسی، راهنماهای تخصصی و محتوای آموزشی در حوزه طراحی و تحلیل مدارهای الکترونیکی را بر اساس موضوع دسته‌بندی می‌کند.
 
-در حال حاضر، مجموعه‌های **Analog**، **CAP**، **Power-Management** و **Varistor-VDR** دارای محتوای مستند هستند. سایر پوشه‌ها به‌عنوان ساختار موضوعی کتابخانه ایجاد شده‌اند و پس از انتشار اسناد مربوط، فهرست آن‌ها تکمیل خواهد شد.
+فهرست زیر با بررسی فایل‌های موجود در مخزن تنظیم شده است. دسته‌های «دارای مستندات» شامل PDF، تصاویر آموزشی یا README اختصاصی هستند؛ پوشه‌های «ساختار اولیه» فعلاً فقط برای توسعه و افزودن محتوای آینده ایجاد شده‌اند.
 
 <p align="center"><img src="../Images/GitHub-Assets/MES-Status-Strip.svg" width="100%" alt="MES Technical Library — Application Notes"></p>
-<p align="center"><img src="../Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="فهرست دسته‌بندی‌ها"></p>
 
 ## فهرست دسته‌بندی‌ها
 
-| ردیف | دسته‌بندی | حوزه و موضوعات اصلی | وضعیت محتوا |
+| ردیف | دسته | موضوعات اصلی | وضعیت |
 |:---:|---|---|:---:|
-| ۱ | [Analog](./Analog/README.md) | مدارهای آنالوگ، تقویت‌کننده‌ها، فیلترها، مراجع ولتاژ، مبدل‌های داده، اندازه‌گیری، نویز و دقت طراحی | دارای مستندات |
-| ۲ | [CAP — Capacitors](./CAP/README.md) | فناوری و پارامترهای خازن‌ها، جریان ریپل، ESR و ESL، تلفات و گرمایش، مکانیزم‌های خرابی، منحنی وان و قابلیت اطمینان | دارای مستندات |
-| ۳ | [Diode](./Diode/) | دیودهای نیمه‌هادی، یکسوسازی، سوئیچینگ، مشخصه‌های الکتریکی و کاربردهای عمومی | در انتظار محتوا |
-| ۴ | [Diode-TVS](./Diode-TVS/) | دیودهای TVS، مهار اضافه‌ولتاژهای گذرا، حفاظت ESD و حفاظت ورودی مدار | در انتظار محتوا |
-| ۵ | [Diode-Zener](./Diode-Zener/) | دیودهای زنر، تثبیت و مرجع ولتاژ، رگولاسیون ساده و مدارهای محدودکننده | در انتظار محتوا |
-| ۶ | [IGBT](./IGBT/) | ترانزیستورهای دوقطبی با گیت عایق، سوئیچینگ توان، درایو گیت و ملاحظات حرارتی | در انتظار محتوا |
-| ۷ | [MOSFET](./MOSFET/) | MOSFETهای قدرت، مشخصه‌های هدایت و سوئیچینگ، انتخاب قطعه، درایو گیت و تلفات | در انتظار محتوا |
-| ۸ | [Microcontrollers](./Microcontrollers/) | میکروکنترلرها، معماری و واحدهای جانبی (Peripherals)، طراحی سخت‌افزار، تغذیه، کلاک و رابط‌های ارتباطی | در انتظار محتوا |
-| ۹ | [Motor](./Motor/) | اصول و انواع موتورهای الکتریکی، مشخصه‌های عملکردی، انتخاب موتور و ملاحظات کاربردی | در انتظار محتوا |
-| ۱۰ | [Motor-Driver](./Motor-Driver/) | درایور موتور، پل H، کنترل سرعت و جهت، حفاظت و طراحی طبقه قدرت | در انتظار محتوا |
-| ۱۱ | [Power-Management](./Power-Management/README.md) | طراحی منابع تغذیه و مدیریت توان؛ شامل مجموعه 20 Power Tips و ترجمه فارسی MES | دارای مستندات |
-| ۱۲ | [Protection](./Protection/) | حفاظت الکتریکی و الکترونیکی، اضافه‌ولتاژ، اضافه‌جریان، اتصال معکوس، ESD و حفاظت ورودی/خروجی | در انتظار محتوا |
-| ۱۳ | [Sensors](./Sensors/) | حسگرها و مبدل‌های اندازه‌گیری، اصول عملکرد، Conditioning، رابط‌ها و طراحی مدار واسط | در انتظار محتوا |
-| ۱۴ | [Servo-Motor](./Servo-Motor/) | سرووموتورها، فیدبک موقعیت، کنترل حرکت، سیگنال فرمان و راه‌اندازی | در انتظار محتوا |
-| ۱۵ | [Stepper-Motor](./Stepper-Motor/) | موتورهای پله‌ای، انواع Bipolar/Unipolar، میکرو‌استپ، درایور و کنترل حرکت | در انتظار محتوا |
-| ۱۶ | [Transistor](./Transistor/) | ترانزیستورهای BJT و قطعات نیمه‌هادی مرتبط، بایاس، تقویت، سوئیچینگ و انتخاب قطعه | در انتظار محتوا |
-| ۱۷ | [Varistor-VDR](./Varistor-VDR/README.md) | وریستورهای MOV، حفاظت در برابر اضافه‌ولتاژ گذرا، پارامترهای دیتاشیت و طراحی حفاظتی | دارای مستندات |
+| ۱ | [Analog](./Analog/README.md) | طراحی و تحلیل مدارهای آنالوگ، تقویت‌کننده، فیلتر، مرجع ولتاژ و اندازه‌گیری | دارای مستندات |
+| ۲ | [CAP — Capacitors](./CAP/README.md) | پارامترهای خازن، ESR/ESL، جریان ریپل، تلفات، خرابی و قابلیت اطمینان | دارای مستندات |
+| ۳ | [Diode](./Diode/) | دیودهای نیمه‌هادی، یکسوسازی و سوئیچینگ | ساختار اولیه |
+| ۴ | [Diode-TVS](./Diode-TVS/README.md) | مهار اضافه‌ولتاژ گذرا، حفاظت ESD و حفاظت خودرویی با TVS | دارای مستندات |
+| ۵ | [Diode-Zener](./Diode-Zener/) | دیود زنر، مرجع و تثبیت ولتاژ | ساختار اولیه |
+| ۶ | [IGBT](./IGBT/) | سوئیچینگ توان، درایو گیت و طراحی حرارتی | ساختار اولیه |
+| ۷ | [MOSFET](./MOSFET/) | انتخاب MOSFET، مشخصه‌های سوئیچینگ، درایو گیت و تلفات | ساختار اولیه |
+| ۸ | [Microcontrollers](./Microcontrollers/) | معماری MCU، سخت‌افزار، تغذیه، کلاک و رابط‌های ارتباطی | ساختار اولیه |
+| ۹ | [Motor](./Motor/) | انواع موتورهای الکتریکی، مشخصه‌ها و انتخاب موتور | ساختار اولیه |
+| ۱۰ | [Motor-Driver](./Motor-Driver/) | درایور موتور، پل H، کنترل سرعت و حفاظت طبقه قدرت | ساختار اولیه |
+| ۱۱ | [Power-Management](./Power-Management/README.md) | طراحی منبع تغذیه، مدیریت توان، نکات طراحی و عیب‌یابی | دارای مستندات |
+| ۱۲ | [Protection](./Protection/) | حفاظت اضافه‌ولتاژ، اضافه‌جریان، ESD و حفاظت ورودی/خروجی | ساختار اولیه |
+| ۱۳ | [Sensors](./Sensors/) | حسگرها، اصول عملکرد، Signal Conditioning و مدارهای واسط | ساختار اولیه |
+| ۱۴ | [Servo-Motor](./Servo-Motor/) | سرووموتور، فیدبک موقعیت و کنترل حرکت | ساختار اولیه |
+| ۱۵ | [Stepper-Motor](./Stepper-Motor/) | موتور پله‌ای، Microstepping، درایور و کنترل حرکت | ساختار اولیه |
+| ۱۶ | [Transistor](./Transistor/) | BJT، بایاس، تقویت، سوئیچینگ و انتخاب قطعه | ساختار اولیه |
+| ۱۷ | [Varistor-VDR](./Varistor-VDR/README.md) | وریستور MOV، حفاظت گذرا و پارامترهای طراحی حفاظتی | دارای مستندات |
 
-> **راهنمای وضعیت:** «دارای مستندات» یعنی در پوشه، فایل‌ها و محتوای قابل استفاده ثبت شده است. «در انتظار محتوا» به معنی ایجاد پوشه برای توسعه آتی است و لزوماً به معنی وجود Application Note یا سند منتشرشده نیست.
+## مجموعه‌های دارای مستندات
 
-## معرفی مجموعه‌های دارای مستندات
+### ۱. مدارهای آنالوگ | Analog
 
-### ۱. مدارها و مهندسی آنالوگ | Analog
+**مجموعه:** [Analog Engineer's Pocket Reference](./Analog/Analog%20Engineer's%20Pocket%20Reference/README.md) از Texas Instruments (TI)
 
-**حوزه موضوعی:** مبانی طراحی و تحلیل مدارهای آنالوگ، تقویت‌کننده‌ها، فیلترها، مراجع ولتاژ، مبدل‌های داده، اندازه‌گیری، نویز و ملاحظات دقت.
-
-**مستندات و محتوای موجود:**
-- کتاب **Analog Engineer's Pocket Reference** منتشرشده توسط Texas Instruments (TI).
+محتویات موجود:
 - نسخه اصلی انگلیسی PDF.
-- ترجمه فارسی تهیه‌شده توسط MES در چهار بخش PDF.
-- تصاویر جلد نسخه اصلی و چهار بخش ترجمه فارسی.
-- صفحه معرفی و فهرست فایل‌های مجموعه در پوشه اختصاصی کتاب.
+- ترجمه فارسی MES در چهار بخش PDF.
+- تصاویر جلد نسخه اصلی و چهار بخش ترجمه.
+- تصاویر فهرست مطالب و صفحه معرفی مجموعه.
 
-<p align="center"><a href="./Analog/Analog%20Engineer's%20Pocket%20Reference/README.md"><img src="../Images/GitHub-Assets/MES-Project-Card.svg" width="88%" alt="Analog Engineer's Pocket Reference"></a></p>
+### ۲. خازن‌ها | CAP
 
-**[مشاهده مجموعه Analog Engineer's Pocket Reference](./Analog/Analog%20Engineer's%20Pocket%20Reference/README.md)**
+**صفحه مجموعه:** [CAP — Capacitors](./CAP/README.md)
 
-### ۲. خازن‌ها | Capacitors (CAP)
-
-**حوزه موضوعی:** پارامترهای الکتریکی خازن، جریان ریپل (Ripple Current)، مقاومت سری معادل (ESR)، تلفات توان، گرمایش داخلی، مکانیزم‌های خرابی و نکات انتخاب و طراحی.
-
-**محتوای موجود:**
-- راهنمای **Capacitor Failure Modes** در دو نسخه فارسی و انگلیسی PDF.
-- اینفوگرافیک حالت‌های خرابی خازن.
-- محتوای آموزشی درباره جریان ریپل، ESR، تلفات توان و افزایش دمای داخلی.
-- سند تخصصی **Equivalent Series Resistance & Equivalent Series Inductance** درباره پارامترهای ESR و ESL.
+محتویات موجود:
+- راهنمای **Capacitor Failure Modes** به زبان فارسی و انگلیسی.
+- مستند **Equivalent Series Resistance & Equivalent Series Inductance** درباره ESR و ESL.
 - راهنمای فارسی **MES-BATHTUB-FA.pdf** درباره منحنی وان و قابلیت اطمینان خازن‌ها.
-- تصاویر منحنی وان عمومی و منحنی وان ویژه خازن‌های الکترولیتی.
-- دو بخش اینفوگرافیک جریان ریپل خازن.
-- تصاویر، یادداشت‌ها و جداول تکمیلی فارسی و انگلیسی.
+- اینفوگرافیک حالت‌های خرابی خازن، جریان ریپل و تصاویر منحنی وان.
+- تصاویر معرفی، فهرست مطالب، جدول‌ها و مطالب آموزشی تکمیلی.
 
-<p align="center"><a href="./CAP/README.md"><img src="../Images/GitHub-Assets/MES-Project-Card.svg" width="88%" alt="Capacitors — Document Collection"></a></p>
+### ۳. حفاظت با دیود TVS | Diode-TVS
 
-**[ورود به مجموعه مستندات CAP](./CAP/README.md)**
+**صفحه دسته‌بندی:** [Diode-TVS](./Diode-TVS/README.md)
 
-### ۳. وریستورها | Varistor / VDR
+مجموعه مستند موجود:
+- [Protection of Automotive Application — حفاظت خودرویی با یک TVS نامتقارن](./Diode-TVS/Protection%20of%20Automotive%20Application/README.md)
+- مقاله اصلی انگلیسی **Protection_of_Automotive_Application_by_a_Single_Asymmetric_TVS.pdf**.
+- سند فارسی **TVS-ASYM-FA V1_1.pdf**.
+- تصاویر معرفی فارسی و انگلیسی، فهرست مطالب و تصویر آموزشی حفاظت خودرویی.
 
-**حوزه موضوعی:** انتخاب و کاربرد وریستورهای اکسید فلزی (MOV)، حفاظت در برابر اضافه‌ولتاژهای گذرا، تفسیر پارامترهای دیتاشیت و اصول طراحی حفاظتی.
+این مجموعه به کاربرد TVS نامتقارن در حفاظت مدارهای خودرویی می‌پردازد. انتخاب قطعه باید با توجه به پروفایل گذرا، ولتاژ کاری، جریان/انرژی ضربه و ولتاژ محدودسازی (Clamping Voltage, Vc) انجام شود.
 
-**مستندات و محتوای موجود:**
-- راهنمای جامع انتخاب و کاربرد وریستور، نسخه فارسی PDF 1.4.
-- معرفی ساختار MOV، منحنی V–I و پارامترهای MCOV، ولتاژ کلمپینگ، جریان ضربه‌ای و انرژی.
-- شش اینفوگرافیک آموزشی و تصویر جلد راهنما.
-- فایل‌های گرافیکی SVG اختصاصی MES.
-- راهنماهای فارسی، انگلیسی و چینی (README).
+### ۴. مدیریت توان | Power-Management
 
-<p align="center"><a href="./Varistor-VDR/README.md"><img src="../Images/GitHub-Assets/MES-Project-Card.svg" width="88%" alt="Varistor-VDR — Document Collection"></a></p>
+**صفحه دسته‌بندی:** [Power-Management](./Power-Management/README.md)
 
-**[ورود به مجموعه مستندات Varistor-VDR](./Varistor-VDR/README.md)**
+**مجموعه موجود:** [20 Power Tips](./Power-Management/20%20Power%20Tips/README.md)
 
-### ۴. مدیریت توان و طراحی منابع تغذیه | Power Management
-
-**حوزه موضوعی:** طراحی منابع تغذیه، مدیریت توان، انتخاب قطعات، مسیرهای جریان و زمین، ملاحظات PCB، تلفات و مدیریت حرارتی، اندازه‌گیری و عیب‌یابی.
-
-**محتوای موجود:**
+محتویات موجود:
 - مقاله اصلی انگلیسی **20 Power Tips**.
-- ترجمه فارسی تهیه‌شده توسط MES با شناسه مجموعه **MES-PWR20-FA**.
-- تصاویر معرفی، چکیده، فهرست مطالب و نمای کلی نکات به فارسی و انگلیسی.
-- README اختصاصی دوزبانه برای معرفی مجموعه و دسترسی به فایل‌ها.
+- ترجمه فارسی MES با شناسه **MES-PWR20-FA**.
+- تصاویر معرفی و چکیده، فهرست مطالب و نمای کلی نکات به فارسی و انگلیسی.
 
-<p align="center"><a href="./Power-Management/README.md"><img src="../Images/GitHub-Assets/MES-Project-Card.svg" width="88%" alt="Power Management — 20 Power Tips"></a></p>
+### ۵. وریستورها | Varistor-VDR
 
-**[ورود به مجموعه Power Management و 20 Power Tips](./Power-Management/README.md)**
+**صفحه مجموعه:** [Varistor-VDR](./Varistor-VDR/README.md)
 
-<p align="center"><img src="../Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="راهنمای ساختار و توسعه"></p>
+محتویات موجود:
+- راهنمای فارسی **MES-Varistor-Guide-FA v1_4.pdf**.
+- توضیح ساختار MOV، منحنی V–I و پارامترهای MCOV، ولتاژ محدودسازی، جریان ضربه‌ای و انرژی.
+- تصاویر جلد و اینفوگرافیک‌های آموزشی.
+- READMEهای فارسی، انگلیسی و چینی و فایل‌های گرافیکی SVG اختصاصی MES.
 
-## ساختار و اصول نگهداری مستندات
+## اصول نگهداری و ثبت اسناد
 
 - هر موضوع فنی در پوشه مستقل خود نگهداری می‌شود.
-- فایل README.md هر مجموعه باید هدف، دامنه موضوعی، فهرست فایل‌ها و منابع اصلی را معرفی کند.
-- عنوان اصلی سند، سازنده یا ناشر، شماره سند، Revision/Version و پیوند منبع رسمی تا حد امکان ثبت شود.
-- نسخه اصلی و ترجمه فارسی باید به‌وضوح از یکدیگر تفکیک و به هم ارجاع داده شوند.
-- تصاویر، نمودارها و فایل‌های جانبی در پوشه مرتبط همان مجموعه قرار گیرند.
-- پس از افزودن محتوای جدید، این نمایه و وضعیت دسته‌بندی مربوطه به‌روزرسانی شود.
-- حقوق نشر و شرایط بازتوزیع هر سند جداگانه بررسی شود؛ رایگان بودن دریافت فایل لزوماً مجوز بازنشر آن نیست.
+- README اختصاصی مجموعه، دامنه موضوع، فایل‌های موجود و منابع را معرفی می‌کند.
+- در صورت دسترس بودن، نام سازنده/ناشر، شماره سند، Revision/Version، تاریخ و لینک منبع اصلی ثبت شود.
+- نسخه اصلی و ترجمه MES باید از یکدیگر تفکیک و به هم ارجاع داده شوند.
+- حقوق نشر و شرایط بازتوزیع هر سند جداگانه بررسی شود؛ دسترسی رایگان به فایل به‌تنهایی مجوز بازنشر نیست.
+- پس از افزودن سند یا ترجمه، این نمایه و وضعیت دسته مربوطه به‌روزرسانی شود.
 
 ## مشارکت و پیشنهاد منبع
 
-برای معرفی Application Note جدید، افزودن مرجع معتبر، اصلاح مشخصات سند یا گزارش اشکال ترجمه، از بخش [Issues مخزن](https://github.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/issues) استفاده کنید. در پیشنهاد خود، عنوان سند، ناشر یا سازنده، شماره یا Revision و لینک رسمی منبع را درج کنید.
+برای معرفی Application Note، افزودن منبع معتبر، اصلاح مشخصات یا گزارش اشکال ترجمه، از [Issues مخزن](https://github.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/issues) استفاده کنید. عنوان، ناشر/سازنده، شماره یا Revision و لینک رسمی منبع را در پیشنهاد درج کنید.
 
 </div>
 
@@ -125,127 +111,113 @@
 
 # Application Notes & Technical References
 
-This section of the **MES Technical Library** organizes manufacturer application notes, engineering references, technical guides, and educational resources related to electronic design and analysis. Its directory structure is grouped by technical subject to make documents, translations, and supporting resources easier to find.
+This section of the **MES Technical Library** organizes manufacturer application notes, engineering references, technical guides, and educational resources by electronic-design topic.
 
-Currently, **Analog**, **CAP**, **Power-Management**, and **Varistor-VDR** contain documented collections. The remaining directories establish the subject taxonomy for future additions; their presence does not imply that documents have already been published.
+This index is based on the files currently present in the repository. Categories marked **Documented** contain PDFs, technical images, or dedicated README pages. **Initial structure** means the directory is currently reserved for future additions.
 
 <p align="center"><img src="../Images/GitHub-Assets/MES-Status-Strip.svg" width="100%" alt="MES Technical Library — Application Notes"></p>
-<p align="center"><img src="../Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="Category index"></p>
 
 ## Category Index
 
-| No. | Category | Scope and main topics | Content status |
+| No. | Category | Scope | Status |
 |:---:|---|---|:---:|
-| 1 | [Analog](./Analog/README.md) | Analog circuit design, amplifiers, filters, voltage references, data converters, measurement, noise, and accuracy | Available |
-| 2 | [CAP — Capacitors](./CAP/README.md) | Capacitor technologies and parameters, ripple current, ESR and ESL, power loss and heating, failure mechanisms, bathtub curve, and reliability | Available |
-| 3 | [Diode](./Diode/) | Semiconductor diodes, rectification, switching, electrical characteristics, and general applications | Planned |
-| 4 | [Diode-TVS](./Diode-TVS/) | TVS diodes, transient-voltage suppression, ESD, and circuit-input protection | Planned |
-| 5 | [Diode-Zener](./Diode-Zener/) | Zener diodes, voltage references and regulation, and limiter circuits | Planned |
-| 6 | [IGBT](./IGBT/) | Insulated-gate bipolar transistors, power switching, gate driving, and thermal design | Planned |
-| 7 | [MOSFET](./MOSFET/) | Power MOSFETs, conduction and switching characteristics, selection, gate driving, and losses | Planned |
-| 8 | [Microcontrollers](./Microcontrollers/) | MCU architecture and peripherals, hardware design, power, clocking, and communication interfaces | Planned |
-| 9 | [Motor](./Motor/) | Electric motor principles and types, performance characteristics, selection, and applications | Planned |
-| 10 | [Motor-Driver](./Motor-Driver/) | Motor drivers, H-bridges, speed/direction control, protection, and power-stage design | Planned |
-| 11 | [Power-Management](./Power-Management/README.md) | Power-supply design and power management; includes the 20 Power Tips collection and MES Persian translation | Available |
-| 12 | [Protection](./Protection/) | Electrical/electronic protection, overvoltage, overcurrent, reverse polarity, ESD, and I/O protection | Planned |
-| 13 | [Sensors](./Sensors/) | Sensors and transducers, operating principles, signal conditioning, interfaces, and interface circuits | Planned |
-| 14 | [Servo-Motor](./Servo-Motor/) | Servo motors, position feedback, motion control, command signals, and implementation | Planned |
-| 15 | [Stepper-Motor](./Stepper-Motor/) | Stepper motors, bipolar/unipolar types, microstepping, drivers, and motion control | Planned |
-| 16 | [Transistor](./Transistor/) | BJT transistors and related semiconductor devices, biasing, amplification, switching, and selection | Planned |
-| 17 | [Varistor-VDR](./Varistor-VDR/README.md) | MOV varistors, transient-overvoltage protection, datasheet parameters, and protection design | Available |
-
-> **Status:** “Available” means usable files and documented material are present. “Planned” identifies a directory reserved for future content; it does not indicate that an application note or published document is already available.
+| 1 | [Analog](./Analog/README.md) | Analog circuit design and analysis, amplifiers, filters, voltage references, and measurement | Documented |
+| 2 | [CAP — Capacitors](./CAP/README.md) | Capacitor parameters, ESR/ESL, ripple current, losses, failure modes, and reliability | Documented |
+| 3 | [Diode](./Diode/) | Semiconductor diodes, rectification, and switching | Initial structure |
+| 4 | [Diode-TVS](./Diode-TVS/README.md) | Transient-voltage suppression, ESD, and automotive TVS protection | Documented |
+| 5 | [Diode-Zener](./Diode-Zener/) | Zener diodes, voltage references, and regulation | Initial structure |
+| 6 | [IGBT](./IGBT/) | Power switching, gate driving, and thermal design | Initial structure |
+| 7 | [MOSFET](./MOSFET/) | MOSFET selection, switching characteristics, gate driving, and losses | Initial structure |
+| 8 | [Microcontrollers](./Microcontrollers/) | MCU architecture, hardware, power, clocking, and communication interfaces | Initial structure |
+| 9 | [Motor](./Motor/) | Electric motor types, characteristics, and selection | Initial structure |
+| 10 | [Motor-Driver](./Motor-Driver/) | Motor drivers, H-bridges, speed control, and power-stage protection | Initial structure |
+| 11 | [Power-Management](./Power-Management/README.md) | Power-supply design, power management, design tips, and troubleshooting | Documented |
+| 12 | [Protection](./Protection/) | Overvoltage, overcurrent, ESD, and I/O protection | Initial structure |
+| 13 | [Sensors](./Sensors/) | Sensors, operating principles, signal conditioning, and interface circuits | Initial structure |
+| 14 | [Servo-Motor](./Servo-Motor/) | Servo motors, position feedback, and motion control | Initial structure |
+| 15 | [Stepper-Motor](./Stepper-Motor/) | Stepper motors, microstepping, drivers, and motion control | Initial structure |
+| 16 | [Transistor](./Transistor/) | BJTs, biasing, amplification, switching, and component selection | Initial structure |
+| 17 | [Varistor-VDR](./Varistor-VDR/README.md) | MOV varistors, transient protection, and protection-design parameters | Documented |
 
 ## Documented Collections
 
-### 1. Analog Circuits & Engineering | Analog
+### 1. Analog Circuits | Analog
 
-**Scope:** Analog circuit fundamentals and analysis, amplifiers, filters, voltage references, data converters, measurement, noise, and accuracy considerations.
+**Collection:** [Analog Engineer's Pocket Reference](./Analog/Analog%20Engineer's%20Pocket%20Reference/README.md), published by Texas Instruments (TI).
 
-**Available material:**
-- **Analog Engineer's Pocket Reference**, published by Texas Instruments (TI).
-- Original English PDF edition.
+Available files:
+- Original English PDF.
 - MES Persian translation in four PDF parts.
-- Cover images for the original reference and all four translated parts.
-- A dedicated collection page and file catalog.
-
-<p align="center"><a href="./Analog/Analog%20Engineer's%20Pocket%20Reference/README.md"><img src="../Images/GitHub-Assets/MES-Project-Card.svg" width="88%" alt="Analog Engineer's Pocket Reference"></a></p>
-
-**[Open Analog Engineer's Pocket Reference](./Analog/Analog%20Engineer's%20Pocket%20Reference/README.md)**
+- Cover images for the original reference and translated parts.
+- Table-of-contents images and collection introduction.
 
 ### 2. Capacitors | CAP
 
-**Scope:** Capacitor electrical parameters, ripple current, equivalent series resistance (ESR), power dissipation, internal heating, failure mechanisms, and component selection.
+**Collection page:** [CAP — Capacitors](./CAP/README.md)
 
-**Available material:**
-- **Capacitor Failure Modes** guide in Persian and English PDF editions.
-- Capacitor failure modes infographic.
-- Educational material on ripple current, ESR, power dissipation, and internal temperature rise.
-- **Equivalent Series Resistance & Equivalent Series Inductance** document covering ESR and ESL.
+Available files:
+- **Capacitor Failure Modes** guide in Persian and English.
+- **Equivalent Series Resistance & Equivalent Series Inductance** reference on ESR and ESL.
 - Persian **MES-BATHTUB-FA.pdf** guide to the bathtub curve and capacitor reliability.
-- General bathtub-curve image and a dedicated electrolytic-capacitor illustration.
-- Two-part capacitor ripple-current infographic.
-- Additional Persian and English images, notes, and reference tables.
+- Failure-mode, ripple-current, and bathtub-curve infographics.
+- Introduction, contents, tables, and additional educational material.
 
-<p align="center"><a href="./CAP/README.md"><img src="../Images/GitHub-Assets/MES-Project-Card.svg" width="88%" alt="Capacitors — Document Collection"></a></p>
+### 3. TVS Diode Protection | Diode-TVS
 
-**[Open the CAP document collection](./CAP/README.md)**
+**Category page:** [Diode-TVS](./Diode-TVS/README.md)
 
-### 3. Varistors | Varistor / VDR
+Documented collection:
+- [Protection of Automotive Application — Protection using a Single Asymmetric TVS](./Diode-TVS/Protection%20of%20Automotive%20Application/README.md)
+- Original **Protection_of_Automotive_Application_by_a_Single_Asymmetric_TVS.pdf**.
+- Persian **TVS-ASYM-FA V1_1.pdf**.
+- Persian and English introduction graphics, table-of-contents images, and automotive TVS protection illustration.
 
-**Scope:** Metal-oxide varistor (MOV) selection and application, transient-overvoltage protection, datasheet interpretation, and protection-circuit design.
+The collection discusses asymmetric TVS protection in automotive applications. Device selection should consider the transient profile, operating voltage, surge current/energy, and clamping voltage (Vc).
 
-**Available material:**
-- Persian Varistor Selection and Application Guide, PDF Version 1.4.
-- MOV construction, V–I characteristics, and key parameters including MCOV, clamping voltage, surge current, and energy rating.
-- Six educational infographics and the guide cover image.
-- MES-branded SVG graphic assets.
-- Persian, English, and Chinese README guides.
+### 4. Power Management | Power-Management
 
-<p align="center"><a href="./Varistor-VDR/README.md"><img src="../Images/GitHub-Assets/MES-Project-Card.svg" width="88%" alt="Varistor-VDR — Document Collection"></a></p>
+**Category page:** [Power-Management](./Power-Management/README.md)
 
-**[Open the Varistor-VDR document collection](./Varistor-VDR/README.md)**
+**Available collection:** [20 Power Tips](./Power-Management/20%20Power%20Tips/README.md)
 
-### 4. Power Management & Power Supply Design | Power-Management
-
-**Scope:** Power-supply design, power management, component selection, current and ground paths, PCB considerations, power loss and thermal management, measurement, and troubleshooting.
-
-**Available material:**
+Available files:
 - Original English **20 Power Tips** article.
 - MES Persian translation, collection ID **MES-PWR20-FA**.
-- Persian and English introduction, abstract, table-of-contents, and overview graphics.
-- A dedicated bilingual README linking to the collection files.
+- Persian and English introduction, abstract, table-of-contents, and tips-overview images.
 
-<p align="center"><a href="./Power-Management/README.md"><img src="../Images/GitHub-Assets/MES-Project-Card.svg" width="88%" alt="Power Management — 20 Power Tips"></a></p>
+### 5. Varistors | Varistor-VDR
 
-**[Open the Power Management and 20 Power Tips collection](./Power-Management/README.md)**
+**Collection page:** [Varistor-VDR](./Varistor-VDR/README.md)
 
-<p align="center"><img src="../Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="Documentation guidelines"></p>
+Available files:
+- Persian **MES-Varistor-Guide-FA v1_4.pdf**.
+- MOV construction, V–I curve, and key parameters: MCOV, clamping voltage, surge current, and energy rating.
+- Cover image and educational infographics.
+- Persian, English, and Chinese README files and MES-branded SVG assets.
 
-## Documentation Structure and Maintenance
+## Document Maintenance
 
 - Keep each technical subject in its own directory.
-- Each collection should include a README.md describing its purpose, scope, file catalog, and primary sources.
-- Record the original title, publisher/manufacturer, document number, revision/version, and official source URL whenever available.
-- Clearly distinguish original publications from Persian translations and cross-reference related editions.
-- Store supporting images, diagrams, and assets with the relevant collection.
-- Update this index and the category status whenever new material is added.
-- Check copyright and redistribution terms for every document. Free access does not automatically grant redistribution rights.
+- Each collection README should describe its scope, available files, and source references.
+- Record manufacturer/publisher, document number, revision/version, date, and original source link when available.
+- Clearly distinguish original publications from MES translations and cross-link related editions.
+- Check copyright and redistribution conditions for each document; free access alone does not grant redistribution rights.
+- Update this index and the category status whenever a document or translation is added.
 
 ## Contributions and Source Suggestions
 
-To suggest a new application note, add a reliable reference, correct document metadata, or report a translation issue, please use the repository [Issues](https://github.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/issues). Include the document title, publisher/manufacturer, document number or revision, and official source URL.
+Use the repository [Issues](https://github.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/issues) to suggest an application note, submit a reliable reference, correct document metadata, or report a translation issue. Include the document title, publisher/manufacturer, document number or revision, and official source link.
 
 </div>
 
-<p align="center"><img src="../Images/GitHub-Assets/MES-Thank-You-Footer.svg" width="100%" alt="Thank you for visiting MES"></p>
-<div align="center">
+<p align="center"><img src="../Images/GitHub-Assets/MES_Animated_Logo_640x480.svg" width="300" alt="Memar Electronic Sanat — MES"></p>
 
-**معمار الکترونیک صنعت | MEMAR ELECTRONIC SANAT (MES)**
+<p align="center"><b>معمار الکترونیک صنعت | MEMAR ELECTRONIC SANAT (MES)</b><br>
+همراه شما در مسیر طراحی و ساخت مدارهای مطمئن</p>
 
-همراه شما در مسیر طراحی و ساخت مدارهای مطمئن
-
-[GitHub](https://github.com/MEMAR-ELECTRONIC-SANAT) · [Telegram](https://t.me/Memar_Electronic) · [Instagram](https://www.instagram.com/Memar.Electronic) · [Email](mailto:Memari.h@gmail.com)
-
-</div>
-<p align="center"><img src="../Images/GitHub-Assets/MES_Animated_Logo_640x480.svg" width="160" alt="MES Animated Logo"></p>
+<p align="center">
+<a href="https://github.com/MEMAR-ELECTRONIC-SANAT">GitHub</a> ·
+<a href="https://t.me/Memar_Electronic">Telegram</a> ·
+<a href="https://www.instagram.com/Memar.Electronic">Instagram</a> ·
+<a href="mailto:Memari.h@gmail.com">Email</a>
+</p>
