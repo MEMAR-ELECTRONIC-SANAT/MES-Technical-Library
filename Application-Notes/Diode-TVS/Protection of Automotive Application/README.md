@@ -1,8 +1,4 @@
 <p align="center">
-  <img src="../../../Images/GitHub-Assets/MES-Hero-Banner.svg" width="100%" alt="MES — Memar Electronic Sanat | Automotive Circuit Protection">
-</p>
-
-<p align="center">
   <img src="../../../Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES electronic circuit divider">
 </p>
 
@@ -12,52 +8,50 @@
 
 ## معرفی مجموعه
 
-این مجموعه به حفاظت خطوط و مدارهای الکترونیکی خودرو در برابر گذراهای ولتاژی و پالس‌های مخرب اختصاص دارد. محور اصلی مستند، استفاده از **یک دیود TVS نامتقارن (Single Asymmetric TVS)** برای حفاظت کاربردهای خودرویی است.
+این مجموعه به حفاظت مدارها و خطوط تغذیه الکترونیکی خودرو در برابر گذراهای ولتاژی و پالس‌های مخرب اختصاص دارد. موضوع اصلی مستند، استفاده از **یک دیود TVS نامتقارن (Single Asymmetric TVS)** برای حفاظت کاربردهای خودرویی است.
 
-محتوای پوشه شامل مستند اصلی انگلیسی، نسخه فارسی، تصاویر معرفی و راهنمای محتوای سند است.
-
-<p align="center">
-  <img src="Protection_of_Automotive_TVS.jpg" width="85%" alt="نمای گرافیکی حفاظت خودرویی با دیود TVS">
-</p>
+در این پوشه، سند فنی اصلی انگلیسی، ترجمه فارسی آن و تصاویر راهنمای موضوع و محتوای مستند گردآوری شده‌اند. برای آشنایی سریع با کاربرد TVS در حفاظت خودرویی، اینفوگرافیک MES را مشاهده کنید.
 
 <p align="center">
-  <img src="Introduction%20FA.jpg" width="85%" alt="صفحه معرفی فارسی">
+  <img src="Automotive%20TVS%20Protection%20Infographic.jpg" width="90%" alt="اینفوگرافیک MES درباره حفاظت خودرویی با دیود TVS">
 </p>
 
-<p align="center">
-  <img src="Info%20FA.jpg" width="85%" alt="اطلاعات و معرفی فارسی مستند">
-</p>
+## دریافت مستندات
 
-## فایل‌ها و منابع موجود
-
-| فایل | شرح |
+| فایل | توضیحات |
 |---|---|
-| [TVS-ASYM-FA V1_1.pdf](TVS-ASYM-FA%20V1_1.pdf) | نسخه فارسی مستند درباره حفاظت خودرویی با TVS نامتقارن |
-| [Protection_of_Automotive_Application_by_a_Single_Asymmetric_TVS.pdf](Protection_of_Automotive_Application_by_a_Single_Asymmetric_TVS.pdf) | مستند انگلیسی اصلی با موضوع حفاظت کاربردهای خودرویی به کمک یک TVS نامتقارن |
+| [TVS-ASYM-FA V1_1.pdf](TVS-ASYM-FA%20V1_1.pdf) | نسخه فارسی مستند حفاظت کاربردهای خودرویی با TVS نامتقارن |
+| [Protection_of_Automotive_Application_by_a_Single_Asymmetric_TVS.pdf](Protection_of_Automotive_Application_by_a_Single_Asymmetric_TVS.pdf) | مستند فنی اصلی به زبان انگلیسی |
+| [Automotive TVS Protection Infographic.jpg](Automotive%20TVS%20Protection%20Infographic.jpg) | اینفوگرافیک معرفی حفاظت خودرویی و کاربرد TVS |
 | [Protection_of_Automotive_TVS.jpg](Protection_of_Automotive_TVS.jpg) | تصویر گرافیکی معرفی موضوع |
 | [Introduction FA.jpg](Introduction%20FA.jpg) | تصویر صفحه معرفی فارسی |
 | [Info FA.jpg](Info%20FA.jpg) | تصویر اطلاعات و معرفی فارسی |
 | [Info EN.jpg](Info%20EN.jpg) | تصویر اطلاعات و معرفی انگلیسی |
-| [Table of Contents FA-01.jpg](Table%20of%20Contents%20FA-01.jpg) | صفحه اول فهرست مطالب فارسی |
-| [Table of Contents FA-02.jpg](Table%20of%20Contents%20FA-02.jpg) | صفحه دوم فهرست مطالب فارسی |
+| [Table of Contents FA-01.jpg](Table%20of%20Contents%20FA-01.jpg) | فهرست مطالب فارسی — صفحه اول |
+| [Table of Contents FA-02.jpg](Table%20of%20Contents%20FA-02.jpg) | فهرست مطالب فارسی — صفحه دوم |
 
 ## موضوعات کلیدی
 
-- حفاظت مدارهای الکترونیکی خودرویی در برابر گذراهای ولتاژی
-- اصول و کاربرد دیود **TVS نامتقارن**
-- بررسی راهکار حفاظت با استفاده از یک قطعه TVS
-- مطالعه مستند اصلی و نسخه ترجمه‌شده فارسی
+- حفاظت مدارهای الکترونیکی خودرو در برابر گذراهای ولتاژی (Voltage Transients)
+- دیود سرکوب‌گر گذرا (Transient Voltage Suppressor — TVS)
+- ساختار و کاربرد TVS نامتقارن (Asymmetric TVS)
+- راهکار حفاظت مبتنی بر یک قطعه TVS
+- مراجعه به سند اصلی و نسخه ترجمه‌شده برای جزئیات طراحی و ارزیابی
 
-## فهرست مطالب فارسی
+## تصاویر راهنما
 
 <p align="center">
-  <img src="Table%20of%20Contents%20FA-01.jpg" width="85%" alt="فهرست مطالب فارسی — صفحه ۱">
-  <img src="Table%20of%20Contents%20FA-02.jpg" width="85%" alt="فهرست مطالب فارسی — صفحه ۲">
+  <img src="Introduction%20FA.jpg" width="82%" alt="معرفی فارسی مستند">
+  <img src="Info%20FA.jpg" width="82%" alt="اطلاعات مستند به زبان فارسی">
+  <img src="Table%20of%20Contents%20FA-01.jpg" width="82%" alt="فهرست مطالب فارسی — صفحه ۱">
+  <img src="Table%20of%20Contents%20FA-02.jpg" width="82%" alt="فهرست مطالب فارسی — صفحه ۲">
 </p>
 
-## یادداشت فنی
+## یادداشت طراحی
 
-برای انتخاب و پیاده‌سازی قطعه حفاظتی، مشخصات الکتریکی، شرایط آزمون، الزامات طراحی و توصیه‌های مطرح‌شده در مستند اصلی را بررسی کنید. این فایل‌ها منبع مطالعه و طراحی هستند و جایگزین ارزیابی و آزمون مدار در شرایط واقعی خودرو نمی‌شوند.
+انتخاب TVS باید بر اساس ولتاژ کاری خط، ولتاژ محدودسازی (Clamping Voltage, Vc)، توان و انرژی پالس، جریان گذرا، قطبیت، شرایط محیطی و الزامات آزمون کاربرد انجام شود. مقادیر و توصیه‌های نهایی را از مستند اصلی و دیتاشیت قطعه منتخب استخراج کنید.
+
+این مجموعه مرجع مطالعه و طراحی است؛ عملکرد مدار حفاظت باید با تحلیل و آزمون در شرایط واقعی و مطابق الزامات کاربرد خودرویی تأیید شود.
 
 </div>
 
@@ -65,49 +59,45 @@
   <img src="../../../Images/GitHub-Assets/MES-Status-Strip.svg" width="100%" alt="MES technical library">
 </p>
 
-<p align="center">
-  <img src="../../../Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="MES engineering section">
-</p>
-
-## Automotive Circuit Protection with an Asymmetric TVS Diode
+## Automotive Application Protection with an Asymmetric TVS Diode
 
 ### Collection Overview
 
-This collection focuses on protecting automotive electronic circuits and signal or supply lines against voltage transients and damaging pulses. The central subject is **automotive protection using a single asymmetric TVS (Transient Voltage Suppressor) diode**.
+This collection covers protection of automotive electronic circuits and power lines against voltage transients and potentially damaging pulses. Its main topic is **automotive protection using a single asymmetric TVS (Transient Voltage Suppressor) diode**.
 
-The folder contains the English technical document, its Persian version, overview graphics, and visual table-of-contents pages.
-
-<p align="center">
-  <img src="Protection_of_Automotive_TVS.jpg" width="85%" alt="Automotive TVS protection overview graphic">
-</p>
+The folder includes the original English technical document, its Persian translation, and visual resources that introduce the subject and guide readers through the document. The MES infographic provides a quick visual overview of automotive TVS protection.
 
 <p align="center">
-  <img src="Info%20EN.jpg" width="85%" alt="English document information graphic">
+  <img src="Automotive%20TVS%20Protection%20Infographic.jpg" width="90%" alt="MES infographic: automotive TVS diode protection">
 </p>
 
-### Available Documents & Resources
+### Documents & Resources
 
 | File | Description |
 |---|---|
-| [TVS-ASYM-FA V1_1.pdf](TVS-ASYM-FA%20V1_1.pdf) | Persian version of the technical document on automotive protection with an asymmetric TVS |
-| [Protection_of_Automotive_Application_by_a_Single_Asymmetric_TVS.pdf](Protection_of_Automotive_Application_by_a_Single_Asymmetric_TVS.pdf) | English technical document: protection of automotive applications using a single asymmetric TVS |
+| [TVS-ASYM-FA V1_1.pdf](TVS-ASYM-FA%20V1_1.pdf) | Persian translation of the automotive asymmetric TVS protection document |
+| [Protection_of_Automotive_Application_by_a_Single_Asymmetric_TVS.pdf](Protection_of_Automotive_Application_by_a_Single_Asymmetric_TVS.pdf) | Original English technical document |
+| [Automotive TVS Protection Infographic.jpg](Automotive%20TVS%20Protection%20Infographic.jpg) | MES infographic introducing automotive TVS protection |
 | [Protection_of_Automotive_TVS.jpg](Protection_of_Automotive_TVS.jpg) | Topic overview graphic |
-| [Introduction FA.jpg](Introduction%20FA.jpg) | Persian introduction page graphic |
-| [Info FA.jpg](Info%20FA.jpg) | Persian information graphic |
-| [Info EN.jpg](Info%20EN.jpg) | English information graphic |
+| [Introduction FA.jpg](Introduction%20FA.jpg) | Persian introduction page |
+| [Info FA.jpg](Info%20FA.jpg) | Persian document information graphic |
+| [Info EN.jpg](Info%20EN.jpg) | English document information graphic |
 | [Table of Contents FA-01.jpg](Table%20of%20Contents%20FA-01.jpg) | Persian table of contents — page 1 |
 | [Table of Contents FA-02.jpg](Table%20of%20Contents%20FA-02.jpg) | Persian table of contents — page 2 |
 
 ### Key Topics
 
-- Automotive electronic circuit protection against voltage transients
-- Principles and use of an **asymmetric TVS diode**
-- Protection approach based on a single TVS component
-- Reference study of the original document and its Persian translation
+- Automotive electronics protection against voltage transients
+- Transient Voltage Suppressor (TVS) diode operation and application
+- Asymmetric TVS structure and use
+- A protection approach based on a single TVS component
+- Design and evaluation details in the original document and Persian translation
 
-### Technical Note
+### Design Note
 
-Before selecting or implementing a protection component, review the electrical ratings, test conditions, design requirements, and recommendations specified in the technical document. These files are references for study and design; they do not replace circuit validation and testing under actual automotive operating conditions.
+TVS selection should consider the line's normal operating voltage, clamping voltage (Vc), pulse power and energy, transient current, polarity, environmental conditions, and application test requirements. Refer to the original technical document and the selected device datasheet for detailed design values and recommendations.
+
+This collection is a study and design reference. Protection performance must be verified through analysis and testing under the actual operating conditions and applicable automotive requirements.
 
 ---
 
