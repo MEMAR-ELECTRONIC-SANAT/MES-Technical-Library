@@ -26,7 +26,7 @@
 | ۸ | [Microcontrollers](./Microcontrollers/) | معماری MCU، سخت‌افزار، تغذیه، کلاک و رابط‌های ارتباطی | ساختار اولیه |
 | ۹ | [Motor](./Motor/) | انواع موتورهای الکتریکی، مشخصه‌ها و انتخاب موتور | ساختار اولیه |
 | ۱۰ | [Motor-Driver](./Motor-Driver/) | درایور موتور، پل H، کنترل سرعت و حفاظت طبقه قدرت | ساختار اولیه |
-| ۱۱ | [Power-Management](./Power-Management/README.md) | طراحی منبع تغذیه، مدیریت توان، نکات طراحی و عیب‌یابی | دارای مستندات |
+| ۱۱ | [Power-Management](./Power-Management/README.md) | طراحی منبع تغذیه، مدیریت توان، مقایسه LDO و رگولاتور سوئیچینگ، نکات طراحی و عیب‌یابی | دارای اسناد و ترجمه فارسی |
 | ۱۲ | [Protection](./Protection/) | حفاظت اضافه‌ولتاژ، اضافه‌جریان، ESD و حفاظت ورودی/خروجی | ساختار اولیه |
 | ۱۳ | [Sensors](./Sensors/) | حسگرها، اصول عملکرد، Signal Conditioning و مدارهای واسط | ساختار اولیه |
 | ۱۴ | [Servo-Motor](./Servo-Motor/) | سرووموتور، فیدبک موقعیت و کنترل حرکت | ساختار اولیه |
@@ -73,12 +73,14 @@
 
 **صفحه دسته‌بندی:** [Power-Management](./Power-Management/README.md)
 
-**مجموعه موجود:** [20 Power Tips](./Power-Management/20%20Power%20Tips/README.md)
+**مجموعه‌های موجود:**
+- [20 Power Tips](./Power-Management/20%20Power%20Tips/README.md)
+- [LDO vs. Switching Regulator](./Power-Management/LDO%20vs.%20Switching%20Regulator/README.md)
 
-محتویات موجود:
-- مقاله اصلی انگلیسی **20 Power Tips**.
-- ترجمه فارسی MES با شناسه **MES-PWR20-FA**.
-- تصاویر معرفی و چکیده، فهرست مطالب و نمای کلی نکات به فارسی و انگلیسی.
+محتویات مدیریت توان:
+- مقاله اصلی انگلیسی **20 Power Tips** و ترجمه فارسی MES با شناسه **MES-PWR20-FA**.
+- سند اصلی **LDO vs. Switching Regulator** و ترجمه فارسی MES با نام **MES-LDOSW-FA.pdf**.
+- تصاویر معرفی، چکیده، فهرست مطالب و مقایسه رگولاتورهای خطی و سوئیچینگ.
 
 ### ۵. وریستورها | Varistor-VDR
 
@@ -131,7 +133,7 @@ This index is based on the files currently present in the repository. Categories
 | 8 | [Microcontrollers](./Microcontrollers/) | MCU architecture, hardware, power, clocking, and communication interfaces | Initial structure |
 | 9 | [Motor](./Motor/) | Electric motor types, characteristics, and selection | Initial structure |
 | 10 | [Motor-Driver](./Motor-Driver/) | Motor drivers, H-bridges, speed control, and power-stage protection | Initial structure |
-| 11 | [Power-Management](./Power-Management/README.md) | Power-supply design, power management, design tips, and troubleshooting | Documented |
+| 11 | [Power-Management](./Power-Management/README.md) | Power-supply design, power management, LDO vs. switching-regulator comparison, design tips, and troubleshooting | Documents and Persian translations available |
 | 12 | [Protection](./Protection/) | Overvoltage, overcurrent, ESD, and I/O protection | Initial structure |
 | 13 | [Sensors](./Sensors/) | Sensors, operating principles, signal conditioning, and interface circuits | Initial structure |
 | 14 | [Servo-Motor](./Servo-Motor/) | Servo motors, position feedback, and motion control | Initial structure |
