@@ -10,6 +10,20 @@
 
 ## مجموعه‌های منتشرشده
 
+### [مقایسه LDO و رگولاتور سوئیچینگ | LDO vs. Switching Regulator](./LDO%20vs.%20Switching%20Regulator/README.md)
+
+این مجموعه شامل سند اصلی انگلیسی، ترجمه فارسی MES با شناسه **MES-LDOSW-FA** و تصاویر معرفی، فهرست مطالب و مقایسه دو روش تنظیم ولتاژ است.
+
+**فایل‌ها و محتوای موجود:**
+- سند اصلی انگلیسی PDF؛
+- ترجمه فارسی MES با نام `MES-LDOSW-FA.pdf`؛
+- تصویر مقایسه LDO و Switching Regulator؛
+- تصویر معرفی فارسی و تصویر فهرست مطالب.
+
+<p align="center"><a href="./LDO%20vs.%20Switching%20Regulator/README.md"><img src="./LDO%20vs.%20Switching%20Regulator/LDO%20vs%20Switching%20Regulator%20Comparison.jpg" width="88%" alt="مقایسه LDO و رگولاتور سوئیچینگ"></a></p>
+
+**[مشاهده جزئیات و دریافت فایل‌ها](./LDO%20vs.%20Switching%20Regulator/README.md)**
+
 ### [۲۰ نکته کاربردی در طراحی منابع تغذیه | 20 Power Tips](./20%20Power%20Tips/README.md)
 
 مجموعه‌ای شامل مقاله اصلی انگلیسی **20 Power Tips** و ترجمه فارسی تهیه‌شده توسط MES با شناسه **MES-PWR20-FA**.
@@ -57,6 +71,20 @@
 This section collects engineering references, application notes, and technical guides related to the design, analysis, and evaluation of power supplies and power-management circuits. Its content is organized to support component selection, performance and reliability improvements, PCB design, thermal considerations, and power-circuit troubleshooting.
 
 ## Published Collections
+
+### [LDO vs. Switching Regulator — Linear and Switching Regulation](./LDO%20vs.%20Switching%20Regulator/README.md)
+
+This collection includes the original English document, the MES Persian translation identified as **MES-LDOSW-FA**, and introduction, contents, and comparison graphics.
+
+**Available files and material:**
+- Original English PDF;
+- MES Persian translation, `MES-LDOSW-FA.pdf`;
+- LDO vs. switching-regulator comparison graphic;
+- Persian introduction and table-of-contents images.
+
+<p align="center"><a href="./LDO%20vs.%20Switching%20Regulator/README.md"><img src="./LDO%20vs.%20Switching%20Regulator/LDO%20vs%20Switching%20Regulator%20Comparison.jpg" width="88%" alt="LDO vs. Switching Regulator comparison"></a></p>
+
+**[View collection details and files](./LDO%20vs.%20Switching%20Regulator/README.md)**
 
 ### [20 Power Tips — Practical Power Supply Design](./20%20Power%20Tips/README.md)
 
