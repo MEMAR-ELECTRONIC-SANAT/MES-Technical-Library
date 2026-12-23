@@ -41,7 +41,7 @@
 | [IGBT](Application-Notes/IGBT/) | ترانزیستورهای دوقطبی با گیت عایق | پوشه آماده؛ در انتظار افزودن سند |
 | [Transistor](Application-Notes/Transistor/) | ترانزیستورها و مدارهای کاربردی | پوشه آماده؛ در انتظار افزودن سند |
 | [Varistor-VDR](Application-Notes/Varistor-VDR/README.md) | راهنمای انتخاب و کاربرد MOV، نسخه فارسی PDF 1.4، شش اینفوگرافیک و فایل‌های گرافیکی MES؛ README فارسی، انگلیسی و چینی | دارای راهنما و محتوای آموزشی |
-| [Power-Management](Application-Notes/Power-Management/README.md) | مقاله 20 Power Tips به زبان انگلیسی و ترجمه فارسی MES، همراه با تصاویر معرفی و فهرست مطالب | دارای سند و ترجمه فارسی |
+| [Power-Management](Application-Notes/Power-Management/README.md) | مجموعه 20 Power Tips و مقایسه LDO در برابر رگولاتور سوئیچینگ؛ اسناد اصلی، ترجمه‌های فارسی MES و تصاویر راهنما | دارای اسناد و ترجمه فارسی |
 | [Protection](Application-Notes/Protection/) | حفاظت الکتریکی و الکترونیکی مدارها | پوشه آماده؛ در انتظار افزودن سند |
 | [Microcontrollers](Application-Notes/Microcontrollers/) | میکروکنترلرها و نکات کاربردی طراحی | پوشه آماده؛ در انتظار افزودن سند |
 | [Sensors](Application-Notes/Sensors/) | حسگرها و مدارهای واسط | پوشه آماده؛ در انتظار افزودن سند |
@@ -58,7 +58,7 @@
 
 | مسیر | کاربرد | وضعیت فعلی |
 |---|---|---|
-| [Application-Notes/](Application-Notes/) | یادداشت‌های کاربردی، مراجع سازندگان و مستندات موضوعی | دارای محتوای Analog، CAP و Varistor-VDR؛ سایر دسته‌ها ایجاد شده‌اند |
+| [Application-Notes/](Application-Notes/) | یادداشت‌های کاربردی، مراجع سازندگان و مستندات موضوعی | دارای محتوای Analog، CAP، Diode-TVS، Power-Management (20 Power Tips و LDO vs. Switching Regulator) و Varistor-VDR؛ سایر دسته‌ها ایجاد شده‌اند |
 | [Technical-Guides/](Technical-Guides/) | راهنماهای جامع طراحی و پیاده‌سازی | ساختار پوشه‌ها ایجاد شده؛ اسناد هنوز افزوده نشده‌اند |
 | [Datasheets/](Datasheets/) | دیتاشیت قطعات و اسناد رسمی سازندگان | آماده توسعه |
 | [Reference-Designs/](Reference-Designs/) | طرح‌های مرجع، شماتیک‌ها و مدارهای نمونه | آماده توسعه |
@@ -178,7 +178,7 @@ The currently populated technical material is primarily located under **Applicat
 | [IGBT](Application-Notes/IGBT/) | Insulated-gate bipolar transistors | Directory prepared; documents pending |
 | [Transistor](Application-Notes/Transistor/) | Transistors and practical circuits | Directory prepared; documents pending |
 | [Varistor-VDR](Application-Notes/Varistor-VDR/README_EN.md) | MOV selection and application guide, Persian PDF Version 1.4, six infographics, and MES graphic assets; Persian, English, and Chinese READMEs | Guide and educational material available |
-| [Power-Management](Application-Notes/Power-Management/README.md) | 20 Power Tips article and MES Persian translation, with introduction and contents graphics | Documents and Persian translation available |
+| [Power-Management](Application-Notes/Power-Management/README.md) | 20 Power Tips and LDO vs. Switching Regulator collections; original documents, MES Persian translations, and supporting graphics | Documents and Persian translations available |
 | [Protection](Application-Notes/Protection/) | Electrical and electronic circuit protection | Directory prepared; documents pending |
 | [Microcontrollers](Application-Notes/Microcontrollers/) | Microcontrollers and application notes | Directory prepared; documents pending |
 | [Sensors](Application-Notes/Sensors/) | Sensors and interface circuits | Directory prepared; documents pending |
@@ -191,7 +191,7 @@ The currently populated technical material is primarily located under **Applicat
 
 | Path | Purpose | Current status |
 |---|---|---|
-| [Application-Notes/](Application-Notes/) | Manufacturer application notes and topic-based references | Analog, CAP, and Varistor-VDR populated; other category directories prepared |
+| [Application-Notes/](Application-Notes/) | Manufacturer application notes and topic-based references | Analog, CAP, Diode-TVS, Power-Management (20 Power Tips and LDO vs. Switching Regulator), and Varistor-VDR populated; other category directories prepared |
 | [Technical-Guides/](Technical-Guides/) | In-depth engineering and implementation guides | Category directories created; documents pending |
 | [Datasheets/](Datasheets/) | Component datasheets and official manufacturer documents | Ready for future content |
 | [Reference-Designs/](Reference-Designs/) | Reference designs, schematics, and example circuits | Ready for future content |
