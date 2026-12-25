@@ -1,5 +1,5 @@
-<p align="center"><img src="../../Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES Divider"></p>
-<p align="center"><img src="../../Images/GitHub-Assets/MES-Hero-Banner.svg" width="100%" alt="MES Technical Library"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES Divider"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Hero-Banner.svg" width="100%" alt="MES Technical Library"></p>
 
 <div dir="rtl" align="right">
 
@@ -31,7 +31,7 @@
 
 </div>
 
-<p align="center"><img src="../../Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="MES Technical Notes"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="MES Technical Notes"></p>
 
 ## TVS Diodes & Transient Voltage Protection
 
@@ -61,10 +61,10 @@ The documents in this section are intended for technical study and design refere
 
 ---
 
-<p align="center"><img src="../../Images/GitHub-Assets/MES-Status-Strip.svg" width="100%" alt="MES Technical Library"></p>
-<p align="center"><img src="../../Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES Divider"></p>
-<p align="center"><img src="../../Images/GitHub-Assets/MES-Thank-You-Footer.svg" width="100%" alt="Thank you — Memar Electronic Sanat"></p>
-<p align="center"><img src="../../Images/GitHub-Assets/MES_Animated_Logo_640x480.svg" width="220" alt="MES Animated Logo"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Status-Strip.svg" width="100%" alt="MES Technical Library"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES Divider"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Thank-You-Footer.svg" width="100%" alt="Thank you — Memar Electronic Sanat"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES_Animated_Logo_640x480.svg" width="220" alt="MES Animated Logo"></p>
 
 <p align="center">
   <strong>معمار الکترونیک صنعت | MEMAR ELECTRONIC SANAT (MES)</strong><br>
