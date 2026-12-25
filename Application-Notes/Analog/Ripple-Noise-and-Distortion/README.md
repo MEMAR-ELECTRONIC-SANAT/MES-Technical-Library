@@ -9,6 +9,8 @@
 
 این یادداشت کاربردی، سه پدیده مهم در کیفیت سیگنال و تغذیه مدارهای الکترونیکی را معرفی می‌کند: **ریپل (Ripple)، نویز (Noise) و اعوجاج (Distortion)**. هدف، ایجاد یک چارچوب فنی برای تشخیص، اندازه‌گیری و کاهش این مؤلفه‌ها در مدارهای آنالوگ، منابع تغذیه و زنجیره‌های سیگنال است.
 
+<p align="center"><img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Application-Notes/Analog/Ripple-Noise-and-Distortion/Abstract%20MES-APR5-FA.jpg" width="68%" alt="چکیده ریپل، نویز و اعوجاج | Abstract"></p>
+
 ## سرفصل‌ها
 
 - تعریف و تفاوت ریپل، نویز و اعوجاج
