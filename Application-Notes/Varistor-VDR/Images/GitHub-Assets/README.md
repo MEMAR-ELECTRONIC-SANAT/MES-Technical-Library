@@ -13,37 +13,37 @@
 ### جداکننده افقی | MES Divider
 
 <p align="center">
-  <img src="MES-Divider.svg" width="100%" alt="MES Divider">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES Divider">
 </p>
 
 ### 1. سربرگ اصلی | MES Hero Banner
 
 <p align="center">
-  <img src="MES-Hero-Banner.svg" width="100%" alt="MES Hero Banner">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Hero-Banner.svg" width="100%" alt="MES Hero Banner">
 </p>
 
 ### 2. عنوان بخش | MES Section Header
 
 <p align="center">
-  <img src="MES-Section-Header.svg" width="100%" alt="MES Section Header">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="MES Section Header">
 </p>
 
 ### 3. کارت معرفی پروژه | MES Project Card
 
 <p align="center">
-  <img src="MES-Project-Card.svg" width="100%" alt="MES Project Card">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Project-Card.svg" width="100%" alt="MES Project Card">
 </p>
 
 ### 4. نوار وضعیت | MES Status Strip
 
 <p align="center">
-  <img src="MES-Status-Strip.svg" width="100%" alt="MES Status Strip">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Status-Strip.svg" width="100%" alt="MES Status Strip">
 </p>
 
 ### 5. بخش پایانی | MES Thank You Footer
 
 <p align="center">
-  <img src="MES-Thank-You-Footer.svg" width="100%" alt="MES Thank You Footer">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Thank-You-Footer.svg" width="100%" alt="MES Thank You Footer">
 </p>
 
 ## فایل‌ها و کاربردها
@@ -123,7 +123,7 @@
 جداکننده اختصاصی MES برای تفکیک بصری بخش‌های README:
 
 <p align="center">
-  <img src="MES-Divider.svg" width="100%" alt="MES Divider">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES Divider">
 </p>
 
 ---
@@ -138,5 +138,5 @@
 - [مشاهده سایر آموزش‌ها و پروژه‌ها در GitHub](https://github.com/MEMAR-ELECTRONIC-SANAT)
 
 <p align="center">
-  <img src="MES_Animated_Logo_640x480.svg" width="140" alt="MES Animated Logo">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES_Animated_Logo_640x480.svg" width="140" alt="MES Animated Logo">
 </p>
