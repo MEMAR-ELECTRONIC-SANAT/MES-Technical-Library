@@ -1,287 +1,225 @@
-<!-- MES | Technical Library -->
-
-<p align="center">
-  <img src="Images/GitHub-Assets/MES-Hero-Banner.svg" width="100%" alt="MES — Memar Electronic Sanat">
-</p>
-
-<p align="center">
-  <img src="Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES Section Divider">
-</p>
+<!-- MES | Application Notes Index -->
+<p align="center"><img src="../Images/GitHub-Assets/MES-Hero-Banner.svg" width="100%" alt="MES — Memar Electronic Sanat"></p>
+<p align="center"><img src="../Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES Section Divider"></p>
 
 <div dir="rtl" align="right">
 
-# کتابخانه جامع مستندات فنی MES
+# یادداشت‌های کاربردی و مراجع فنی | Application Notes
 
-مجموعه‌ای ساختارمند برای گردآوری، دسته‌بندی، معرفی و نگهداری منابع مهندسی الکترونیک؛ شامل **Application Notes، راهنماهای فنی، دیتاشیت‌ها، طرح‌های مرجع، مقالات تخصصی و ترجمه‌های فارسی**.
+این بخش از **کتابخانه فنی MES** مجموعه‌ای از Application Noteهای سازندگان، مراجع مهندسی، راهنماهای تخصصی و محتوای آموزشی در حوزه طراحی و تحلیل مدارهای الکترونیکی را بر اساس موضوع دسته‌بندی می‌کند.
 
-این مخزن با هدف ایجاد یک مرجع قابل جست‌وجو برای مهندسان، طراحان مدار، دانشجویان و علاقه‌مندان الکترونیک توسعه می‌یابد. ساختار پوشه‌ها موضوع‌محور است و برای هر سند، تا حد امکان اطلاعات ناشر، منبع اصلی، شماره سند، Revision، وضعیت ترجمه و شرایط حق نشر ثبت می‌شود.
+فهرست زیر با بررسی فایل‌های موجود در مخزن تنظیم شده است. دسته‌های «دارای مستندات» شامل PDF، تصاویر آموزشی یا README اختصاصی هستند؛ پوشه‌های «ساختار اولیه» فعلاً فقط برای توسعه و افزودن محتوای آینده ایجاد شده‌اند.
 
-<p align="center">
-  <img src="Images/GitHub-Assets/MES-Status-Strip.svg" width="100%" alt="MES Technical Library">
-</p>
+<p align="center"><img src="../Images/GitHub-Assets/MES-Status-Strip.svg" width="100%" alt="MES Technical Library — Application Notes"></p>
 
-<p align="center">
-  <img src="Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="حوزه‌های محتوایی">
-</p>
+## فهرست دسته‌بندی‌ها
 
-## محتوای موجود در مخزن
+| ردیف | دسته | موضوعات اصلی | وضعیت |
+|:---:|---|---|:---:|
+| ۱ | [Analog](./Analog/README.md) | طراحی و تحلیل مدارهای آنالوگ، تقویت‌کننده، فیلتر، مرجع ولتاژ و اندازه‌گیری | دارای مستندات |
+| ۲ | [CAP — Capacitors](./CAP/README.md) | پارامترهای خازن، ESR/ESL، جریان ریپل، تلفات، خرابی و قابلیت اطمینان | دارای مستندات |
+| ۳ | [Diode](./Diode/) | دیودهای نیمه‌هادی، یکسوسازی و سوئیچینگ | ساختار اولیه |
+| ۴ | [Diode-TVS](./Diode-TVS/README.md) | مهار اضافه‌ولتاژ گذرا، حفاظت ESD و حفاظت خودرویی با TVS | دارای مستندات |
+| ۵ | [Diode-Zener](./Diode-Zener/) | دیود زنر، مرجع و تثبیت ولتاژ | ساختار اولیه |
+| ۶ | [IGBT](./IGBT/) | سوئیچینگ توان، درایو گیت و طراحی حرارتی | ساختار اولیه |
+| ۷ | [MOSFET](./MOSFET/) | انتخاب MOSFET، مشخصه‌های سوئیچینگ، درایو گیت و تلفات | ساختار اولیه |
+| ۸ | [Microcontrollers](./Microcontrollers/) | معماری MCU، سخت‌افزار، تغذیه، کلاک و رابط‌های ارتباطی | ساختار اولیه |
+| ۹ | [Motor](./Motor/) | انواع موتورهای الکتریکی، مشخصه‌ها و انتخاب موتور | ساختار اولیه |
+| ۱۰ | [Motor-Driver](./Motor-Driver/) | درایور موتور، پل H، کنترل سرعت و حفاظت طبقه قدرت | ساختار اولیه |
+| ۱۱ | [Power-Management](./Power-Management/README.md) | طراحی منبع تغذیه، مدیریت توان، مقایسه LDO و رگولاتور سوئیچینگ، نکات طراحی و عیب‌یابی | دارای اسناد و ترجمه فارسی |
+| ۱۲ | [Protection](./Protection/) | حفاظت اضافه‌ولتاژ، اضافه‌جریان، ESD و حفاظت ورودی/خروجی | ساختار اولیه |
+| ۱۳ | [Sensors](./Sensors/) | حسگرها، اصول عملکرد، Signal Conditioning و مدارهای واسط | ساختار اولیه |
+| ۱۴ | [Servo-Motor](./Servo-Motor/) | سرووموتور، فیدبک موقعیت و کنترل حرکت | ساختار اولیه |
+| ۱۵ | [Stepper-Motor](./Stepper-Motor/) | موتور پله‌ای، Microstepping، درایور و کنترل حرکت | ساختار اولیه |
+| ۱۶ | [Transistor](./Transistor/) | BJT، بایاس، تقویت، سوئیچینگ و انتخاب قطعه | ساختار اولیه |
+| ۱۷ | [Varistor-VDR](./Varistor-VDR/README.md) | وریستور MOV، حفاظت گذرا و پارامترهای طراحی حفاظتی | دارای مستندات |
 
-در حال حاضر، محتوای مستند و قابل دسترس مخزن عمدتاً در بخش **Application Notes** قرار دارد:
+## مجموعه‌های دارای مستندات
 
-### ۱. اپلیکیشن‌نوت‌ها و مراجع کاربردی | Application Notes
+### ۱. مدارهای آنالوگ | Analog
 
-| دسته‌بندی | موضوع و محتوای فعلی | وضعیت |
-|---|---|---|
-| [Analog](Application-Notes/Analog/README.md) | مرجع **Analog Engineer's Pocket Reference** منتشرشده توسط Texas Instruments؛ نسخه اصلی انگلیسی و ترجمه فارسی چهارجلدی MES، همراه با تصاویر جلد و راهنمای استفاده | دارای سند و ترجمه فارسی |
-| [CAP](Application-Notes/CAP/README.md) | راهنماهای خرابی و طول عمر خازن به فارسی و انگلیسی، مرجع **ESR و ESL**، جریان ریپل و گرمایش، راهنمای فارسی منحنی وان و قابلیت اطمینان خازن‌های الکترولیتی، اینفوگرافیک‌ها و جداول تکمیلی | دارای اسناد PDF و محتوای آموزشی |
-| [Diode-TVS](Application-Notes/Diode-TVS/) | دیودهای TVS و حفاظت گذرا | پوشه آماده؛ در انتظار افزودن سند |
-| [Diode-Zener](Application-Notes/Diode-Zener/) | دیودهای زنر و مدارهای مرجع/محدودکننده ولتاژ | پوشه آماده؛ در انتظار افزودن سند |
-| [Diode](Application-Notes/Diode/) | دیودها و کاربردهای عمومی | پوشه آماده؛ در انتظار افزودن سند |
-| [MOSFET](Application-Notes/MOSFET/) | MOSFETها و کاربردهای سوئیچینگ و قدرت | پوشه آماده؛ در انتظار افزودن سند |
-| [IGBT](Application-Notes/IGBT/) | ترانزیستورهای دوقطبی با گیت عایق | پوشه آماده؛ در انتظار افزودن سند |
-| [Transistor](Application-Notes/Transistor/) | ترانزیستورها و مدارهای کاربردی | پوشه آماده؛ در انتظار افزودن سند |
-| [Varistor-VDR](Application-Notes/Varistor-VDR/README.md) | راهنمای انتخاب و کاربرد MOV، نسخه فارسی PDF 1.4، شش اینفوگرافیک و فایل‌های گرافیکی MES؛ README فارسی، انگلیسی و چینی | دارای راهنما و محتوای آموزشی |
-| [Power-Management](Application-Notes/Power-Management/README.md) | مجموعه 20 Power Tips و مقایسه LDO در برابر رگولاتور سوئیچینگ؛ اسناد اصلی، ترجمه‌های فارسی MES و تصاویر راهنما | دارای اسناد و ترجمه فارسی |
-| [Protection](Application-Notes/Protection/) | حفاظت الکتریکی و الکترونیکی مدارها | پوشه آماده؛ در انتظار افزودن سند |
-| [Microcontrollers](Application-Notes/Microcontrollers/) | میکروکنترلرها و نکات کاربردی طراحی | پوشه آماده؛ در انتظار افزودن سند |
-| [Sensors](Application-Notes/Sensors/) | حسگرها و مدارهای واسط | پوشه آماده؛ در انتظار افزودن سند |
-| [Motor](Application-Notes/Motor/) | موتورهای الکتریکی و اصول راه‌اندازی | پوشه آماده؛ در انتظار افزودن سند |
-| [Motor-Driver](Application-Notes/Motor-Driver/) | درایورهای موتور و مدارهای کنترل | پوشه آماده؛ در انتظار افزودن سند |
-| [Servo-Motor](Application-Notes/Servo-Motor/) | سرووموتورها و روش‌های کنترل | پوشه آماده؛ در انتظار افزودن سند |
-| [Stepper-Motor](Application-Notes/Stepper-Motor/) | استپرموتورها و کنترل موقعیت | پوشه آماده؛ در انتظار افزودن سند |
+**مجموعه:** [Analog Engineer's Pocket Reference](./Analog/Analog%20Engineer's%20Pocket%20Reference/README.md) از Texas Instruments (TI)
 
-<p align="center">
-  <img src="Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="ساختار مخزن">
-</p>
+محتویات موجود:
+- نسخه اصلی انگلیسی PDF.
+- ترجمه فارسی MES در چهار بخش PDF.
+- تصاویر جلد نسخه اصلی و چهار بخش ترجمه.
+- تصاویر فهرست مطالب و صفحه معرفی مجموعه.
 
-## ساختار کلی مخزن
+### ۲. خازن‌ها | CAP
 
-| مسیر | کاربرد | وضعیت فعلی |
-|---|---|---|
-| [Application-Notes/](Application-Notes/) | یادداشت‌های کاربردی، مراجع سازندگان و مستندات موضوعی | دارای محتوای Analog، CAP، Diode-TVS، Power-Management (20 Power Tips و LDO vs. Switching Regulator) و Varistor-VDR؛ سایر دسته‌ها ایجاد شده‌اند |
-| [Technical-Guides/](Technical-Guides/) | راهنماهای جامع طراحی و پیاده‌سازی | ساختار پوشه‌ها ایجاد شده؛ اسناد هنوز افزوده نشده‌اند |
-| [Datasheets/](Datasheets/) | دیتاشیت قطعات و اسناد رسمی سازندگان | آماده توسعه |
-| [Reference-Designs/](Reference-Designs/) | طرح‌های مرجع، شماتیک‌ها و مدارهای نمونه | آماده توسعه |
-| [Articles/](Articles/) | مقالات و مطالب فنی | آماده توسعه |
-| [Translations-FA/](Translations-FA/) | محل سازمان‌دهی ترجمه‌های فارسی بر اساس نوع سند | ساختار اولیه ایجاد شده؛ ترجمه‌های فعلی در پوشه موضوعی خود نیز در دسترس‌اند |
-| [Images/GitHub-Assets/](Images/GitHub-Assets/) | بنرها، جداکننده‌ها، سربرگ‌ها و لوگوهای گرافیکی MES | دارای دارایی‌های گرافیکی |
-| [Index/](Index/) | نمایه مرکزی اسناد و ترجمه‌ها | قالب‌های نمایه ایجاد شده‌اند و باید هم‌زمان با ثبت اسناد تکمیل شوند |
-| [Templates/](Templates/) | قالب آماده شناسنامه اسناد | دارای قالب ثبت سند |
-| [DOCUMENT-METADATA-STANDARD.md](DOCUMENT-METADATA-STANDARD.md) | استاندارد شناسه‌گذاری و ثبت فراداده | موجود |
-| [CONTRIBUTING.md](CONTRIBUTING.md) | راهنمای مشارکت و افزودن سند | موجود |
-| [LICENSE-NOTES.md](LICENSE-NOTES.md) | توضیحات مجوز و محتوای متعلق به اشخاص ثالث | موجود |
+**صفحه مجموعه:** [CAP — Capacitors](./CAP/README.md)
 
-### زیرشاخه‌های راهنماهای فنی
+محتویات موجود:
+- راهنمای **Capacitor Failure Modes** به زبان فارسی و انگلیسی.
+- مستند **Equivalent Series Resistance & Equivalent Series Inductance** درباره ESR و ESL.
+- راهنمای فارسی **MES-BATHTUB-FA.pdf** درباره منحنی وان و قابلیت اطمینان خازن‌ها.
+- اینفوگرافیک حالت‌های خرابی خازن، جریان ریپل و تصاویر منحنی وان.
+- تصاویر معرفی، فهرست مطالب، جدول‌ها و مطالب آموزشی تکمیلی.
 
-در مسیر [Technical-Guides](Technical-Guides/) دسته‌بندی‌های زیر برای توسعه آتی ایجاد شده‌اند:
+### ۳. حفاظت با دیود TVS | Diode-TVS
 
-- [PCB-Design](Technical-Guides/PCB-Design/) — طراحی برد مدار چاپی
-- [Power-Electronics](Technical-Guides/Power-Electronics/) — الکترونیک قدرت
-- [Signal-Integrity](Technical-Guides/Signal-Integrity/) — یکپارچگی سیگنال
-- [USB-Type-C](Technical-Guides/USB-Type-C/) — USB Type-C و مباحث مرتبط
+**صفحه دسته‌بندی:** [Diode-TVS](./Diode-TVS/README.md)
 
-<p align="center">
-  <img src="Images/GitHub-Assets/MES-Project-Card.svg" width="100%" alt="MES Technical Library — Organized Engineering Knowledge">
-</p>
+مجموعه مستند موجود:
+- [Protection of Automotive Application — حفاظت خودرویی با یک TVS نامتقارن](./Diode-TVS/Protection%20of%20Automotive%20Application/README.md)
+- مقاله اصلی انگلیسی **Protection_of_Automotive_Application_by_a_Single_Asymmetric_TVS.pdf**.
+- سند فارسی **TVS-ASYM-FA V1_1.pdf**.
+- تصاویر معرفی فارسی و انگلیسی، فهرست مطالب و تصویر آموزشی حفاظت خودرویی.
 
-<p align="center">
-  <img src="Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="نمایه اسناد">
-</p>
+این مجموعه به کاربرد TVS نامتقارن در حفاظت مدارهای خودرویی می‌پردازد. انتخاب قطعه باید با توجه به پروفایل گذرا، ولتاژ کاری، جریان/انرژی ضربه و ولتاژ محدودسازی (Clamping Voltage, Vc) انجام شود.
 
-## نمایه اسناد
+### ۴. مدیریت توان | Power-Management
 
-نمایه‌ها برای ثبت شناسه MES، مشخصات منبع، وضعیت ترجمه و شرایط بازتوزیع در نظر گرفته شده‌اند. با اضافه‌شدن اسناد و تکمیل شناسنامه‌ها، ردیف‌های متناظر نیز باید در این فایل‌ها ثبت شوند:
+**صفحه دسته‌بندی:** [Power-Management](./Power-Management/README.md)
 
-- [نمایه Application Notes](Index/Application-Notes.md)
-- [نمایه Technical Guides](Index/Technical-Guides.md)
-- [نمایه ترجمه‌های فارسی](Index/Translations.md)
+**مجموعه‌های موجود:**
+- [20 Power Tips](./Power-Management/20%20Power%20Tips/README.md)
+- [LDO vs. Switching Regulator](./Power-Management/LDO%20vs.%20Switching%20Regulator/README.md)
 
-## استاندارد ثبت و شناسنامه‌گذاری اسناد
+محتویات مدیریت توان:
+- مقاله اصلی انگلیسی **20 Power Tips** و ترجمه فارسی MES با شناسه **MES-PWR20-FA**.
+- سند اصلی **LDO vs. Switching Regulator** و ترجمه فارسی MES با نام **MES-LDOSW-FA.pdf**.
+- تصاویر معرفی، چکیده، فهرست مطالب و مقایسه رگولاتورهای خطی و سوئیچینگ.
 
-برای هر سند مستقل، یک شناسه یکتای MES با الگوی زیر در نظر گرفته می‌شود:
+### ۵. وریستورها | Varistor-VDR
 
-`MES-[TYPE]-[NNNN]`
+**صفحه مجموعه:** [Varistor-VDR](./Varistor-VDR/README.md)
 
-نمونه‌ها:
+محتویات موجود:
+- راهنمای فارسی **MES-Varistor-Guide-FA v1_4.pdf**.
+- توضیح ساختار MOV، منحنی V–I و پارامترهای MCOV، ولتاژ محدودسازی، جریان ضربه‌ای و انرژی.
+- تصاویر جلد و اینفوگرافیک‌های آموزشی.
+- READMEهای فارسی، انگلیسی و چینی و فایل‌های گرافیکی SVG اختصاصی MES.
 
-| نوع سند | کد | نمونه شناسه |
-|---|---|---|
-| Application Note | `AN` | `MES-AN-0001` |
-| Technical Guide | `TG` | `MES-TG-0001` |
-| Datasheet | `DS` | `MES-DS-0001` |
-| Reference Design | `RD` | `MES-RD-0001` |
-| Article | `ART` | `MES-ART-0001` |
+## اصول نگهداری و ثبت اسناد
 
-شناسنامه هر سند، حسب مورد، شامل عنوان اصلی، ناشر یا سازنده، شماره سند، Revision/Version، تاریخ انتشار، لینک رسمی، دسته‌بندی فنی، زبان، وضعیت ترجمه، صاحب حق نشر، مجوز، وضعیت بازتوزیع و تاریخ آخرین بررسی است.
+- هر موضوع فنی در پوشه مستقل خود نگهداری می‌شود.
+- README اختصاصی مجموعه، دامنه موضوع، فایل‌های موجود و منابع را معرفی می‌کند.
+- در صورت دسترس بودن، نام سازنده/ناشر، شماره سند، Revision/Version، تاریخ و لینک منبع اصلی ثبت شود.
+- نسخه اصلی و ترجمه MES باید از یکدیگر تفکیک و به هم ارجاع داده شوند.
+- حقوق نشر و شرایط بازتوزیع هر سند جداگانه بررسی شود؛ دسترسی رایگان به فایل به‌تنهایی مجوز بازنشر نیست.
+- پس از افزودن سند یا ترجمه، این نمایه و وضعیت دسته مربوطه به‌روزرسانی شود.
 
-- [مطالعه استاندارد کامل فراداده و شناسه‌گذاری](DOCUMENT-METADATA-STANDARD.md)
-- [دریافت قالب آماده شناسنامه سند](Templates/Document-Record-Template.md)
+## مشارکت و پیشنهاد منبع
 
-## راهنمای افزودن و استفاده از اسناد
-
-1. سند را در نزدیک‌ترین دسته‌بندی موضوعی قرار دهید؛ در صورت نیاز، ابتدا پوشه موضوعی جدید ایجاد کنید.
-2. پیش از تخصیص شناسه، نمایه‌ها و فایل‌های موجود را بررسی کنید تا شناسه تکراری ایجاد نشود.
-3. شناسنامه سند را با استفاده از [قالب آماده](Templates/Document-Record-Template.md) ایجاد کنید.
-4. عنوان، ناشر، شماره سند، Revision و لینک منبع را از مرجع رسمی استخراج کنید؛ اطلاعات نامشخص را حدس نزنید.
-5. نسخه اصلی و ترجمه فارسی را به‌روشنی از یکدیگر تفکیک و در شناسنامه به هم مرتبط کنید.
-6. پس از ثبت سند، نمایه مربوطه را به‌روزرسانی کنید.
-7. برای طراحی عملی، اطلاعات اسناد را با آخرین دیتاشیت‌ها و منابع رسمی سازنده تطبیق دهید.
-
-<p align="center">
-  <img src="Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="حقوق نشر">
-</p>
-
-## حقوق نشر، مجوزها و بازتوزیع
-
-حقوق هر سند متعلق به ناشر، سازنده یا صاحب اثر آن است. درج مشخصات یا لینک یک سند در این مخزن به معنی اعطای مجوز بازنشر آن نیست. فایل کامل اسناد اشخاص ثالث فقط زمانی می‌تواند میزبانی یا بازتوزیع شود که مجوز یا اجازه صریح و قابل استناد این کار وجود داشته باشد.
-
-**رایگان بودن دانلود یک سند به معنی مجاز بودن بازنشر آن نیست.** اگر وضعیت مجوز روشن نیست، فقط فراداده و لینک منبع رسمی را ثبت کنید. مجوز AGPL-3.0 موجود در ریشه مخزن، مجوز عمومی برای اسناد، تصاویر و محتوای متعلق به اشخاص ثالث ایجاد نمی‌کند.
-
-جزئیات بیشتر در [یادداشت مجوزها و محتوای اشخاص ثالث](LICENSE-NOTES.md) و [استاندارد فراداده](DOCUMENT-METADATA-STANDARD.md) آمده است.
-
-## مشارکت
-
-برای پیشنهاد منبع جدید، افزودن Application Note یا راهنمای فنی، اصلاح اطلاعات اسناد، تکمیل ترجمه‌ها یا گزارش خطا:
-
-- ابتدا [راهنمای مشارکت](CONTRIBUTING.md) را مطالعه کنید.
-- برای پیشنهاد یا گزارش مورد جدید از [بخش Issues مخزن](https://github.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/issues) استفاده کنید.
-- در پیشنهاد سند، عنوان، ناشر، شماره یا Revision و لینک رسمی منبع را درج کنید.
+برای معرفی Application Note، افزودن منبع معتبر، اصلاح مشخصات یا گزارش اشکال ترجمه، از [Issues مخزن](https://github.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/issues) استفاده کنید. عنوان، ناشر/سازنده، شماره یا Revision و لینک رسمی منبع را در پیشنهاد درج کنید.
 
 </div>
 
-<p align="center">
-  <img src="Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES Section Divider">
-</p>
+<p align="center"><img src="../Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES Section Divider"></p>
 
 <div dir="ltr" align="left">
 
-# MES Technical Library
+# Application Notes & Technical References
 
-A structured engineering knowledge repository for **application notes, technical guides, datasheets, reference designs, technical articles, and Persian translations**. The repository is organized by technical subject and is intended to help engineers, circuit designers, students, and electronics enthusiasts discover reliable design resources.
+This section of the **MES Technical Library** organizes manufacturer application notes, engineering references, technical guides, and educational resources by electronic-design topic.
 
-<p align="center">
-  <img src="Images/GitHub-Assets/MES-Status-Strip.svg" width="100%" alt="MES Technical Library">
-</p>
+This index is based on the files currently present in the repository. Categories marked **Documented** contain PDFs, technical images, or dedicated README pages. **Initial structure** means the directory is currently reserved for future additions.
 
-## Current Repository Contents
+<p align="center"><img src="../Images/GitHub-Assets/MES-Status-Strip.svg" width="100%" alt="MES Technical Library — Application Notes"></p>
 
-The currently populated technical material is primarily located under **Application-Notes**:
+## Category Index
 
-| Category | Current contents | Status |
-|---|---|---|
-| [Analog](Application-Notes/Analog/README.md) | Texas Instruments' *Analog Engineer's Pocket Reference*, the original English reference, and the four-part MES Persian translation with cover images | Documents and Persian translation available |
-| [CAP](Application-Notes/CAP/README.md) | Capacitor failure and lifetime guides in Persian and English, ESR/ESL reference, ripple-current and heating material, bathtub-curve reliability guide for electrolytic capacitors, infographics, and reference tables | PDF documents and educational material available |
-| [Diode-TVS](Application-Notes/Diode-TVS/) | TVS diodes and transient protection | Directory prepared; documents pending |
-| [Diode-Zener](Application-Notes/Diode-Zener/) | Zener diodes and voltage reference/clamping applications | Directory prepared; documents pending |
-| [Diode](Application-Notes/Diode/) | General-purpose diodes and applications | Directory prepared; documents pending |
-| [MOSFET](Application-Notes/MOSFET/) | MOSFETs, switching, and power applications | Directory prepared; documents pending |
-| [IGBT](Application-Notes/IGBT/) | Insulated-gate bipolar transistors | Directory prepared; documents pending |
-| [Transistor](Application-Notes/Transistor/) | Transistors and practical circuits | Directory prepared; documents pending |
-| [Varistor-VDR](Application-Notes/Varistor-VDR/README_EN.md) | MOV selection and application guide, Persian PDF Version 1.4, six infographics, and MES graphic assets; Persian, English, and Chinese READMEs | Guide and educational material available |
-| [Power-Management](Application-Notes/Power-Management/README.md) | 20 Power Tips and LDO vs. Switching Regulator collections; original documents, MES Persian translations, and supporting graphics | Documents and Persian translations available |
-| [Protection](Application-Notes/Protection/) | Electrical and electronic circuit protection | Directory prepared; documents pending |
-| [Microcontrollers](Application-Notes/Microcontrollers/) | Microcontrollers and application notes | Directory prepared; documents pending |
-| [Sensors](Application-Notes/Sensors/) | Sensors and interface circuits | Directory prepared; documents pending |
-| [Motor](Application-Notes/Motor/) | Electric motors and drive fundamentals | Directory prepared; documents pending |
-| [Motor-Driver](Application-Notes/Motor-Driver/) | Motor drivers and control circuits | Directory prepared; documents pending |
-| [Servo-Motor](Application-Notes/Servo-Motor/) | Servo motors and control methods | Directory prepared; documents pending |
-| [Stepper-Motor](Application-Notes/Stepper-Motor/) | Stepper motors and positioning control | Directory prepared; documents pending |
+| No. | Category | Scope | Status |
+|:---:|---|---|:---:|
+| 1 | [Analog](./Analog/README.md) | Analog circuit design and analysis, amplifiers, filters, voltage references, and measurement | Documented |
+| 2 | [CAP — Capacitors](./CAP/README.md) | Capacitor parameters, ESR/ESL, ripple current, losses, failure modes, and reliability | Documented |
+| 3 | [Diode](./Diode/) | Semiconductor diodes, rectification, and switching | Initial structure |
+| 4 | [Diode-TVS](./Diode-TVS/README.md) | Transient-voltage suppression, ESD, and automotive TVS protection | Documented |
+| 5 | [Diode-Zener](./Diode-Zener/) | Zener diodes, voltage references, and regulation | Initial structure |
+| 6 | [IGBT](./IGBT/) | Power switching, gate driving, and thermal design | Initial structure |
+| 7 | [MOSFET](./MOSFET/) | MOSFET selection, switching characteristics, gate driving, and losses | Initial structure |
+| 8 | [Microcontrollers](./Microcontrollers/) | MCU architecture, hardware, power, clocking, and communication interfaces | Initial structure |
+| 9 | [Motor](./Motor/) | Electric motor types, characteristics, and selection | Initial structure |
+| 10 | [Motor-Driver](./Motor-Driver/) | Motor drivers, H-bridges, speed control, and power-stage protection | Initial structure |
+| 11 | [Power-Management](./Power-Management/README.md) | Power-supply design, power management, LDO vs. switching-regulator comparison, design tips, and troubleshooting | Documents and Persian translations available |
+| 12 | [Protection](./Protection/) | Overvoltage, overcurrent, ESD, and I/O protection | Initial structure |
+| 13 | [Sensors](./Sensors/) | Sensors, operating principles, signal conditioning, and interface circuits | Initial structure |
+| 14 | [Servo-Motor](./Servo-Motor/) | Servo motors, position feedback, and motion control | Initial structure |
+| 15 | [Stepper-Motor](./Stepper-Motor/) | Stepper motors, microstepping, drivers, and motion control | Initial structure |
+| 16 | [Transistor](./Transistor/) | BJTs, biasing, amplification, switching, and component selection | Initial structure |
+| 17 | [Varistor-VDR](./Varistor-VDR/README.md) | MOV varistors, transient protection, and protection-design parameters | Documented |
 
-## Repository Layout
+## Documented Collections
 
-| Path | Purpose | Current status |
-|---|---|---|
-| [Application-Notes/](Application-Notes/) | Manufacturer application notes and topic-based references | Analog, CAP, Diode-TVS, Power-Management (20 Power Tips and LDO vs. Switching Regulator), and Varistor-VDR populated; other category directories prepared |
-| [Technical-Guides/](Technical-Guides/) | In-depth engineering and implementation guides | Category directories created; documents pending |
-| [Datasheets/](Datasheets/) | Component datasheets and official manufacturer documents | Ready for future content |
-| [Reference-Designs/](Reference-Designs/) | Reference designs, schematics, and example circuits | Ready for future content |
-| [Articles/](Articles/) | Engineering articles | Ready for future content |
-| [Translations-FA/](Translations-FA/) | Persian translations organized by document type | Initial structure created; current translations are also available in their topic folders |
-| [Images/GitHub-Assets/](Images/GitHub-Assets/) | MES banners, dividers, section graphics, and logos | Visual assets available |
-| [Index/](Index/) | Central document and translation indexes | Index templates created; entries should be added with each document |
-| [Templates/](Templates/) | Reusable document metadata template | Template available |
-| [DOCUMENT-METADATA-STANDARD.md](DOCUMENT-METADATA-STANDARD.md) | Document identification and metadata standard | Available |
-| [CONTRIBUTING.md](CONTRIBUTING.md) | Contribution guidelines | Available |
-| [LICENSE-NOTES.md](LICENSE-NOTES.md) | Licensing and third-party material notes | Available |
+### 1. Analog Circuits | Analog
 
-### Technical Guide Categories
+**Collection:** [Analog Engineer's Pocket Reference](./Analog/Analog%20Engineer's%20Pocket%20Reference/README.md), published by Texas Instruments (TI).
 
-The following directories are prepared under [Technical-Guides](Technical-Guides/):
+Available files:
+- Original English PDF.
+- MES Persian translation in four PDF parts.
+- Cover images for the original reference and translated parts.
+- Table-of-contents images and collection introduction.
 
-- [PCB-Design](Technical-Guides/PCB-Design/) — printed circuit board design
-- [Power-Electronics](Technical-Guides/Power-Electronics/) — power electronics
-- [Signal-Integrity](Technical-Guides/Signal-Integrity/) — signal integrity
-- [USB-Type-C](Technical-Guides/USB-Type-C/) — USB Type-C and related topics
+### 2. Capacitors | CAP
 
-## Document Indexes
+**Collection page:** [CAP — Capacitors](./CAP/README.md)
 
-The central indexes are intended to track MES IDs, source metadata, translation status, and redistribution terms. They should be updated as documents and metadata records are added:
+Available files:
+- **Capacitor Failure Modes** guide in Persian and English.
+- **Equivalent Series Resistance & Equivalent Series Inductance** reference on ESR and ESL.
+- Persian **MES-BATHTUB-FA.pdf** guide to the bathtub curve and capacitor reliability.
+- Failure-mode, ripple-current, and bathtub-curve infographics.
+- Introduction, contents, tables, and additional educational material.
 
-- [Application Notes Index](Index/Application-Notes.md)
-- [Technical Guides Index](Index/Technical-Guides.md)
-- [Persian Translations Index](Index/Translations.md)
+### 3. TVS Diode Protection | Diode-TVS
 
-## Document Identification and Metadata
+**Category page:** [Diode-TVS](./Diode-TVS/README.md)
 
-Each independent document is assigned a unique MES identifier using this format:
+Documented collection:
+- [Protection of Automotive Application — Protection using a Single Asymmetric TVS](./Diode-TVS/Protection%20of%20Automotive%20Application/README.md)
+- Original **Protection_of_Automotive_Application_by_a_Single_Asymmetric_TVS.pdf**.
+- Persian **TVS-ASYM-FA V1_1.pdf**.
+- Persian and English introduction graphics, table-of-contents images, and automotive TVS protection illustration.
 
-`MES-[TYPE]-[NNNN]`
+The collection discusses asymmetric TVS protection in automotive applications. Device selection should consider the transient profile, operating voltage, surge current/energy, and clamping voltage (Vc).
 
-| Document type | Code | Example |
-|---|---|---|
-| Application Note | `AN` | `MES-AN-0001` |
-| Technical Guide | `TG` | `MES-TG-0001` |
-| Datasheet | `DS` | `MES-DS-0001` |
-| Reference Design | `RD` | `MES-RD-0001` |
-| Article | `ART` | `MES-ART-0001` |
+### 4. Power Management | Power-Management
 
-A metadata record should include, where applicable, the original title, publisher/manufacturer, document number, revision/version, publication date, official source URL, technical category, language, translation status, copyright holder, license, redistribution status, and last verification date.
+**Category page:** [Power-Management](./Power-Management/README.md)
 
-- [Full metadata and identification standard](DOCUMENT-METADATA-STANDARD.md)
-- [Document record template](Templates/Document-Record-Template.md)
+**Available collection:** [20 Power Tips](./Power-Management/20%20Power%20Tips/README.md)
 
-## Adding and Using Documents
+Available files:
+- Original English **20 Power Tips** article.
+- MES Persian translation, collection ID **MES-PWR20-FA**.
+- Persian and English introduction, abstract, table-of-contents, and tips-overview images.
 
-1. Place each document in the closest technical category; create a new topic directory when necessary.
-2. Check existing records and indexes before assigning an MES ID.
-3. Create a metadata record using the [document template](Templates/Document-Record-Template.md).
-4. Verify title, publisher, document number, revision, and source URL against the official source. Never guess missing information.
-5. Clearly distinguish original publications from Persian translations and cross-reference them in metadata.
-6. Update the relevant central index after registering a document.
-7. For engineering decisions, verify technical details against current datasheets and official manufacturer documentation.
+### 5. Varistors | Varistor-VDR
 
-## Copyright, Licensing, and Redistribution
+**Collection page:** [Varistor-VDR](./Varistor-VDR/README.md)
 
-Each document remains subject to the copyright and license terms of its publisher or rights holder. Listing a document or linking to its source does not grant redistribution rights. Full third-party documents may be hosted or redistributed only when explicit, documented permission or an applicable license allows it.
+Available files:
+- Persian **MES-Varistor-Guide-FA v1_4.pdf**.
+- MOV construction, V–I curve, and key parameters: MCOV, clamping voltage, surge current, and energy rating.
+- Cover image and educational infographics.
+- Persian, English, and Chinese README files and MES-branded SVG assets.
 
-**A free download does not automatically permit redistribution.** When terms are unclear, publish metadata and link to the official source instead. The root AGPL-3.0 license does not grant blanket permission for third-party documents, images, or other publisher-owned materials.
+## Document Maintenance
 
-See [LICENSE-NOTES.md](LICENSE-NOTES.md) and the [metadata standard](DOCUMENT-METADATA-STANDARD.md) for details.
+- Keep each technical subject in its own directory.
+- Each collection README should describe its scope, available files, and source references.
+- Record manufacturer/publisher, document number, revision/version, date, and original source link when available.
+- Clearly distinguish original publications from MES translations and cross-link related editions.
+- Check copyright and redistribution conditions for each document; free access alone does not grant redistribution rights.
+- Update this index and the category status whenever a document or translation is added.
 
-## Contributing
+## Contributions and Source Suggestions
 
-To suggest a new source, add an application note or technical guide, improve document metadata, contribute a translation, or report an issue:
-
-- Read the [Contributing Guide](CONTRIBUTING.md).
-- Use the repository [Issues](https://github.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/issues) for suggestions and reports.
-- Include the document title, publisher, document number or revision, and official source URL whenever possible.
+Use the repository [Issues](https://github.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/issues) to suggest an application note, submit a reliable reference, correct document metadata, or report a translation issue. Include the document title, publisher/manufacturer, document number or revision, and official source link.
 
 </div>
 
-<p align="center">
-  <img src="Images/GitHub-Assets/MES-Thank-You-Footer.svg" width="100%" alt="Thank you for visiting MES">
-</p>
+<p align="center"><img src="../Images/GitHub-Assets/MES_Animated_Logo_640x480.svg" width="300" alt="Memar Electronic Sanat — MES"></p>
 
-<div align="center">
-
-**معمار الکترونیک صنعت | MEMAR ELECTRONIC SANAT (MES)**
-
-همراه شما در مسیر طراحی و ساخت مدارهای مطمئن
-
-[GitHub](https://github.com/MEMAR-ELECTRONIC-SANAT) · [Telegram](https://t.me/Memar_Electronic) · [Instagram](https://www.instagram.com/Memar.Electronic) · [Email](mailto:Memari.h@gmail.com)
-
-</div>
+<p align="center"><b>معمار الکترونیک صنعت | MEMAR ELECTRONIC SANAT (MES)</b><br>
+همراه شما در مسیر طراحی و ساخت مدارهای مطمئن</p>
 
 <p align="center">
-  <img src="Images/GitHub-Assets/MES_Animated_Logo_640x480.svg" width="160" alt="MES Animated Logo">
+<a href="https://github.com/MEMAR-ELECTRONIC-SANAT">GitHub</a> ·
+<a href="https://t.me/Memar_Electronic">Telegram</a> ·
+<a href="https://www.instagram.com/Memar.Electronic">Instagram</a> ·
+<a href="mailto:Memari.h@gmail.com">Email</a>
 </p>
