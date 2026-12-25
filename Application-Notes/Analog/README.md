@@ -1,12 +1,157 @@
-# Ripple, Noise, and Distortion in Electronic Circuits
+<div align="center">
 
-## ریپل، نویز و اعوجاج در مدارهای الکترونیکی
+<img src="../../../Images/GitHub-Assets/MES-Hero-Banner.svg" alt="MES Technical Library — Analog Electronics" width="100%">
 
-This application note explains the fundamentals, causes, measurement methods, effects, and mitigation techniques for ripple, noise, and distortion, and compares their differences in practical electronic circuits.
+# Analog Electronics | الکترونیک آنالوگ
 
-این یادداشت کاربردی، مفاهیم پایه، عوامل ایجاد، روش‌های اندازه‌گیری، اثرات و راهکارهای کاهش ریپل، نویز و اعوجاج را بررسی کرده و تفاوت آن‌ها را در مدارهای الکترونیکی توضیح می‌دهد.
+**Application Notes, Engineering References & Practical Design Resources**  
+**یادداشت‌های کاربردی، مراجع مهندسی و منابع طراحی عملی**
 
-**Status:** Article content to be added.
+[English](#english) · [فارسی](#فارسی) · [MES Technical Library](../../README.md)
 
-**MES — Memar Electronic Sanat**  
+</div>
+
+---
+
+<a id="english"></a>
+
+## English
+
+This section collects practical analog-electronics resources for circuit analysis, signal quality, measurement, and design decisions. Browse the available documents below.
+
+### Available Resources
+
+<details open>
+<summary><strong>Ripple, Noise, and Distortion in Electronic Circuits</strong> — MES-APR5-FA</summary>
+
+A Persian technical article covering the fundamentals and practical behavior of ripple, noise, and distortion in electronic circuits. It discusses their differences, sources, effects, measurement considerations, and mitigation approaches.
+
+<div align="center">
+
+[![Article abstract](Ripple-Noise-and-Distortion/Abstract%20MES-APR5-FA.jpg)](Ripple-Noise-and-Distortion/README.md)
+
+[![Contents preview](Ripple-Noise-and-Distortion/Table%20of%20Contents%20FA-01.jpg)](Ripple-Noise-and-Distortion/README.md)
+
+</div>
+
+- **Read the article page:** [Ripple, Noise, and Distortion — README](Ripple-Noise-and-Distortion/README.md)
+- **Download PDF:** [MES-APR5-FA.pdf](Ripple-Noise-and-Distortion/MES-APR5-FA.pdf)
+- **Article overview:** [Abstract](Ripple-Noise-and-Distortion/Abstract%20MES-APR5-FA.jpg)
+- **Technical infographic:** [Info graphic](Ripple-Noise-and-Distortion/Info%20MES-APR5-FA.jpg)
+- **Visual guide:** [Ripple / Noise / Distortion graphic](Ripple-Noise-and-Distortion/Ripple-Noise-Distortion-03.jpg)
+- **About this article and resources:** [Overview image](Ripple-Noise-and-Distortion/About%20this%20article%20and%20resources%20MES-APR5-FA.jpg)
+
+</details>
+
+<details open>
+<summary><strong>Analog Engineer's Pocket Reference</strong> — English source and Persian edition</summary>
+
+A handy analog-engineering reference collection for quick consultation during circuit design, analysis, and troubleshooting. The folder contains the original English reference and a Persian edition arranged in four parts.
+
+<div align="center">
+
+[![Analog Engineer's Pocket Reference](Analog%20Engineer's%20Pocket%20Reference/MES%20Analog%20Electronics%20Technical%20Library.jpg)](Analog%20Engineer's%20Pocket%20Reference/README.md)
+
+</div>
+
+- **Project page and details:** [Analog Engineer's Pocket Reference — README](Analog%20Engineer's%20Pocket%20Reference/README.md)
+- **Original English PDF:** [Analog Engineer's Pocket Reference.pdf](Analog%20Engineer's%20Pocket%20Reference/Analog%20Engineer's%20Pocket%20Reference.pdf)
+- **Persian Part 1:** [PDF](Analog%20Engineer's%20Pocket%20Reference/MES-Analog%20Engineer's%20Pocket%20Reference-FA-Part1%20v1_0.pdf) · [Preview](Analog%20Engineer's%20Pocket%20Reference/Ref%20FA-Part1%20v1_0.jpg)
+- **Persian Part 2:** [PDF](Analog%20Engineer's%20Pocket%20Reference/MES-Analog%20Engineer's%20Pocket%20Reference-FA-Part2%20v1_0.pdf) · [Preview](Analog%20Engineer's%20Pocket%20Reference/Ref%20FA-Part2%20v1_0.jpg)
+- **Persian Part 3:** [PDF](Analog%20Engineer's%20Pocket%20Reference/MES-Analog%20Engineer's%20Pocket%20Reference-FA-Part3%20v1_0.pdf) · [Preview](Analog%20Engineer's%20Pocket%20Reference/Ref%20FA-Part3%20v1_0.jpg)
+- **Persian Part 4:** [PDF](Analog%20Engineer's%20Pocket%20Reference/MES-Analog%20Engineer's%20Pocket%20Reference-FA-Part4%20v1_0.pdf) · [Preview](Analog%20Engineer's%20Pocket%20Reference/Ref%20FA-Part4%20v1_0.jpg)
+
+</details>
+
+## Resource Status
+
+| Resource | Available content |
+|---|---|
+| Ripple, Noise, and Distortion | Persian article README, PDF, abstract, infographic, contents and supporting visuals |
+| Analog Engineer's Pocket Reference | English reference PDF, Persian 4-part PDF set, project README and visual previews |
+
+> This directory is expanded as new analog design notes, references, and practical engineering resources are prepared.
+
+---
+
+<a id="فارسی"></a>
+
+## فارسی
+
+این بخش مجموعه‌ای از منابع کاربردی الکترونیک آنالوگ را برای تحلیل مدار، بررسی کیفیت سیگنال، اندازه‌گیری و تصمیم‌گیری‌های طراحی گردآوری می‌کند. منابع موجود را از فهرست زیر مشاهده و دریافت کنید.
+
+### منابع موجود
+
+<details open>
+<summary><strong>ریپل، نویز و اعوجاج در مدارهای الکترونیکی</strong> — MES-APR5-FA</summary>
+
+مقاله فنی فارسی درباره مفاهیم پایه و رفتار عملی ریپل، نویز و اعوجاج در مدارهای الکترونیکی. در این سند تفاوت این پدیده‌ها، عوامل ایجاد، اثرات، ملاحظات اندازه‌گیری و روش‌های کاهش آن‌ها بررسی می‌شود.
+
+<div align="center">
+
+[![چکیده مقاله](Ripple-Noise-and-Distortion/Abstract%20MES-APR5-FA.jpg)](Ripple-Noise-and-Distortion/README.md)
+
+[![پیش‌نمایش فهرست مطالب](Ripple-Noise-and-Distortion/Table%20of%20Contents%20FA-01.jpg)](Ripple-Noise-and-Distortion/README.md)
+
+</div>
+
+- **صفحه معرفی و توضیحات:** [ریپل، نویز و اعوجاج — README](Ripple-Noise-and-Distortion/README.md)
+- **دریافت فایل PDF:** [MES-APR5-FA.pdf](Ripple-Noise-and-Distortion/MES-APR5-FA.pdf)
+- **چکیده مقاله:** [تصویر چکیده](Ripple-Noise-and-Distortion/Abstract%20MES-APR5-FA.jpg)
+- **اینفوگرافیک فنی:** [تصویر اطلاعاتی](Ripple-Noise-and-Distortion/Info%20MES-APR5-FA.jpg)
+- **راهنمای تصویری:** [تصویر ریپل، نویز و اعوجاج](Ripple-Noise-and-Distortion/Ripple-Noise-Distortion-03.jpg)
+- **معرفی مقاله و منابع:** [تصویر معرفی](Ripple-Noise-and-Distortion/About%20this%20article%20and%20resources%20MES-APR5-FA.jpg)
+
+</details>
+
+<details open>
+<summary><strong>مرجع جیبی مهندسی الکترونیک آنالوگ</strong> — نسخه اصلی انگلیسی و ترجمه فارسی</summary>
+
+مجموعه‌ای مرجع و کاربردی برای مراجعه سریع هنگام طراحی، تحلیل و عیب‌یابی مدارهای آنالوگ. این پوشه شامل نسخه اصلی انگلیسی و نسخه فارسی در چهار بخش است.
+
+<div align="center">
+
+[![مرجع مهندسی الکترونیک آنالوگ](Analog%20Engineer's%20Pocket%20Reference/MES%20Analog%20Electronics%20Technical%20Library.jpg)](Analog%20Engineer's%20Pocket%20Reference/README.md)
+
+</div>
+
+- **صفحه معرفی و جزئیات:** [مرجع جیبی مهندسی آنالوگ — README](Analog%20Engineer's%20Pocket%20Reference/README.md)
+- **نسخه اصلی انگلیسی PDF:** [Analog Engineer's Pocket Reference.pdf](Analog%20Engineer's%20Pocket%20Reference/Analog%20Engineer's%20Pocket%20Reference.pdf)
+- **بخش اول فارسی:** [فایل PDF](Analog%20Engineer's%20Pocket%20Reference/MES-Analog%20Engineer's%20Pocket%20Reference-FA-Part1%20v1_0.pdf) · [پیش‌نمایش](Analog%20Engineer's%20Pocket%20Reference/Ref%20FA-Part1%20v1_0.jpg)
+- **بخش دوم فارسی:** [فایل PDF](Analog%20Engineer's%20Pocket%20Reference/MES-Analog%20Engineer's%20Pocket%20Reference-FA-Part2%20v1_0.pdf) · [پیش‌نمایش](Analog%20Engineer's%20Pocket%20Reference/Ref%20FA-Part2%20v1_0.jpg)
+- **بخش سوم فارسی:** [فایل PDF](Analog%20Engineer's%20Pocket%20Reference/MES-Analog%20Engineer's%20Pocket%20Reference-FA-Part3%20v1_0.pdf) · [پیش‌نمایش](Analog%20Engineer's%20Pocket%20Reference/Ref%20FA-Part3%20v1_0.jpg)
+- **بخش چهارم فارسی:** [فایل PDF](Analog%20Engineer's%20Pocket%20Reference/MES-Analog%20Engineer's%20Pocket%20Reference-FA-Part4%20v1_0.pdf) · [پیش‌نمایش](Analog%20Engineer's%20Pocket%20Reference/Ref%20FA-Part4%20v1_0.jpg)
+
+</details>
+
+## وضعیت منابع
+
+| منبع | محتوای موجود |
+|---|---|
+| ریپل، نویز و اعوجاج | README مقاله فارسی، PDF، چکیده، اینفوگرافیک، فهرست مطالب و تصاویر تکمیلی |
+| مرجع جیبی مهندسی آنالوگ | PDF اصلی انگلیسی، مجموعه PDF فارسی چهارقسمتی، README معرفی و تصاویر پیش‌نمایش |
+
+> این پوشه با آماده‌سازی یادداشت‌های طراحی آنالوگ، مراجع و منابع کاربردی مهندسی جدید توسعه خواهد یافت.
+
+---
+
+## تصاویر و دیاگرام‌های راهنما
+
+<div align="center">
+
+<img src="../../../Images/GitHub-Assets/MES-Section-Header.svg" alt="MES section header" width="100%">
+
+</div>
+
+## تهیه و تدوین
+
+<div align="center">
+
+**معمار الکترونیک صنعت | MEMAR ELECTRONIC SANAT (MES)**  
 همراه شما در مسیر طراحی و ساخت مدارهای مطمئن
+
+[GitHub Organization](https://github.com/MEMAR-ELECTRONIC-SANAT) · [Telegram](https://t.me/Memar_Electronic) · [Instagram](https://www.instagram.com/Memar.Electronic) · [Email](mailto:Memari.h@gmail.com)
+
+<img src="../../../Images/GitHub-Assets/MES_Animated_Logo_640x480.svg" alt="MES Animated Logo" width="220">
+
+</div>
