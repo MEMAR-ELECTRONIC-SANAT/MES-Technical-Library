@@ -1,6 +1,6 @@
 <!-- MES | Application Notes Index -->
-<p align="center"><img src="../Images/GitHub-Assets/MES-Hero-Banner.svg" width="100%" alt="MES — Memar Electronic Sanat"></p>
-<p align="center"><img src="../Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES Section Divider"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Hero-Banner.svg" width="100%" alt="MES — Memar Electronic Sanat"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES Section Divider"></p>
 
 <div dir="rtl" align="right">
 
@@ -10,7 +10,7 @@
 
 فهرست زیر با بررسی فایل‌های موجود در مخزن تنظیم شده است. دسته‌های «دارای مستندات» شامل PDF، تصاویر آموزشی یا README اختصاصی هستند؛ پوشه‌های «ساختار اولیه» فعلاً فقط برای توسعه و افزودن محتوای آینده ایجاد شده‌اند.
 
-<p align="center"><img src="../Images/GitHub-Assets/MES-Status-Strip.svg" width="100%" alt="MES Technical Library — Application Notes"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Status-Strip.svg" width="100%" alt="MES Technical Library — Application Notes"></p>
 
 ## فهرست دسته‌بندی‌ها
 
@@ -107,7 +107,7 @@
 
 </div>
 
-<p align="center"><img src="../Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES Section Divider"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES Section Divider"></p>
 
 <div dir="ltr" align="left">
 
@@ -117,7 +117,7 @@ This section of the **MES Technical Library** organizes manufacturer application
 
 This index is based on the files currently present in the repository. Categories marked **Documented** contain PDFs, technical images, or dedicated README pages. **Initial structure** means the directory is currently reserved for future additions.
 
-<p align="center"><img src="../Images/GitHub-Assets/MES-Status-Strip.svg" width="100%" alt="MES Technical Library — Application Notes"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Status-Strip.svg" width="100%" alt="MES Technical Library — Application Notes"></p>
 
 ## Category Index
 
@@ -212,7 +212,7 @@ Use the repository [Issues](https://github.com/MEMAR-ELECTRONIC-SANAT/MES-Techni
 
 </div>
 
-<p align="center"><img src="../Images/GitHub-Assets/MES_Animated_Logo_640x480.svg" width="300" alt="Memar Electronic Sanat — MES"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES_Animated_Logo_640x480.svg" width="300" alt="Memar Electronic Sanat — MES"></p>
 
 <p align="center"><b>معمار الکترونیک صنعت | MEMAR ELECTRONIC SANAT (MES)</b><br>
 همراه شما در مسیر طراحی و ساخت مدارهای مطمئن</p>
