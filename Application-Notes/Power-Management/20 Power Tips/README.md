@@ -1,6 +1,6 @@
 <!-- MES | MES-PWR20-FA | 20 Power Tips -->
-<p align="center"><img src="../../../Images/GitHub-Assets/MES-Hero-Banner.svg" width="100%" alt="MES — معمار الکترونیک صنعت"></p>
-<p align="center"><img src="../../../Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES Section Divider"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Hero-Banner.svg" width="100%" alt="MES — معمار الکترونیک صنعت"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES Section Divider"></p>
 
 <div dir="rtl" align="right">
 
@@ -10,7 +10,7 @@
 
 مباحث مقاله به موضوعاتی مانند انتخاب و به‌کارگیری قطعات، طراحی مسیرهای جریان و زمین، جانمایی اجزای مدار، ملاحظات حرارتی و اندازه‌گیری، و بررسی خطاهای رایج در طراحی منابع تغذیه می‌پردازد. برای جزئیات هر نکته، روابط و شرایط کاربردی باید متن سند و دیتاشیت قطعات مرتبط بررسی شود.
 
-<p align="center"><img src="../../../Images/GitHub-Assets/MES-Status-Strip.svg" width="100%" alt="MES Technical Library — Power Management"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Status-Strip.svg" width="100%" alt="MES Technical Library — Power Management"></p>
 
 ## مشخصات مجموعه
 
@@ -88,7 +88,7 @@
 
 </div>
 
-<p align="center"><img src="../../../Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES Section Divider"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES Section Divider"></p>
 
 <div dir="ltr" align="left">
 
@@ -98,7 +98,7 @@ This collection contains the original **20 Power Tips** article and the Persian 
 
 The material addresses practical design considerations such as component selection, current-return and ground paths, component placement, thermal behavior, measurement practices, and common power-supply design issues. Consult the actual document and relevant component datasheets for the detailed recommendations and operating conditions.
 
-<p align="center"><img src="../../../Images/GitHub-Assets/MES-Status-Strip.svg" width="100%" alt="MES Technical Library — Power Management"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Status-Strip.svg" width="100%" alt="MES Technical Library — Power Management"></p>
 
 ## Collection Metadata
 
@@ -176,7 +176,7 @@ The collection can support design reviews and preliminary checks of power-supply
 
 </div>
 
-<p align="center"><img src="../../../Images/GitHub-Assets/MES-Thank-You-Footer.svg" width="100%" alt="Thank you for visiting MES"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Thank-You-Footer.svg" width="100%" alt="Thank you for visiting MES"></p>
 <div align="center">
 
 **معمار الکترونیک صنعت | MEMAR ELECTRONIC SANAT (MES)**
@@ -186,4 +186,4 @@ The collection can support design reviews and preliminary checks of power-supply
 [GitHub](https://github.com/MEMAR-ELECTRONIC-SANAT) · [Telegram](https://t.me/Memar_Electronic) · [Instagram](https://www.instagram.com/Memar.Electronic) · [Email](mailto:Memari.h@gmail.com)
 
 </div>
-<p align="center"><img src="../../../Images/GitHub-Assets/MES_Animated_Logo_640x480.svg" width="160" alt="MES Animated Logo"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES_Animated_Logo_640x480.svg" width="160" alt="MES Animated Logo"></p>
