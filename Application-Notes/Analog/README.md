@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="../../../Images/GitHub-Assets/MES-Hero-Banner.svg" alt="MES Technical Library — Analog Electronics" width="100%">
+<img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Hero-Banner.svg" alt="MES Technical Library — Analog Electronics" width="100%">
 
 # الکترونیک آنالوگ | Analog Electronics
 
@@ -14,7 +14,7 @@
 
 <div align="center">
 
-<img src="../../../Images/GitHub-Assets/MES-Divider.svg" alt="MES divider" width="100%">
+<img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Divider.svg" alt="MES divider" width="100%">
 
 </div>
 
@@ -94,7 +94,7 @@
 
 <div align="center">
 
-<img src="../../../Images/GitHub-Assets/MES-Divider.svg" alt="MES divider" width="100%">
+<img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Divider.svg" alt="MES divider" width="100%">
 
 </div>
 
@@ -176,7 +176,7 @@ A handy analog-engineering reference collection for quick consultation during ci
 
 <div align="center">
 
-<img src="../../../Images/GitHub-Assets/MES-Section-Header.svg" alt="MES section header" width="100%">
+<img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Section-Header.svg" alt="MES section header" width="100%">
 
 </div>
 
@@ -189,6 +189,6 @@ A handy analog-engineering reference collection for quick consultation during ci
 
 [GitHub Organization](https://github.com/MEMAR-ELECTRONIC-SANAT) · [Telegram](https://t.me/Memar_Electronic) · [Instagram](https://www.instagram.com/Memar.Electronic) · [Email](mailto:Memari.h@gmail.com)
 
-<img src="../../../Images/GitHub-Assets/MES_Animated_Logo_640x480.svg" alt="MES Animated Logo" width="220">
+<img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES_Animated_Logo_640x480.svg" alt="MES Animated Logo" width="220">
 
 </div>
