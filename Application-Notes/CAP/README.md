@@ -1,15 +1,15 @@
 <!-- MES | Capacitor Application Notes -->
 
 <p align="center">
-  <img src="../../Images/GitHub-Assets/MES-Hero-Banner.svg" width="100%" alt="MES — Memar Electronic Sanat">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Hero-Banner.svg" width="100%" alt="MES — Memar Electronic Sanat">
 </p>
 
 <p align="center">
-  <img src="../../Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES Section Divider">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES Section Divider">
 </p>
 
 <p align="center">
-  <img src="../../Images/GitHub-Assets/MES-Status-Strip.svg" width="100%" alt="MES engineering workspace — technical guides and design resources">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Status-Strip.svg" width="100%" alt="MES engineering workspace — technical guides and design resources">
 </p>
 
 <div dir="rtl" align="right">
@@ -62,7 +62,7 @@
 ## فهرست اسناد
 
 <p align="center">
-  <img src="../../Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="MES engineering section heading">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="MES engineering section heading">
 </p>
 
 
@@ -195,7 +195,7 @@
 ## نکات مهم در انتخاب و ارزیابی خازن
 
 <p align="center">
-  <img src="../../Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="MES engineering section heading">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="MES engineering section heading">
 </p>
 
 
@@ -209,7 +209,7 @@
 ## راهنمای استفاده
 
 <p align="center">
-  <img src="../../Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="MES engineering section heading">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="MES engineering section heading">
 </p>
 
 
@@ -222,7 +222,7 @@
 ## حقوق نشر و شرایط استفاده
 
 <p align="center">
-  <img src="../../Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="MES engineering section heading">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="MES engineering section heading">
 </p>
 
 
@@ -235,7 +235,7 @@
 </div>
 
 <p align="center">
-  <img src="../../Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES Section Divider">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES Section Divider">
 </p>
 
 <div dir="ltr" align="left">
@@ -288,7 +288,7 @@ This directory collects practical references on **capacitors, electrical paramet
 ## Document Catalog
 
 <p align="center">
-  <img src="../../Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="MES engineering section heading">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="MES engineering section heading">
 </p>
 
 
@@ -421,7 +421,7 @@ The following images provide supporting information, technical notes, and tabula
 ## Key Capacitor Selection Considerations
 
 <p align="center">
-  <img src="../../Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="MES engineering section heading">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="MES engineering section heading">
 </p>
 
 
@@ -435,7 +435,7 @@ The following images provide supporting information, technical notes, and tabula
 ## Usage Guidelines
 
 <p align="center">
-  <img src="../../Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="MES engineering section heading">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="MES engineering section heading">
 </p>
 
 
@@ -448,7 +448,7 @@ The following images provide supporting information, technical notes, and tabula
 ## Copyright and Licensing
 
 <p align="center">
-  <img src="../../Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="MES engineering section heading">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="MES engineering section heading">
 </p>
 
 
@@ -461,7 +461,7 @@ To suggest a new application note, datasheet, or reliable reference, correct tec
 </div>
 
 <p align="center">
-  <img src="../../Images/GitHub-Assets/MES-Thank-You-Footer.svg" width="100%" alt="Thank you for visiting MES">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Thank-You-Footer.svg" width="100%" alt="Thank you for visiting MES">
 </p>
 
 <div align="center">
@@ -475,5 +475,5 @@ To suggest a new application note, datasheet, or reliable reference, correct tec
 </div>
 
 <p align="center">
-  <img src="../../Images/GitHub-Assets/MES_Animated_Logo_640x480.svg" width="160" alt="MES Animated Logo">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES_Animated_Logo_640x480.svg" width="160" alt="MES Animated Logo">
 </p>
