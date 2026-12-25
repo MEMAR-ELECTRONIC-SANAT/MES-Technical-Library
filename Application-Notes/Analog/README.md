@@ -2,77 +2,21 @@
 
 <img src="../../../Images/GitHub-Assets/MES-Hero-Banner.svg" alt="MES Technical Library — Analog Electronics" width="100%">
 
-# Analog Electronics | الکترونیک آنالوگ
+# الکترونیک آنالوگ | Analog Electronics
 
-**Application Notes, Engineering References & Practical Design Resources**  
 **یادداشت‌های کاربردی، مراجع مهندسی و منابع طراحی عملی**
 
-[English](#english) · [فارسی](#فارسی) · [MES Technical Library](../../README.md)
+[فارسی](#فارسی) · [English](#english) · [کتابخانه فنی MES](../../README.md)
 
 </div>
 
 ---
 
-<a id="english"></a>
-
-## English
-
-This section collects practical analog-electronics resources for circuit analysis, signal quality, measurement, and design decisions. Browse the available documents below.
-
-### Available Resources
-
-<details open>
-<summary><strong>Ripple, Noise, and Distortion in Electronic Circuits</strong> — MES-APR5-FA</summary>
-
-A Persian technical article covering the fundamentals and practical behavior of ripple, noise, and distortion in electronic circuits. It discusses their differences, sources, effects, measurement considerations, and mitigation approaches.
-
 <div align="center">
 
-[![Article abstract](Ripple-Noise-and-Distortion/Abstract%20MES-APR5-FA.jpg)](Ripple-Noise-and-Distortion/README.md)
-
-[![Contents preview](Ripple-Noise-and-Distortion/Table%20of%20Contents%20FA-01.jpg)](Ripple-Noise-and-Distortion/README.md)
+<img src="../../../Images/GitHub-Assets/MES-Divider.svg" alt="MES divider" width="100%">
 
 </div>
-
-- **Read the article page:** [Ripple, Noise, and Distortion — README](Ripple-Noise-and-Distortion/README.md)
-- **Download PDF:** [MES-APR5-FA.pdf](Ripple-Noise-and-Distortion/MES-APR5-FA.pdf)
-- **Article overview:** [Abstract](Ripple-Noise-and-Distortion/Abstract%20MES-APR5-FA.jpg)
-- **Technical infographic:** [Info graphic](Ripple-Noise-and-Distortion/Info%20MES-APR5-FA.jpg)
-- **Visual guide:** [Ripple / Noise / Distortion graphic](Ripple-Noise-and-Distortion/Ripple-Noise-Distortion-03.jpg)
-- **About this article and resources:** [Overview image](Ripple-Noise-and-Distortion/About%20this%20article%20and%20resources%20MES-APR5-FA.jpg)
-
-</details>
-
-<details open>
-<summary><strong>Analog Engineer's Pocket Reference</strong> — English source and Persian edition</summary>
-
-A handy analog-engineering reference collection for quick consultation during circuit design, analysis, and troubleshooting. The folder contains the original English reference and a Persian edition arranged in four parts.
-
-<div align="center">
-
-[![Analog Engineer's Pocket Reference](Analog%20Engineer's%20Pocket%20Reference/MES%20Analog%20Electronics%20Technical%20Library.jpg)](Analog%20Engineer's%20Pocket%20Reference/README.md)
-
-</div>
-
-- **Project page and details:** [Analog Engineer's Pocket Reference — README](Analog%20Engineer's%20Pocket%20Reference/README.md)
-- **Original English PDF:** [Analog Engineer's Pocket Reference.pdf](Analog%20Engineer's%20Pocket%20Reference/Analog%20Engineer's%20Pocket%20Reference.pdf)
-- **Persian Part 1:** [PDF](Analog%20Engineer's%20Pocket%20Reference/MES-Analog%20Engineer's%20Pocket%20Reference-FA-Part1%20v1_0.pdf) · [Preview](Analog%20Engineer's%20Pocket%20Reference/Ref%20FA-Part1%20v1_0.jpg)
-- **Persian Part 2:** [PDF](Analog%20Engineer's%20Pocket%20Reference/MES-Analog%20Engineer's%20Pocket%20Reference-FA-Part2%20v1_0.pdf) · [Preview](Analog%20Engineer's%20Pocket%20Reference/Ref%20FA-Part2%20v1_0.jpg)
-- **Persian Part 3:** [PDF](Analog%20Engineer's%20Pocket%20Reference/MES-Analog%20Engineer's%20Pocket%20Reference-FA-Part3%20v1_0.pdf) · [Preview](Analog%20Engineer's%20Pocket%20Reference/Ref%20FA-Part3%20v1_0.jpg)
-- **Persian Part 4:** [PDF](Analog%20Engineer's%20Pocket%20Reference/MES-Analog%20Engineer's%20Pocket%20Reference-FA-Part4%20v1_0.pdf) · [Preview](Analog%20Engineer's%20Pocket%20Reference/Ref%20FA-Part4%20v1_0.jpg)
-
-</details>
-
-## Resource Status
-
-| Resource | Available content |
-|---|---|
-| Ripple, Noise, and Distortion | Persian article README, PDF, abstract, infographic, contents and supporting visuals |
-| Analog Engineer's Pocket Reference | English reference PDF, Persian 4-part PDF set, project README and visual previews |
-
-> This directory is expanded as new analog design notes, references, and practical engineering resources are prepared.
-
----
 
 <a id="فارسی"></a>
 
@@ -132,6 +76,73 @@ A handy analog-engineering reference collection for quick consultation during ci
 | مرجع جیبی مهندسی آنالوگ | PDF اصلی انگلیسی، مجموعه PDF فارسی چهارقسمتی، README معرفی و تصاویر پیش‌نمایش |
 
 > این پوشه با آماده‌سازی یادداشت‌های طراحی آنالوگ، مراجع و منابع کاربردی مهندسی جدید توسعه خواهد یافت.
+
+---
+
+<div align="center">
+
+<img src="../../../Images/GitHub-Assets/MES-Divider.svg" alt="MES divider" width="100%">
+
+</div>
+
+<a id="english"></a>
+
+## English
+
+This section collects practical analog-electronics resources for circuit analysis, signal quality, measurement, and design decisions. Browse the available documents below.
+
+### Available Resources
+
+<details open>
+<summary><strong>Ripple, Noise, and Distortion in Electronic Circuits</strong> — MES-APR5-FA</summary>
+
+A Persian technical article covering the fundamentals and practical behavior of ripple, noise, and distortion in electronic circuits. It discusses their differences, sources, effects, measurement considerations, and mitigation approaches.
+
+<div align="center">
+
+[![Article abstract](Ripple-Noise-and-Distortion/Abstract%20MES-APR5-FA.jpg)](Ripple-Noise-and-Distortion/README.md)
+
+[![Contents preview](Ripple-Noise-and-Distortion/Table%20of%20Contents%20FA-01.jpg)](Ripple-Noise-and-Distortion/README.md)
+
+</div>
+
+- **Read the article page:** [Ripple, Noise, and Distortion — README](Ripple-Noise-and-Distortion/README.md)
+- **Download PDF:** [MES-APR5-FA.pdf](Ripple-Noise-and-Distortion/MES-APR5-FA.pdf)
+- **Article overview:** [Abstract](Ripple-Noise-and-Distortion/Abstract%20MES-APR5-FA.jpg)
+- **Technical infographic:** [Info graphic](Ripple-Noise-and-Distortion/Info%20MES-APR5-FA.jpg)
+- **Visual guide:** [Ripple / Noise / Distortion graphic](Ripple-Noise-and-Distortion/Ripple-Noise-Distortion-03.jpg)
+- **About this article and resources:** [Overview image](Ripple-Noise-and-Distortion/About%20this%20article%20and%20resources%20MES-APR5-FA.jpg)
+
+</details>
+
+<details open>
+<summary><strong>Analog Engineer's Pocket Reference</strong> — English source and Persian edition</summary>
+
+A handy analog-engineering reference collection for quick consultation during circuit design, analysis, and troubleshooting. The folder contains the original English reference and a Persian edition arranged in four parts.
+
+<div align="center">
+
+[![Analog Engineer's Pocket Reference](Analog%20Engineer's%20Pocket%20Reference/MES%20Analog%20Electronics%20Technical%20Library.jpg)](Analog%20Engineer's%20Pocket%20Reference/README.md)
+
+</div>
+
+- **Project page and details:** [Analog Engineer's Pocket Reference — README](Analog%20Engineer's%20Pocket%20Reference/README.md)
+- **Original English PDF:** [Analog Engineer's Pocket Reference.pdf](Analog%20Engineer's%20Pocket%20Reference/Analog%20Engineer's%20Pocket%20Reference.pdf)
+- **Persian Part 1:** [PDF](Analog%20Engineer's%20Pocket%20Reference/MES-Analog%20Engineer's%20Pocket%20Reference-FA-Part1%20v1_0.pdf) · [Preview](Analog%20Engineer's%20Pocket%20Reference/Ref%20FA-Part1%20v1_0.jpg)
+- **Persian Part 2:** [PDF](Analog%20Engineer's%20Pocket%20Reference/MES-Analog%20Engineer's%20Pocket%20Reference-FA-Part2%20v1_0.pdf) · [Preview](Analog%20Engineer's%20Pocket%20Reference/Ref%20FA-Part2%20v1_0.jpg)
+- **Persian Part 3:** [PDF](Analog%20Engineer's%20Pocket%20Reference/MES-Analog%20Engineer's%20Pocket%20Reference-FA-Part3%20v1_0.pdf) · [Preview](Analog%20Engineer's%20Pocket%20Reference/Ref%20FA-Part3%20v1_0.jpg)
+- **Persian Part 4:** [PDF](Analog%20Engineer's%20Pocket%20Reference/MES-Analog%20Engineer's%20Pocket%20Reference-FA-Part4%20v1_0.pdf) · [Preview](Analog%20Engineer's%20Pocket%20Reference/Ref%20FA-Part4%20v1_0.jpg)
+
+</details>
+
+## Resource Status
+
+| Resource | Available content |
+|---|---|
+| Ripple, Noise, and Distortion | Persian article README, PDF, abstract, infographic, contents and supporting visuals |
+| Analog Engineer's Pocket Reference | English reference PDF, Persian 4-part PDF set, project README and visual previews |
+
+> This directory is expanded as new analog design notes, references, and practical engineering resources are prepared.
 
 ---
 
