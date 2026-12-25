@@ -17,6 +17,8 @@
 - نکات اندازه‌گیری با اسیلوسکوپ و تحلیل طیفی
 - راهکارهای کاهش نویز و بهبود طراحی PCB
 
+<p align="center"><img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Application-Notes/Analog/Ripple-Noise-and-Distortion/Table%20of%20Contents%20FA-01.jpg" width="58%" alt="فهرست مطالب فارسی | Persian Table of Contents"></p>
+
 ## ریپل (Ripple)
 
 ریپل معمولاً مؤلفه تناوبی و نسبتاً قابل پیش‌بینی است که روی ولتاژ DC قرار می‌گیرد؛ برای نمونه، مؤلفه باقی‌مانده از یکسوسازی یا نوسان خروجی مبدل سوئیچینگ. دامنه ریپل به بار، فرکانس تبدیل، ظرفیت و امپدانس خازن‌ها، ساختار فیلتر و حلقه کنترل وابسته است.
@@ -26,6 +28,8 @@
 نویز به تغییرات ناخواسته و غیرایده‌آل سیگنال گفته می‌شود که می‌تواند تصادفی، پهن‌باند، باریک‌باند یا ناشی از تداخل باشد. منابع رایج شامل نویز حرارتی قطعات، نویز مدارهای فعال، سوئیچینگ دیجیتال، EMI/RFI، زمین مشترک و کوپلینگ خازنی یا القایی هستند.
 
 ## اعوجاج (Distortion)
+
+<p align="center"><img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Application-Notes/Analog/Ripple-Noise-and-Distortion/Ripple-Noise-Distortion-03.jpg" width="72%" alt="نمای گرافیکی ریپل، نویز و اعوجاج | Ripple, Noise and Distortion"></p>
 
 اعوجاج زمانی رخ می‌دهد که شکل موج خروجی نسبت به ورودی یا سیگنال ایده‌آل تغییر کند. اعوجاج غیرخطی می‌تواند هارمونیک‌ها و محصولات بین‌مدولاسیون ایجاد کند؛ محدودیت پهنای باند، Slew Rate، اشباع و رفتار غیرخطی قطعات نیز ممکن است به تغییر شکل سیگنال منجر شوند.
 
@@ -38,6 +42,8 @@
 
 ## راهکارهای کاهش
 
+<p align="center"><img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Application-Notes/Analog/Ripple-Noise-and-Distortion/Info%20MES-APR5-FA.jpg" width="68%" alt="اطلاعات و نکات کلیدی مقاله | Article information and key points"></p>
+
 - کوتاه و کم‌امپدانس نگه‌داشتن مسیر جریان‌های سوئیچینگ و حلقه‌های پرجریان.
 - جداسازی مسیرهای حساس آنالوگ از گره‌های پرسرعت و پرنویز.
 - انتخاب و جانمایی صحیح خازن‌های Decoupling و فیلترها با توجه به ESR/ESL و فرکانس کاری.
@@ -48,6 +54,10 @@
 ## نکته طراحی
 
 عدد ریپل یا نویز بدون ذکر **پهنای باند اندازه‌گیری، بار، روش اتصال پروب و شرایط آزمون** قابل مقایسه دقیق نیست. در مدارهای حساس، بررسی طیف و مسیر کوپلینگ معمولاً به‌اندازه مقدار RMS یا Peak-to-Peak اهمیت دارد.
+
+## درباره مقاله و منابع
+
+<p align="center"><img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Application-Notes/Analog/Ripple-Noise-and-Distortion/About%20this%20article%20and%20resources%20MES-APR5-FA.jpg" width="68%" alt="درباره مقاله و منابع | About this article and resources"></p>
 
 ## منابع تکمیلی
 
