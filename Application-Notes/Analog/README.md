@@ -33,9 +33,11 @@
 
 <div align="center">
 
-![چکیده مقاله](Ripple-Noise-and-Distortion/Abstract%20MES-APR5-FA.jpg)
-
-![پیش‌نمایش فهرست مطالب](Ripple-Noise-and-Distortion/Table%20of%20Contents%20FA-01.jpg)
+<img src="Ripple-Noise-and-Distortion/Abstract%20MES-APR5-FA.jpg" alt="چکیده مقاله ریپل، نویز و اعوجاج" width="100%">
+<img src="Ripple-Noise-and-Distortion/Table%20of%20Contents%20FA-01.jpg" alt="فهرست مطالب مقاله" width="100%">
+<img src="Ripple-Noise-and-Distortion/Info%20MES-APR5-FA.jpg" alt="اینفوگرافیک فنی ریپل، نویز و اعوجاج" width="100%">
+<img src="Ripple-Noise-and-Distortion/Ripple-Noise-Distortion-03.jpg" alt="راهنمای تصویری ریپل، نویز و اعوجاج" width="100%">
+<img src="Ripple-Noise-and-Distortion/About%20this%20article%20and%20resources%20MES-APR5-FA.jpg" alt="معرفی مقاله و منابع" width="100%">
 
 </div>
 
@@ -55,7 +57,18 @@
 
 <div align="center">
 
-![مرجع مهندسی الکترونیک آنالوگ](Analog%20Engineer's%20Pocket%20Reference/MES%20Analog%20Electronics%20Technical%20Library.jpg)
+<img src="Analog%20Engineer's%20Pocket%20Reference/MES%20Analog%20Electronics%20Technical%20Library.jpg" alt="مرجع مهندسی الکترونیک آنالوگ" width="100%">
+
+<table>
+<tr>
+<td align="center"><img src="Analog%20Engineer's%20Pocket%20Reference/Ref%20FA-Part1%20v1_0.jpg" alt="پیش‌نمایش بخش اول فارسی" width="100%"></td>
+<td align="center"><img src="Analog%20Engineer's%20Pocket%20Reference/Ref%20FA-Part2%20v1_0.jpg" alt="پیش‌نمایش بخش دوم فارسی" width="100%"></td>
+</tr>
+<tr>
+<td align="center"><img src="Analog%20Engineer's%20Pocket%20Reference/Ref%20FA-Part3%20v1_0.jpg" alt="پیش‌نمایش بخش سوم فارسی" width="100%"></td>
+<td align="center"><img src="Analog%20Engineer's%20Pocket%20Reference/Ref%20FA-Part4%20v1_0.jpg" alt="پیش‌نمایش بخش چهارم فارسی" width="100%"></td>
+</tr>
+</table>
 
 </div>
 
@@ -100,9 +113,11 @@ A Persian technical article covering the fundamentals and practical behavior of 
 
 <div align="center">
 
-![Article abstract](Ripple-Noise-and-Distortion/Abstract%20MES-APR5-FA.jpg)
-
-![Contents preview](Ripple-Noise-and-Distortion/Table%20of%20Contents%20FA-01.jpg)
+<img src="Ripple-Noise-and-Distortion/Abstract%20MES-APR5-FA.jpg" alt="Article abstract" width="100%">
+<img src="Ripple-Noise-and-Distortion/Table%20of%20Contents%20FA-01.jpg" alt="Article contents preview" width="100%">
+<img src="Ripple-Noise-and-Distortion/Info%20MES-APR5-FA.jpg" alt="Technical infographic" width="100%">
+<img src="Ripple-Noise-and-Distortion/Ripple-Noise-Distortion-03.jpg" alt="Ripple, noise and distortion visual guide" width="100%">
+<img src="Ripple-Noise-and-Distortion/About%20this%20article%20and%20resources%20MES-APR5-FA.jpg" alt="Article and resources overview" width="100%">
 
 </div>
 
@@ -122,7 +137,18 @@ A handy analog-engineering reference collection for quick consultation during ci
 
 <div align="center">
 
-![Analog Engineer's Pocket Reference](Analog%20Engineer's%20Pocket%20Reference/MES%20Analog%20Electronics%20Technical%20Library.jpg)
+<img src="Analog%20Engineer's%20Pocket%20Reference/MES%20Analog%20Electronics%20Technical%20Library.jpg" alt="Analog Engineer's Pocket Reference" width="100%">
+
+<table>
+<tr>
+<td align="center"><img src="Analog%20Engineer's%20Pocket%20Reference/Ref%20FA-Part1%20v1_0.jpg" alt="Persian edition preview — Part 1" width="100%"></td>
+<td align="center"><img src="Analog%20Engineer's%20Pocket%20Reference/Ref%20FA-Part2%20v1_0.jpg" alt="Persian edition preview — Part 2" width="100%"></td>
+</tr>
+<tr>
+<td align="center"><img src="Analog%20Engineer's%20Pocket%20Reference/Ref%20FA-Part3%20v1_0.jpg" alt="Persian edition preview — Part 3" width="100%"></td>
+<td align="center"><img src="Analog%20Engineer's%20Pocket%20Reference/Ref%20FA-Part4%20v1_0.jpg" alt="Persian edition preview — Part 4" width="100%"></td>
+</tr>
+</table>
 
 </div>
 
