@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../../../Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES electronic circuit divider">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES electronic circuit divider">
 </p>
 
 <div dir="rtl" align="right">
@@ -56,7 +56,7 @@
 </div>
 
 <p align="center">
-  <img src="../../../Images/GitHub-Assets/MES-Status-Strip.svg" width="100%" alt="MES technical library">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Status-Strip.svg" width="100%" alt="MES technical library">
 </p>
 
 ## Automotive Application Protection with an Asymmetric TVS Diode
@@ -102,15 +102,15 @@ This collection is a study and design reference. Protection performance must be 
 ---
 
 <p align="center">
-  <img src="../../../Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES divider">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES divider">
 </p>
 
 <p align="center">
-  <img src="../../../Images/GitHub-Assets/MES-Thank-You-Footer.svg" width="100%" alt="Thank you — Memar Electronic Sanat">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Thank-You-Footer.svg" width="100%" alt="Thank you — Memar Electronic Sanat">
 </p>
 
 <p align="center">
-  <img src="../../../Images/GitHub-Assets/MES_Animated_Logo_640x480.svg" width="220" alt="MES animated logo">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES_Animated_Logo_640x480.svg" width="220" alt="MES animated logo">
 </p>
 
 <p align="center">
