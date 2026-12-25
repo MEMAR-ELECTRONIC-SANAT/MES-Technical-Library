@@ -1,6 +1,6 @@
 <!-- MES | Analog Application Note | Ripple, Noise & Distortion -->
 
-<p align="center"><img src="../../../Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES Section Divider"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES Section Divider"></p>
 
 <div dir="rtl" align="right">
 
@@ -58,7 +58,7 @@
 
 </div>
 
-<p align="center"><img src="../../../Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES Section Divider"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES Section Divider"></p>
 
 <div dir="ltr" align="left">
 
@@ -115,7 +115,7 @@ Ripple or noise figures are not directly comparable unless **measurement bandwid
 
 </div>
 
-<p align="center"><img src="../../../Images/GitHub-Assets/MES-Thank-You-Footer.svg" width="100%" alt="Thank you for visiting MES"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Thank-You-Footer.svg" width="100%" alt="Thank you for visiting MES"></p>
 <div align="center">
 
 **معمار الکترونیک صنعت | MEMAR ELECTRONIC SANAT (MES)**
@@ -125,4 +125,4 @@ Ripple or noise figures are not directly comparable unless **measurement bandwid
 [GitHub](https://github.com/MEMAR-ELECTRONIC-SANAT) · [Telegram](https://t.me/Memar_Electronic) · [Instagram](https://www.instagram.com/Memar.Electronic) · [Email](mailto:Memari.h@gmail.com)
 
 </div>
-<p align="center"><img src="../../../Images/GitHub-Assets/MES_Animated_Logo_640x480.svg" width="160" alt="MES Animated Logo"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES_Animated_Logo_640x480.svg" width="160" alt="MES Animated Logo"></p>
