@@ -2,6 +2,52 @@
 
 این پوشه شامل دارایی‌های گرافیکی SVG هویت بصری **معمار الکترونیک صنعت (MES)** است که برای README این مخزن و مستندات مرتبط استفاده می‌شوند.
 
+## پیش‌نمایش زنده دارایی‌های گرافیکی MES
+
+تمام تصاویر زیر مستقیماً از فایل‌های SVG همین پوشه بارگذاری می‌شوند و در صفحه GitHub قابل مشاهده هستند.
+
+### سربرگ اصلی | MES Hero Banner
+<p align="center">
+  <img src="MES-Hero-Banner.svg" width="100%" alt="MES Hero Banner">
+</p>
+
+### جداکننده | MES Divider
+<p align="center">
+  <img src="MES-Divider.svg" width="100%" alt="MES Divider">
+</p>
+
+### عنوان بخش | MES Section Header
+<p align="center">
+  <img src="MES-Section-Header.svg" width="100%" alt="MES Section Header">
+</p>
+
+### کارت معرفی پروژه | MES Project Card
+<p align="center">
+  <img src="MES-Project-Card.svg" width="100%" alt="MES Project Card">
+</p>
+
+### نوار وضعیت | MES Status Strip
+<p align="center">
+  <img src="MES-Status-Strip.svg" width="100%" alt="MES Status Strip">
+</p>
+
+### تصویر پایانی | MES Thank You Footer
+<p align="center">
+  <img src="MES-Thank-You-Footer.svg" width="100%" alt="MES Thank You Footer">
+</p>
+
+### لوگوی متحرک MES — نسخه 640×480
+<p align="center">
+  <img src="MES_Animated_Logo_640x480.svg" width="260" alt="MES Animated Logo 640 by 480">
+</p>
+
+### لوگوی متحرک MES — نسخه 1313×1198
+<p align="center">
+  <img src="MES_Animated_Logo_1313x1198.svg" width="260" alt="MES Animated Logo 1313 by 1198">
+</p>
+
+---
+
 ## فهرست دارایی‌ها
 
 | فایل | کاربرد |
