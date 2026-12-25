@@ -1,7 +1,7 @@
 # تصاویر راهنمای وریستور | Varistor Guide Images
 
 <p align="center">
-  <img src="GitHub-Assets/MES-Hero-Banner.svg" width="82%" alt="MES — Varistor Guide">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Hero-Banner.svg" width="82%" alt="MES — Varistor Guide">
 </p>
 
 این پوشه شامل تصاویر آموزشی راهنمای انتخاب و کاربرد وریستور و مجموعه فایل‌های گرافیکی اختصاصی برند **معمار الکترونیک صنعت (MES)** است. تصاویر این بخش برای مستندات فنی، README مخزن و محتوای آموزشی قابل استفاده هستند.
@@ -9,7 +9,7 @@
 This directory contains the educational visuals for the Varistor Selection and Application Guide, together with MES-branded SVG assets for technical documentation, repository pages, and educational content.
 
 <p align="center">
-  <img src="GitHub-Assets/MES-Status-Strip.svg" width="76%" alt="MES Engineering Resources">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Status-Strip.svg" width="76%" alt="MES Engineering Resources">
 </p>
 
 ## ساختار پوشه | Directory Structure
@@ -36,7 +36,7 @@ Images/
 ```
 
 <p align="center">
-  <img src="GitHub-Assets/MES-Divider.svg" width="72%" alt="MES Divider">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Divider.svg" width="72%" alt="MES Divider">
 </p>
 
 ## تصاویر آموزشی وریستور | Varistor Educational Images
@@ -46,7 +46,7 @@ Images/
 The Persian guide cover and six educational infographics are displayed below as compact, centered previews. Click any preview to open the original full-size image.
 
 <p align="center">
-  <img src="GitHub-Assets/MES-Section-Header.svg" width="68%" alt="Varistor Educational Images">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Section-Header.svg" width="68%" alt="Varistor Educational Images">
 </p>
 
 ### 1. جلد راهنمای فارسی | Persian Guide Cover
@@ -120,7 +120,7 @@ The Persian guide cover and six educational infographics are displayed below as 
 بررسی نقش ابعاد و قطر دیسک در انتخاب قطعه و مقایسه گزینه‌های مختلف.
 
 <p align="center">
-  <img src="GitHub-Assets/MES-Divider.svg" width="72%" alt="MES Divider">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Divider.svg" width="72%" alt="MES Divider">
 </p>
 
 ## فایل‌های گرافیکی برند MES | MES GitHub Graphic Assets
@@ -133,7 +133,7 @@ The [GitHub-Assets](GitHub-Assets/) directory contains SVG graphics for consiste
 
 <p align="center">
   <a href="GitHub-Assets/MES-Hero-Banner.svg">
-    <img src="GitHub-Assets/MES-Hero-Banner.svg" width="78%" alt="MES Hero Banner">
+    <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Hero-Banner.svg" width="78%" alt="MES Hero Banner">
   </a>
 </p>
 
@@ -141,7 +141,7 @@ The [GitHub-Assets](GitHub-Assets/) directory contains SVG graphics for consiste
 
 <p align="center">
   <a href="GitHub-Assets/MES-Section-Header.svg">
-    <img src="GitHub-Assets/MES-Section-Header.svg" width="68%" alt="MES Section Header">
+    <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Section-Header.svg" width="68%" alt="MES Section Header">
   </a>
 </p>
 
@@ -149,7 +149,7 @@ The [GitHub-Assets](GitHub-Assets/) directory contains SVG graphics for consiste
 
 <p align="center">
   <a href="GitHub-Assets/MES-Project-Card.svg">
-    <img src="GitHub-Assets/MES-Project-Card.svg" width="68%" alt="MES Project Card">
+    <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Project-Card.svg" width="68%" alt="MES Project Card">
   </a>
 </p>
 
@@ -157,7 +157,7 @@ The [GitHub-Assets](GitHub-Assets/) directory contains SVG graphics for consiste
 
 <p align="center">
   <a href="GitHub-Assets/MES-Status-Strip.svg">
-    <img src="GitHub-Assets/MES-Status-Strip.svg" width="72%" alt="MES Status Strip">
+    <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Status-Strip.svg" width="72%" alt="MES Status Strip">
   </a>
 </p>
 
@@ -165,7 +165,7 @@ The [GitHub-Assets](GitHub-Assets/) directory contains SVG graphics for consiste
 
 <p align="center">
   <a href="GitHub-Assets/MES-Divider.svg">
-    <img src="GitHub-Assets/MES-Divider.svg" width="72%" alt="MES Divider">
+    <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Divider.svg" width="72%" alt="MES Divider">
   </a>
 </p>
 
@@ -173,7 +173,7 @@ The [GitHub-Assets](GitHub-Assets/) directory contains SVG graphics for consiste
 
 <p align="center">
   <a href="GitHub-Assets/MES-Thank-You-Footer.svg">
-    <img src="GitHub-Assets/MES-Thank-You-Footer.svg" width="78%" alt="MES Thank You Footer">
+    <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Thank-You-Footer.svg" width="78%" alt="MES Thank You Footer">
   </a>
 </p>
 
@@ -181,7 +181,7 @@ The [GitHub-Assets](GitHub-Assets/) directory contains SVG graphics for consiste
 
 <p align="center">
   <a href="GitHub-Assets/MES_Animated_Logo_640x480.svg">
-    <img src="GitHub-Assets/MES_Animated_Logo_640x480.svg" width="110" alt="MES Animated Logo">
+    <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES_Animated_Logo_640x480.svg" width="110" alt="MES Animated Logo">
   </a>
 </p>
 
@@ -201,7 +201,7 @@ The [GitHub-Assets](GitHub-Assets/) directory contains SVG graphics for consiste
 For technical details and usage examples, see the [GitHub-Assets README](GitHub-Assets/README.md).
 
 <p align="center">
-  <img src="GitHub-Assets/MES-Divider.svg" width="72%" alt="MES Divider">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Divider.svg" width="72%" alt="MES Divider">
 </p>
 
 ## نحوه استفاده در README مخزن | Using Images in Repository READMEs
@@ -227,7 +227,7 @@ Because this README is located inside `Images/`, image links are relative to the
 ```
 
 <p align="center">
-  <img src="GitHub-Assets/MES-Divider.svg" width="72%" alt="MES Divider">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Divider.svg" width="72%" alt="MES Divider">
 </p>
 
 ## تصاویر و دیاگرام‌های راهنما
@@ -248,7 +248,7 @@ This section provides a compact, centered overview of the six educational infogr
 </p>
 
 <p align="center">
-  <img src="GitHub-Assets/MES-Thank-You-Footer.svg" width="82%" alt="Thank you for visiting MES">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Thank-You-Footer.svg" width="82%" alt="Thank you for visiting MES">
 </p>
 
 ---
@@ -266,5 +266,5 @@ This section provides a compact, centered overview of the six educational infogr
 - GitHub: [MEMAR-ELECTRONIC-SANAT](https://github.com/MEMAR-ELECTRONIC-SANAT)
 
 <p align="center">
-  <img src="GitHub-Assets/MES_Animated_Logo_640x480.svg" width="100" alt="MES Animated Logo">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES_Animated_Logo_640x480.svg" width="100" alt="MES Animated Logo">
 </p>
