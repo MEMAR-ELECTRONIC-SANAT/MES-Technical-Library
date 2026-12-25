@@ -8,42 +8,42 @@
 
 ### سربرگ اصلی | MES Hero Banner
 <p align="center">
-  <img src="MES-Hero-Banner.svg" width="100%" alt="MES Hero Banner">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Hero-Banner.svg" width="100%" alt="MES Hero Banner">
 </p>
 
 ### جداکننده | MES Divider
 <p align="center">
-  <img src="MES-Divider.svg" width="100%" alt="MES Divider">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES Divider">
 </p>
 
 ### عنوان بخش | MES Section Header
 <p align="center">
-  <img src="MES-Section-Header.svg" width="100%" alt="MES Section Header">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="MES Section Header">
 </p>
 
 ### کارت معرفی پروژه | MES Project Card
 <p align="center">
-  <img src="MES-Project-Card.svg" width="100%" alt="MES Project Card">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Project-Card.svg" width="100%" alt="MES Project Card">
 </p>
 
 ### نوار وضعیت | MES Status Strip
 <p align="center">
-  <img src="MES-Status-Strip.svg" width="100%" alt="MES Status Strip">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Status-Strip.svg" width="100%" alt="MES Status Strip">
 </p>
 
 ### تصویر پایانی | MES Thank You Footer
 <p align="center">
-  <img src="MES-Thank-You-Footer.svg" width="100%" alt="MES Thank You Footer">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Thank-You-Footer.svg" width="100%" alt="MES Thank You Footer">
 </p>
 
 ### لوگوی متحرک MES — نسخه 640×480
 <p align="center">
-  <img src="MES_Animated_Logo_640x480.svg" width="260" alt="MES Animated Logo 640 by 480">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES_Animated_Logo_640x480.svg" width="260" alt="MES Animated Logo 640 by 480">
 </p>
 
 ### لوگوی متحرک MES — نسخه 1313×1198
 <p align="center">
-  <img src="MES_Animated_Logo_1313x1198.svg" width="260" alt="MES Animated Logo 1313 by 1198">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES_Animated_Logo_1313x1198.svg" width="260" alt="MES Animated Logo 1313 by 1198">
 </p>
 
 ---
