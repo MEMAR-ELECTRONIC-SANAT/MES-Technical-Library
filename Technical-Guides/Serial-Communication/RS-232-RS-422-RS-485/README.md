@@ -42,6 +42,10 @@
 
 ![RS-232 to RS-485 Explained](RS-232%20to%20RS-485%20Explained.jpg)
 
+### مقایسه استانداردهای سریال
+
+![Serial Standards — RS-232, RS-422 and RS-485](Serial%20Standards_%20RS-232,%20RS-422,%20RS-485.jpg)
+
 ### مجموعه فارسی MES
 
 <div align="center">
@@ -124,6 +128,10 @@ This directory contains the three-part Persian MES guide and an English referenc
 ### English Reference
 
 ![RS-232 to RS-485 Explained](RS-232%20to%20RS-485%20Explained.jpg)
+
+### Serial Standards Comparison
+
+![Serial Standards — RS-232, RS-422 and RS-485](Serial%20Standards_%20RS-232,%20RS-422,%20RS-485.jpg)
 
 ### MES Persian Guide
 
