@@ -4,11 +4,27 @@
 
 <div dir="rtl" align="right">
 
-# یادداشت‌های کاربردی و مراجع فنی | Application Notes
+# کتابخانه فنی MES | MES Technical Library
 
-این بخش از **کتابخانه فنی MES** مجموعه‌ای از Application Noteهای سازندگان، مراجع مهندسی، راهنماهای تخصصی و محتوای آموزشی در حوزه طراحی و تحلیل مدارهای الکترونیکی را بر اساس موضوع دسته‌بندی می‌کند.
+**کتابخانه فنی معمار الکترونیک صنعت (MES)** مجموعه‌ای ساختارمند از Application Noteها، راهنماهای فنی، دیتاشیت‌ها، طرح‌های مرجع، مقالات و ترجمه‌های فارسی در حوزه الکترونیک و طراحی سیستم‌های嵌ه‌شده است.
 
-فهرست زیر با بررسی فایل‌های موجود در مخزن تنظیم شده است. دسته‌های «دارای مستندات» شامل PDF، تصاویر آموزشی یا README اختصاصی هستند؛ پوشه‌های «ساختار اولیه» فعلاً فقط برای توسعه و افزودن محتوای آینده ایجاد شده‌اند.
+این نمایه بر اساس نام پوشه‌ها و فایل‌های موجود در مخزن تنظیم شده است. وضعیت هر شاخه باید با محتوای واقعی آن سنجیده شود؛ پوشه‌های خالی یا دارای فایل `.gitkeep` صرفاً برای توسعه آینده آماده شده‌اند.
+
+## ساختار اصلی مخزن
+
+| بخش | کاربرد |
+|---|---|
+| [Application-Notes](./Application-Notes/) | یادداشت‌های کاربردی سازندگان و راهنماهای طراحی مدار |
+| [Technical-Guides](./Technical-Guides/README.md) | راهنماهای تخصصی طراحی PCB، الکترونیک قدرت، ارتباطات سریال و USB Type-C |
+| [Datasheets](./Datasheets/) | دیتاشیت‌ها و مشخصات قطعات |
+| [Reference-Designs](./Reference-Designs/) | طرح‌ها و مدارهای مرجع |
+| [Articles](./Articles/) | مقالات و مطالب فنی |
+| [Translations-FA](./Translations-FA/) | ترجمه‌های فارسی |
+| [Templates](./Templates/) | قالب‌ها و الگوهای مستندسازی |
+| [Index](./Index/) | نمایه‌ها و فهرست‌های کمکی |
+| [Images](./Images/) | تصاویر و دارایی‌های گرافیکی مخزن |
+
+راهنمای مشارکت و استاندارد ثبت مشخصات اسناد نیز در فایل‌های [CONTRIBUTING.md](./CONTRIBUTING.md) و [DOCUMENT-METADATA-STANDARD.md](./DOCUMENT-METADATA-STANDARD.md) ارائه شده است.
 
 <p align="center"><img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Status-Strip.svg" width="100%" alt="MES Technical Library — Application Notes"></p>
 
@@ -92,6 +108,25 @@
 - تصاویر جلد و اینفوگرافیک‌های آموزشی.
 - READMEهای فارسی، انگلیسی و چینی و فایل‌های گرافیکی SVG اختصاصی MES.
 
+## راهنماهای فنی | Technical Guides
+
+**صفحه نمایه:** [Technical-Guides](./Technical-Guides/README.md)
+
+این بخش چهار حوزه اصلی دارد:
+
+| شاخه | توضیح | وضعیت |
+|---|---|---|
+| [PCB-Design](./Technical-Guides/PCB-Design/) | طراحی و ساخت برد مدار چاپی | پوشه اولیه؛ مستندات هنوز افزوده نشده |
+| [Power-Electronics](./Technical-Guides/Power-Electronics/) | طراحی مبدل‌ها و مدارهای الکترونیک قدرت | پوشه اولیه؛ مستندات هنوز افزوده نشده |
+| [Serial-Communication](./Technical-Guides/Serial-Communication/README.md) | رابط‌ها و پروتکل‌های ارتباط سریال | دارای سه زیرمجموعه موضوعی |
+| [USB-Type-C](./Technical-Guides/USB-Type-C/) | رابط USB Type-C و فناوری‌های وابسته | پوشه اولیه؛ مستندات هنوز افزوده نشده |
+
+### ارتباطات سریال
+
+- [RS-232 / RS-422 / RS-485](./Technical-Guides/Serial-Communication/RS-232-RS-422-RS-485/README.md): سه راهنمای فارسی MES، یک مرجع الکترونیکی انگلیسی و تصاویر آموزشی.
+- [CAN](./Technical-Guides/Serial-Communication/CAN/README.md): پوشه معرفی گذرگاه CAN؛ منابع تکمیلی در انتظار افزودن.
+- [Modbus](./Technical-Guides/Serial-Communication/Modbus/README.md): پوشه معرفی Modbus RTU و Modbus TCP؛ منابع تکمیلی در انتظار افزودن.
+
 ## اصول نگهداری و ثبت اسناد
 
 - هر موضوع فنی در پوشه مستقل خود نگهداری می‌شود.
@@ -111,11 +146,27 @@
 
 <div dir="ltr" align="left">
 
-# Application Notes & Technical References
+# MES Technical Library
 
-This section of the **MES Technical Library** organizes manufacturer application notes, engineering references, technical guides, and educational resources by electronic-design topic.
+The **MEMAR ELECTRONIC SANAT (MES) Technical Library** is a structured collection of manufacturer application notes, technical guides, datasheets, reference designs, articles, and Persian translations covering electronics and embedded-system design.
 
-This index is based on the files currently present in the repository. Categories marked **Documented** contain PDFs, technical images, or dedicated README pages. **Initial structure** means the directory is currently reserved for future additions.
+This index reflects the directory and file names currently present in the repository. Each section's status should be assessed from its actual contents; empty directories or directories containing only a `.gitkeep` file are reserved for future material.
+
+## Repository Structure
+
+| Section | Purpose |
+|---|---|
+| [Application-Notes](./Application-Notes/) | Manufacturer application notes and circuit-design guides |
+| [Technical-Guides](./Technical-Guides/README.md) | PCB design, power electronics, serial communication, and USB Type-C guides |
+| [Datasheets](./Datasheets/) | Component datasheets and specifications |
+| [Reference-Designs](./Reference-Designs/) | Reference circuits and designs |
+| [Articles](./Articles/) | Technical articles and engineering notes |
+| [Translations-FA](./Translations-FA/) | Persian translations |
+| [Templates](./Templates/) | Documentation templates |
+| [Index](./Index/) | Supporting indexes and catalogs |
+| [Images](./Images/) | Repository images and visual assets |
+
+Contribution guidance and the document metadata convention are described in [CONTRIBUTING.md](./CONTRIBUTING.md) and [DOCUMENT-METADATA-STANDARD.md](./DOCUMENT-METADATA-STANDARD.md).
 
 <p align="center"><img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Status-Strip.svg" width="100%" alt="MES Technical Library — Application Notes"></p>
 
@@ -196,6 +247,25 @@ Available files:
 - MOV construction, V–I curve, and key parameters: MCOV, clamping voltage, surge current, and energy rating.
 - Cover image and educational infographics.
 - Persian, English, and Chinese README files and MES-branded SVG assets.
+
+## Technical Guides
+
+**Index:** [Technical-Guides](./Technical-Guides/README.md)
+
+This section currently contains four main topic directories:
+
+| Directory | Scope | Status |
+|---|---|---|
+| [PCB-Design](./Technical-Guides/PCB-Design/) | Printed circuit board design and fabrication | Initial directory; documentation not yet added |
+| [Power-Electronics](./Technical-Guides/Power-Electronics/) | Power converters and power-electronic circuits | Initial directory; documentation not yet added |
+| [Serial-Communication](./Technical-Guides/Serial-Communication/README.md) | Serial communication interfaces and protocols | Three topic directories available |
+| [USB-Type-C](./Technical-Guides/USB-Type-C/) | USB Type-C interface and related technologies | Initial directory; documentation not yet added |
+
+### Serial Communication
+
+- [RS-232 / RS-422 / RS-485](./Technical-Guides/Serial-Communication/RS-232-RS-422-RS-485/README.md): Three Persian MES guide parts, one English reference ebook, and educational images.
+- [CAN](./Technical-Guides/Serial-Communication/CAN/README.md): CAN bus introductory directory; further resources are pending.
+- [Modbus](./Technical-Guides/Serial-Communication/Modbus/README.md): Modbus RTU and Modbus TCP introductory directory; further resources are pending.
 
 ## Document Maintenance
 
