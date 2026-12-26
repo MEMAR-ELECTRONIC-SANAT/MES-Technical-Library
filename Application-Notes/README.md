@@ -1,46 +1,75 @@
-<!-- MES | Application Notes & Technical References -->
-
+<!-- MES | Application Notes Index -->
 <p align="center"><img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Hero-Banner.svg" width="100%" alt="MES — Memar Electronic Sanat"></p>
 <p align="center"><img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES Section Divider"></p>
 
 <div dir="rtl" align="right">
 
-# یادداشت‌های کاربردی و منابع فنی | Application Notes
+# یادداشت‌های کاربردی | Application Notes
 
-این بخش از **کتابخانه فنی معمار الکترونیک صنعت (MES)** مجموعه‌ای از یادداشت‌های کاربردی، راهنماهای طراحی، منابع مهندسی، اسناد اصلی و ترجمه‌های فارسی را در حوزه‌های مختلف الکترونیک گردآوری می‌کند. هر موضوع در پوشه مستقل خود نگهداری می‌شود تا فایل‌های PDF، تصاویر آموزشی، ترجمه‌ها و مستندات مرتبط در کنار هم قرار گیرند.
+بخش **Application Notes** از کتابخانه فنی معمار الکترونیک صنعت (MES)، مجموعه‌ای از یادداشت‌های کاربردی سازندگان، راهنماهای طراحی، منابع مهندسی، اسناد اصلی و ترجمه‌های فارسی را در حوزه‌های مختلف الکترونیک گردآوری می‌کند. هر موضوع در پوشه مستقل خود نگهداری می‌شود تا فایل‌های PDF، تصاویر آموزشی و مستندات مرتبط در کنار یکدیگر قرار گیرند.
 
-## دسته‌بندی موضوعی
+<p align="center"><img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="MES Application Notes Categories"></p>
 
-| پوشه | حوزه و محتوای فعلی |
-|---|---|
-| [Analog](./Analog/README.md) | مدارهای آنالوگ و کیفیت سیگنال؛ شامل یادداشت [Ripple, Noise, and Distortion](./Analog/Ripple-Noise-and-Distortion/README.md) درباره ریپل، نویز، اعوجاج، روش‌های اندازه‌گیری و کاهش آن‌ها، و مرجع [Analog Engineer's Pocket Reference](./Analog%20Engineer's%20Pocket%20Reference/) از Texas Instruments به‌همراه نسخه فارسی MES |
-| [CAP](./CAP/README.md) | خازن‌ها، جریان ریپل، ESR/ESL، قابلیت اطمینان، حالت‌های خرابی و برآورد طول عمر؛ شامل سند انگلیسی و ترجمه فارسی *Capacitor Failure Modes and Lifetime*، راهنمای Bathtub Curve و تصاویر و اینفوگرافیک‌های آموزشی |
-| [Diode-TVS](./Diode-TVS/README.md) | حفاظت در برابر گذراهای ولتاژی با دیودهای TVS؛ شامل مجموعه [Protection of Automotive Application](./Diode-TVS/Protection%20of%20Automotive%20Application/README.md)، سند اصلی انگلیسی، ترجمه فارسی و تصاویر راهنما |
-| [Power-Management](./Power-Management/README.md) | طراحی منابع تغذیه، مدیریت توان، رگولاتورها، بازده، تلفات، پایداری، ملاحظات حرارتی و طراحی PCB؛ شامل [20 Power Tips](./Power-Management/20%20Power%20Tips/README.md) و [LDO vs. Switching Regulator](./Power-Management/LDO%20vs.%20Switching%20Regulator/README.md)، هر دو با اسناد و محتوای فارسی و انگلیسی |
-| [Varistor-VDR](./Varistor-VDR/README.md) | راهنمای انتخاب و کاربرد وریستور MOV، مشخصات دیتاشیت، حفاظت در برابر اضافه‌ولتاژهای گذرا، مقایسه MOV با TVS و GDT و مثال‌های طراحی؛ شامل PDF فارسی و تصاویر آموزشی، همراه با README فارسی، انگلیسی و چینی |
-| [Diode](./Diode/) | دسته‌بندی منابع و یادداشت‌های مرتبط با دیودهای عمومی؛ در حال توسعه |
-| [Diode-Zener](./Diode-Zener/) | دسته‌بندی منابع دیودهای زنر و کاربردهای تثبیت و مرجع ولتاژ؛ در حال توسعه |
-| [IGBT](./IGBT/) | قطعات قدرت IGBT، کاربردها و ملاحظات طراحی؛ در حال توسعه |
-| [MOSFET](./MOSFET/) | MOSFETها، انتخاب قطعه و طراحی مدارهای سوئیچینگ و قدرت؛ در حال توسعه |
-| [Microcontrollers](./Microcontrollers/) | میکروکنترلرها، رابط‌ها و ملاحظات طراحی سیستم‌های嵌入ی؛ در حال توسعه |
-| [Motor](./Motor/) | موتورهای الکتریکی، مشخصات و ملاحظات کاربردی؛ در حال توسعه |
-| [Motor-Driver](./Motor-Driver/) | درایورهای موتور و مدارهای کنترل و راه‌اندازی؛ در حال توسعه |
-| [Protection](./Protection/) | اصول و راهکارهای حفاظت مدارهای الکترونیکی؛ در حال توسعه |
-| [Sensors](./Sensors/) | حسگرها، رابط‌های اندازه‌گیری و کاربردهای سنجش؛ در حال توسعه |
-| [Servo-Motor](./Servo-Motor/) | سرووموتورها، کنترل موقعیت و ملاحظات راه‌اندازی؛ در حال توسعه |
-| [Stepper-Motor](./Stepper-Motor/) | موتورهای پله‌ای، کنترل حرکت و درایو؛ در حال توسعه |
-| [Transistor](./Transistor/) | ترانزیستورها و کاربردهای مدارهای آنالوگ و سوئیچینگ؛ در حال توسعه |
+## فهرست دسته‌بندی‌ها
+
+| ردیف | دسته | حوزه و محتوای موضوعی | وضعیت فعلی |
+|:---:|---|---|---|
+| ۱ | [Analog](./Analog/) | مدارهای آنالوگ، کیفیت سیگنال، تقویت‌کننده‌ها، فیلترها و اندازه‌گیری؛ شامل Ripple, Noise, and Distortion و مرجع Analog Engineer's Pocket Reference | دارای مستندات |
+| ۲ | [CAP — Capacitors](./CAP/) | خازن‌ها، ESR/ESL، جریان ریپل، قابلیت اطمینان، حالت‌های خرابی و طول عمر | دارای مستندات |
+| ۳ | [Diode](./Diode/) | دیودهای عمومی، یکسوسازی، سوئیچینگ و کاربردهای نیمه‌هادی | ساختار اولیه |
+| ۴ | [Diode-TVS](./Diode-TVS/) | حفاظت گذرا، ESD و کاربرد دیودهای TVS، از جمله حفاظت مدارهای خودرویی | دارای مستندات |
+| ۵ | [Diode-Zener](./Diode-Zener/) | دیود زنر، تثبیت ولتاژ و مدارهای مرجع | ساختار اولیه |
+| ۶ | [IGBT](./IGBT/) | قطعات قدرت IGBT، سوئیچینگ، درایو گیت و ملاحظات حرارتی | ساختار اولیه |
+| ۷ | [MOSFET](./MOSFET/) | انتخاب MOSFET، مشخصه‌های سوئیچینگ، درایو گیت و تلفات | ساختار اولیه |
+| ۸ | [Microcontrollers](./Microcontrollers/) | میکروکنترلرها، معماری MCU، تغذیه، کلاک و رابط‌های ارتباطی | ساختار اولیه |
+| ۹ | [Motor](./Motor/) | انواع موتورهای الکتریکی، مشخصه‌ها و معیارهای انتخاب | ساختار اولیه |
+| ۱۰ | [Motor-Driver](./Motor-Driver/) | درایور موتور، پل H، کنترل سرعت و حفاظت طبقه قدرت | ساختار اولیه |
+| ۱۱ | [Power-Management](./Power-Management/) | منابع تغذیه، رگولاتورها، بازده، تلفات، پایداری، طراحی حرارتی و PCB | دارای اسناد و ترجمه فارسی |
+| ۱۲ | [Protection](./Protection/) | حفاظت اضافه‌ولتاژ، اضافه‌جریان، ESD و حفاظت ورودی/خروجی | ساختار اولیه |
+| ۱۳ | [Sensors](./Sensors/) | حسگرها، اصول عملکرد، Signal Conditioning و مدارهای واسط | ساختار اولیه |
+| ۱۴ | [Servo-Motor](./Servo-Motor/) | سرووموتورها، فیدبک موقعیت و کنترل حرکت | ساختار اولیه |
+| ۱۵ | [Stepper-Motor](./Stepper-Motor/) | موتورهای پله‌ای، Microstepping، درایور و کنترل حرکت | ساختار اولیه |
+| ۱۶ | [Transistor](./Transistor/) | ترانزیستورهای BJT و کاربردهای تقویت و سوئیچینگ | ساختار اولیه |
+| ۱۷ | [Varistor-VDR](./Varistor-VDR/) | وریستور MOV، پارامترهای دیتاشیت و حفاظت در برابر اضافه‌ولتاژهای گذرا | دارای مستندات |
+
+> **راهنمای وضعیت:** «دارای مستندات» یعنی پوشه شامل منابع یا محتوای آموزشی قابل دسترسی است. «ساختار اولیه» یعنی پوشه برای توسعه موضوع ایجاد شده و هنوز مجموعه مستندات آن تکمیل نشده است.
+
+<p align="center"><img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Status-Strip.svg" width="100%" alt="MES Application Notes Status"></p>
+
+## مجموعه‌های دارای مستندات
+
+### ۱. مدارهای آنالوگ | Analog
+- [Analog Engineer's Pocket Reference](./Analog/Analog%20Engineer's%20Pocket%20Reference/) از Texas Instruments (TI)، همراه با نسخه فارسی MES.
+- [Ripple, Noise, and Distortion](./Analog/Ripple-Noise-and-Distortion/README.md): مفاهیم ریپل، نویز و اعوجاج، روش‌های اندازه‌گیری و راهکارهای کاهش آن‌ها.
+
+### ۲. خازن‌ها | CAP
+- [صفحه مجموعه خازن‌ها](./CAP/README.md)
+- منابع مربوط به Capacitor Failure Modes and Lifetime، ESR/ESL، جریان ریپل، منحنی Bathtub، قابلیت اطمینان و برآورد طول عمر خازن‌ها.
+- فایل‌های PDF، تصاویر معرفی، فهرست مطالب و اینفوگرافیک‌های آموزشی فارسی و انگلیسی.
+
+### ۳. حفاظت با دیود TVS | Diode-TVS
+- [Protection of Automotive Application](./Diode-TVS/Protection%20of%20Automotive%20Application/README.md)
+- سند اصلی انگلیسی، ترجمه فارسی MES و تصاویر آموزشی مرتبط با حفاظت خودرویی توسط TVS.
+
+### ۴. مدیریت توان | Power-Management
+- [20 Power Tips](./Power-Management/20%20Power%20Tips/README.md)
+- [LDO vs. Switching Regulator](./Power-Management/LDO%20vs.%20Switching%20Regulator/README.md)
+- مطالب مرتبط با انتخاب رگولاتور، بازده، تلفات، پایداری، ملاحظات حرارتی و نکات طراحی منابع تغذیه.
+
+### ۵. وریستورها | Varistor-VDR
+- [صفحه مجموعه Varistor-VDR](./Varistor-VDR/README.md)
+- راهنمای فارسی انتخاب و کاربرد MOV، منحنی V–I، پارامترهای MCOV، ولتاژ محدودسازی، جریان ضربه‌ای و انرژی، همراه با تصاویر آموزشی.
 
 ## راهنمای استفاده از منابع
 
-- برای هر مجموعه، وارد پوشه اختصاصی شوید و README همان مجموعه را برای معرفی، فهرست فایل‌ها و لینک دریافت مطالعه کنید.
-- اسناد اصلی و ترجمه‌ها را از یکدیگر تفکیک کرده و در طراحی نهایی به دیتاشیت و اسناد رسمی سازنده ارجاع دهید.
-- مشخصات مهم منبع شامل عنوان، ناشر، شماره سند، Revision، زبان، لینک رسمی و وضعیت حقوق نشر باید در README هر مجموعه درج شود.
-- ترجمه یا بازنویسی MES جایگزین دیتاشیت رسمی یا تأییدیه طراحی محصول نیست؛ الزامات کاربرد نهایی و آزمون‌های لازم باید مستقل بررسی شوند.
+- برای هر موضوع، وارد پوشه اختصاصی شوید و README همان مجموعه را برای معرفی، فهرست فایل‌ها و لینک‌های دسترسی مطالعه کنید.
+- اسناد اصلی سازندگان و ترجمه‌ها یا بازنویسی‌های MES را از یکدیگر تفکیک کنید.
+- در صورت دسترس بودن، عنوان، سازنده/ناشر، شماره سند، Revision/Version، زبان، لینک منبع اصلی و وضعیت حقوق نشر را ثبت کنید.
+- ترجمه یا یادداشت MES جایگزین دیتاشیت رسمی، استاندارد مربوط یا اعتبارسنجی طراحی محصول نیست؛ الزامات کاربرد نهایی و آزمون‌های لازم باید مستقل بررسی شوند.
 
 ## توسعه و مشارکت
 
-برای افزودن Application Note یا مرجع جدید، یک پوشه با نام موضوعی روشن ایجاد کنید، فایل‌های مربوط و تصاویر راهنما را در همان مسیر قرار دهید و README دوزبانه‌ای شامل معرفی، مشخصات منبع و لینک‌های دسترسی تهیه کنید.
+برای افزودن یک Application Note یا مرجع جدید، پوشه‌ای با نام روشن ایجاد کنید، فایل‌ها و تصاویر مرتبط را در همان مسیر قرار دهید و README دوزبانه‌ای شامل معرفی، مشخصات منبع و لینک‌های دسترسی تهیه کنید.
 
 برای پیشنهاد منبع معتبر، اصلاح اطلاعات یا گزارش مشکل از [Issues مخزن](https://github.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/issues) استفاده کنید.
 
@@ -50,48 +79,79 @@
 
 <div dir="ltr" align="left">
 
-# Application Notes & Technical References
+# Application Notes
 
-This section of the **Memar Electronic Sanat (MES) Technical Library** organizes application notes, design guides, engineering references, original documents, and Persian translations across electronic engineering topics. Each subject is maintained in a dedicated folder so PDFs, educational images, translations, and related documentation remain together.
+The **Application Notes** section of the MEMAR ELECTRONIC SANAT (MES) Technical Library organizes manufacturer application notes, design guides, engineering references, original publications, and Persian translations. Each subject has its own directory so related PDFs, educational images, and documentation stay together.
 
-## Categories
+<p align="center"><img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="MES Application Notes Categories"></p>
 
-| Folder | Scope and current contents |
-|---|---|
-| [Analog](./Analog/README.md) | Analog circuits and signal quality. Includes [Ripple, Noise, and Distortion](./Analog/Ripple-Noise-and-Distortion/README.md), covering definitions, sources, measurement, and mitigation, plus Texas Instruments' [Analog Engineer's Pocket Reference](./Analog%20Engineer's%20Pocket%20Reference/) with the MES Persian edition |
-| [CAP](./CAP/README.md) | Capacitors, ripple current, ESR/ESL, reliability, failure modes, and lifetime estimation. Includes the English source and MES Persian translation of *Capacitor Failure Modes and Lifetime*, Bathtub Curve materials, and educational infographics |
-| [Diode-TVS](./Diode-TVS/README.md) | Transient-voltage protection using TVS diodes. Includes [Protection of Automotive Application](./Diode-TVS/Protection%20of%20Automotive%20Application/README.md), its English source, Persian translation, and supporting visuals |
-| [Power-Management](./Power-Management/README.md) | Power-supply design, power management, regulators, efficiency, losses, stability, thermal considerations, and PCB design. Includes [20 Power Tips](./Power-Management/20%20Power%20Tips/README.md) and [LDO vs. Switching Regulator](./Power-Management/LDO%20vs.%20Switching%20Regulator/README.md), with English and Persian materials |
-| [Varistor-VDR](./Varistor-VDR/README.md) | MOV selection and application, datasheet parameters, transient-overvoltage protection, MOV/TVS/GDT comparison, and design examples. Includes a Persian PDF and educational images, with Persian, English, and Chinese README versions |
-| [Diode](./Diode/) | General-purpose diode references and application notes; category under development |
-| [Diode-Zener](./Diode-Zener/) | Zener diodes, regulation, and voltage-reference applications; under development |
-| [IGBT](./IGBT/) | IGBT power devices, applications, and design considerations; under development |
-| [MOSFET](./MOSFET/) | MOSFET selection and switching/power circuit design; under development |
-| [Microcontrollers](./Microcontrollers/) | Microcontrollers, interfaces, and embedded-system design considerations; under development |
-| [Motor](./Motor/) | Electric motors, specifications, and application considerations; under development |
-| [Motor-Driver](./Motor-Driver/) | Motor drivers, control, and drive circuits; under development |
-| [Protection](./Protection/) | Electronic circuit-protection principles and techniques; under development |
-| [Sensors](./Sensors/) | Sensors, measurement interfaces, and sensing applications; under development |
-| [Servo-Motor](./Servo-Motor/) | Servo motors, position control, and drive considerations; under development |
-| [Stepper-Motor](./Stepper-Motor/) | Stepper motors, motion control, and drive techniques; under development |
-| [Transistor](./Transistor/) | Transistors and analog or switching circuit applications; under development |
+## Category Index
+
+| No. | Category | Scope | Current status |
+|:---:|---|---|---|
+| 1 | [Analog](./Analog/) | Analog circuits, signal quality, amplifiers, filters, and measurement; includes Ripple, Noise, and Distortion and Analog Engineer's Pocket Reference | Documented |
+| 2 | [CAP — Capacitors](./CAP/) | Capacitors, ESR/ESL, ripple current, reliability, failure modes, and lifetime | Documented |
+| 3 | [Diode](./Diode/) | General-purpose diodes, rectification, switching, and semiconductor applications | Initial structure |
+| 4 | [Diode-TVS](./Diode-TVS/) | Transient protection, ESD, and TVS diode applications, including automotive protection | Documented |
+| 5 | [Diode-Zener](./Diode-Zener/) | Zener diodes, voltage regulation, and reference circuits | Initial structure |
+| 6 | [IGBT](./IGBT/) | IGBT power devices, switching, gate driving, and thermal considerations | Initial structure |
+| 7 | [MOSFET](./MOSFET/) | MOSFET selection, switching characteristics, gate driving, and losses | Initial structure |
+| 8 | [Microcontrollers](./Microcontrollers/) | MCU architecture, power, clocking, hardware, and communication interfaces | Initial structure |
+| 9 | [Motor](./Motor/) | Electric motor types, characteristics, and selection criteria | Initial structure |
+| 10 | [Motor-Driver](./Motor-Driver/) | Motor drivers, H-bridges, speed control, and power-stage protection | Initial structure |
+| 11 | [Power-Management](./Power-Management/) | Power supplies, regulators, efficiency, losses, stability, thermal and PCB design | Documents and Persian translations |
+| 12 | [Protection](./Protection/) | Overvoltage, overcurrent, ESD, and input/output protection | Initial structure |
+| 13 | [Sensors](./Sensors/) | Sensors, operating principles, signal conditioning, and interface circuits | Initial structure |
+| 14 | [Servo-Motor](./Servo-Motor/) | Servo motors, position feedback, and motion control | Initial structure |
+| 15 | [Stepper-Motor](./Stepper-Motor/) | Stepper motors, microstepping, drivers, and motion control | Initial structure |
+| 16 | [Transistor](./Transistor/) | BJT devices and amplification or switching applications | Initial structure |
+| 17 | [Varistor-VDR](./Varistor-VDR/) | MOV varistors, datasheet parameters, and transient-overvoltage protection | Documented |
+
+> **Status guide:** “Documented” indicates that the directory contains accessible references or educational material. “Initial structure” means the directory is reserved for the topic and its document collection is not yet populated.
+
+<p align="center"><img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Status-Strip.svg" width="100%" alt="MES Application Notes Status"></p>
+
+## Documented Collections
+
+### 1. Analog
+- [Analog Engineer's Pocket Reference](./Analog/Analog%20Engineer's%20Pocket%20Reference/) by Texas Instruments (TI), with the MES Persian edition.
+- [Ripple, Noise, and Distortion](./Analog/Ripple-Noise-and-Distortion/README.md): definitions, measurement methods, sources, and mitigation techniques.
+
+### 2. Capacitors | CAP
+- [CAP collection README](./CAP/README.md)
+- Materials on Capacitor Failure Modes and Lifetime, ESR/ESL, ripple current, the bathtub curve, reliability, and lifetime estimation.
+- Persian and English PDFs, introductions, contents pages, and educational infographics.
+
+### 3. TVS Diode Protection
+- [Protection of Automotive Application](./Diode-TVS/Protection%20of%20Automotive%20Application/README.md)
+- English source document, MES Persian translation, and supporting automotive TVS protection visuals.
+
+### 4. Power Management
+- [20 Power Tips](./Power-Management/20%20Power%20Tips/README.md)
+- [LDO vs. Switching Regulator](./Power-Management/LDO%20vs.%20Switching%20Regulator/README.md)
+- Topics include regulator selection, efficiency, losses, stability, thermal considerations, and power-supply design practices.
+
+### 5. Varistors | Varistor-VDR
+- [Varistor-VDR collection README](./Varistor-VDR/README.md)
+- Persian MOV selection and application guide, V–I curve, MCOV, clamping voltage, surge current and energy parameters, and educational visuals.
 
 ## Using the Library
 
-- Open each category's dedicated folder and consult its README for an overview, file list, and download links.
-- Keep original publications and translations clearly distinguished; consult official datasheets and manufacturer documentation for final design decisions.
-- Each collection README should identify the title, publisher, document number, revision, language, official source URL, and copyright status where available.
-- MES translations and summaries do not replace official datasheets or product-design validation. Verify end-use requirements and perform the necessary testing independently.
+- Open each topic directory and consult its README for an overview, file list, and access links.
+- Clearly distinguish original manufacturer publications from MES translations and adaptations.
+- Where available, record the title, manufacturer/publisher, document number, revision/version, language, original source URL, and copyright status.
+- MES translations and notes do not replace official datasheets, applicable standards, or product-design validation. Verify end-use requirements and perform the necessary testing independently.
 
 ## Growth and Contributions
 
-For a new application note or reference, create a clearly named topic folder, keep its documents and supporting visuals together, and add a bilingual README with an overview, source metadata, and access links.
+For a new application note or reference, create a clearly named topic directory, keep related documents and images together, and add a bilingual README with an overview, source metadata, and access links.
 
 Suggest reliable references, metadata corrections, or report issues through the repository [Issues](https://github.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/issues).
 
 </div>
 
 <p align="center"><img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Thank-You-Footer.svg" width="100%" alt="Thank you for visiting MES"></p>
+
 <div align="center">
 
 **معمار الکترونیک صنعت | MEMAR ELECTRONIC SANAT (MES)**
