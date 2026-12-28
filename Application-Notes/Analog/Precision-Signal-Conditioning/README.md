@@ -44,12 +44,12 @@
 
 | فایل | توضیحات |
 |---|---|
-| AN-1264_Precision_Signal_Conditioning.pdf | مقاله اصلی انگلیسی |
-| AN-1264_Precision_Signal_Conditioning_FA.docx | ترجمه فارسی فنی در قالب Word، همراه با تصاویر و نمودارهای اصلی |
+| [AN_1264_Precision_Signal_Conditioning_for_High_Resolution_Industrial.pdf](./AN_1264_Precision_Signal_Conditioning_for_High_Resolution_Industrial.pdf) | مقاله اصلی انگلیسی |
+| [MES-AN1264-FA.pdf](./MES-AN1264-FA.pdf) | ترجمه فارسی فنی MES در قالب PDF، همراه با تصاویر و نمودارهای اصلی |
 
-> فایل‌ها پس از بارگذاری در مخزن از طریق پیوندهای بالا قابل دریافت خواهند بود.
+فایل‌های زیر هم‌اکنون در همین پوشه مخزن موجود و قابل دریافت‌اند:
 
-### منبع و حقوق نشر
+\n### تصاویر و منابع تصویری موجود\n\n- [Info FA.jpg](./Info%20FA.jpg) — معرفی فارسی مقاله.\n- [Info EN.jpg](./Info%20EN.jpg) — معرفی انگلیسی مقاله.\n- [Precision Signal Conditioning Poster.jpg](./Precision%20Signal%20Conditioning%20Poster.jpg) — پوستر آموزشی پردازش دقیق سیگنال.\n- [Precision Signal Conditioning for Industry.jpg](./Precision%20Signal%20Conditioning%20for%20Industry.jpg) — تصویر معرفی کاربرد صنعتی.\n- [Ref MES-AN1264-FA.jpg](./Ref%20MES-AN1264-FA.jpg) — تصویر مرجع ترجمه فارسی.\n- [Table of MES-AN1264-FA.jpg](./Table%20of%20MES-AN1264-FA.jpg) — فهرست مطالب ترجمه فارسی.\n\n<p align="center"><a href="./Precision%20Signal%20Conditioning%20Poster.jpg"><img src="./Precision%20Signal%20Conditioning%20Poster.jpg" width="78%" alt="پوستر پردازش دقیق سیگنال در کاربردهای صنعتی"></a></p>\n<p align="center"><a href="./Info%20FA.jpg"><img src="./Info%20FA.jpg" width="78%" alt="معرفی فارسی AN-1264"></a></p>\n\n### منبع و حقوق نشر
 
 - **شماره سند:** AN-1264
 - **عنوان اصلی:** Precision Signal Conditioning for High Resolution Industrial Applications
@@ -86,11 +86,11 @@ This application note explores an analog signal-conditioning architecture and ex
 | File | Description |
 |---|---|
 | AN-1264_Precision_Signal_Conditioning.pdf | Original English application note |
-| AN-1264_Precision_Signal_Conditioning_FA.docx | Persian technical translation in Word format, including original figures and diagrams |
+| AN-1264_Precision_Signal_Conditioning_FA.docx | MES Persian technical translation in PDF format, including original figures and diagrams |
 
-> Files will be available through the links above after they are uploaded to the repository.
+The following files are currently available in this repository directory:
 
-### Source and Copyright
+\n### Available Supporting Images\n\n- [Info FA.jpg](./Info%20FA.jpg) — Persian introduction graphic.\n- [Info EN.jpg](./Info%20EN.jpg) — English introduction graphic.\n- [Precision Signal Conditioning Poster.jpg](./Precision%20Signal%20Conditioning%20Poster.jpg) — educational poster.\n- [Precision Signal Conditioning for Industry.jpg](./Precision%20Signal%20Conditioning%20for%20Industry.jpg) — industrial application overview.\n- [Ref MES-AN1264-FA.jpg](./Ref%20MES-AN1264-FA.jpg) — Persian translation reference image.\n- [Table of MES-AN1264-FA.jpg](./Table%20of%20MES-AN1264-FA.jpg) — Persian table of contents.\n\n<p align="center"><a href="./Precision%20Signal%20Conditioning%20Poster.jpg"><img src="./Precision%20Signal%20Conditioning%20Poster.jpg" width="78%" alt="Precision signal conditioning poster for industrial applications"></a></p>\n<p align="center"><a href="./Info%20EN.jpg"><img src="./Info%20EN.jpg" width="78%" alt="AN-1264 English introduction"></a></p>\n\n### Source and Copyright
 
 - **Document number:** AN-1264
 - **Original title:** Precision Signal Conditioning for High Resolution Industrial Applications
