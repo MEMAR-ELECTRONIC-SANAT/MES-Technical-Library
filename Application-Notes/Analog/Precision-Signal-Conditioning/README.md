@@ -49,7 +49,20 @@
 
 فایل‌های زیر هم‌اکنون در همین پوشه مخزن موجود و قابل دریافت‌اند:
 
-\n### تصاویر و منابع تصویری موجود\n\n- [Info FA.jpg](./Info%20FA.jpg) — معرفی فارسی مقاله.\n- [Info EN.jpg](./Info%20EN.jpg) — معرفی انگلیسی مقاله.\n- [Precision Signal Conditioning Poster.jpg](./Precision%20Signal%20Conditioning%20Poster.jpg) — پوستر آموزشی پردازش دقیق سیگنال.\n- [Precision Signal Conditioning for Industry.jpg](./Precision%20Signal%20Conditioning%20for%20Industry.jpg) — تصویر معرفی کاربرد صنعتی.\n- [Ref MES-AN1264-FA.jpg](./Ref%20MES-AN1264-FA.jpg) — تصویر مرجع ترجمه فارسی.\n- [Table of MES-AN1264-FA.jpg](./Table%20of%20MES-AN1264-FA.jpg) — فهرست مطالب ترجمه فارسی.\n\n<p align="center"><a href="./Precision%20Signal%20Conditioning%20Poster.jpg"><img src="./Precision%20Signal%20Conditioning%20Poster.jpg" width="78%" alt="پوستر پردازش دقیق سیگنال در کاربردهای صنعتی"></a></p>\n<p align="center"><a href="./Info%20FA.jpg"><img src="./Info%20FA.jpg" width="78%" alt="معرفی فارسی AN-1264"></a></p>\n\n### منبع و حقوق نشر
+
+### تصاویر و منابع تصویری موجود
+
+- [Info FA.jpg](./Info%20FA.jpg) — معرفی فارسی مقاله.
+- [Info EN.jpg](./Info%20EN.jpg) — معرفی انگلیسی مقاله.
+- [Precision Signal Conditioning Poster.jpg](./Precision%20Signal%20Conditioning%20Poster.jpg) — پوستر آموزشی پردازش دقیق سیگنال.
+- [Precision Signal Conditioning for Industry.jpg](./Precision%20Signal%20Conditioning%20for%20Industry.jpg) — تصویر معرفی کاربرد صنعتی.
+- [Ref MES-AN1264-FA.jpg](./Ref%20MES-AN1264-FA.jpg) — تصویر مرجع ترجمه فارسی.
+- [Table of MES-AN1264-FA.jpg](./Table%20of%20MES-AN1264-FA.jpg) — فهرست مطالب ترجمه فارسی.
+
+<p align="center"><a href="./Precision%20Signal%20Conditioning%20Poster.jpg"><img src="./Precision%20Signal%20Conditioning%20Poster.jpg" width="78%" alt="پوستر پردازش دقیق سیگنال در کاربردهای صنعتی"></a></p>
+<p align="center"><a href="./Info%20FA.jpg"><img src="./Info%20FA.jpg" width="78%" alt="معرفی فارسی AN-1264"></a></p>
+
+### منبع و حقوق نشر
 
 - **شماره سند:** AN-1264
 - **عنوان اصلی:** Precision Signal Conditioning for High Resolution Industrial Applications
@@ -90,7 +103,20 @@ This application note explores an analog signal-conditioning architecture and ex
 
 The following files are currently available in this repository directory:
 
-\n### Available Supporting Images\n\n- [Info FA.jpg](./Info%20FA.jpg) — Persian introduction graphic.\n- [Info EN.jpg](./Info%20EN.jpg) — English introduction graphic.\n- [Precision Signal Conditioning Poster.jpg](./Precision%20Signal%20Conditioning%20Poster.jpg) — educational poster.\n- [Precision Signal Conditioning for Industry.jpg](./Precision%20Signal%20Conditioning%20for%20Industry.jpg) — industrial application overview.\n- [Ref MES-AN1264-FA.jpg](./Ref%20MES-AN1264-FA.jpg) — Persian translation reference image.\n- [Table of MES-AN1264-FA.jpg](./Table%20of%20MES-AN1264-FA.jpg) — Persian table of contents.\n\n<p align="center"><a href="./Precision%20Signal%20Conditioning%20Poster.jpg"><img src="./Precision%20Signal%20Conditioning%20Poster.jpg" width="78%" alt="Precision signal conditioning poster for industrial applications"></a></p>\n<p align="center"><a href="./Info%20EN.jpg"><img src="./Info%20EN.jpg" width="78%" alt="AN-1264 English introduction"></a></p>\n\n### Source and Copyright
+
+### Available Supporting Images
+
+- [Info FA.jpg](./Info%20FA.jpg) — Persian introduction graphic.
+- [Info EN.jpg](./Info%20EN.jpg) — English introduction graphic.
+- [Precision Signal Conditioning Poster.jpg](./Precision%20Signal%20Conditioning%20Poster.jpg) — educational poster.
+- [Precision Signal Conditioning for Industry.jpg](./Precision%20Signal%20Conditioning%20for%20Industry.jpg) — industrial application overview.
+- [Ref MES-AN1264-FA.jpg](./Ref%20MES-AN1264-FA.jpg) — Persian translation reference image.
+- [Table of MES-AN1264-FA.jpg](./Table%20of%20MES-AN1264-FA.jpg) — Persian table of contents.
+
+<p align="center"><a href="./Precision%20Signal%20Conditioning%20Poster.jpg"><img src="./Precision%20Signal%20Conditioning%20Poster.jpg" width="78%" alt="Precision signal conditioning poster for industrial applications"></a></p>
+<p align="center"><a href="./Info%20EN.jpg"><img src="./Info%20EN.jpg" width="78%" alt="AN-1264 English introduction"></a></p>
+
+### Source and Copyright
 
 - **Document number:** AN-1264
 - **Original title:** Precision Signal Conditioning for High Resolution Industrial Applications
