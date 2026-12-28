@@ -1,4 +1,8 @@
-# MES GitHub Assets\n\n> [کتابخانه فنی MES | MES Technical Library](https://github.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/blob/main/README.md) · [نمایه پوشه بالادست | Parent index](../README.md)\n\n
+# MES GitHub Assets
+
+> [کتابخانه فنی MES | MES Technical Library](https://github.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/blob/main/README.md) · [نمایه پوشه بالادست | Parent index](../README.md)
+
+
 
 این پوشه شامل دارایی‌های گرافیکی SVG هویت بصری **معمار الکترونیک صنعت (MES)** است که برای README این مخزن و مستندات مرتبط استفاده می‌شوند.
 
