@@ -71,6 +71,75 @@
 
 ---
 
+## تصاویر و دیاگرام‌های راهنما
+
+گالری زیر شامل تمام تصاویر موجود در پوشه است. اندازه نمایش تصاویر عمداً محدود شده تا متن README خوانا بماند؛ با کلیک روی هر تصویر می‌توان نسخه اصلی را مشاهده کرد.
+
+<table>
+<tr>
+<td align="center" width="50%">
+
+**معرفی فارسی مقاله**
+
+<a href="./Info%20FA.jpg"><img src="./Info%20FA.jpg" width="260" alt="معرفی فارسی مقاله AN-1264"></a>
+
+کارت معرفی فارسی مقاله و موضوع پردازش دقیق سیگنال.
+
+</td>
+<td align="center" width="50%">
+
+**معرفی انگلیسی مقاله**
+
+<a href="./Info%20EN.jpg"><img src="./Info%20EN.jpg" width="260" alt="English overview of AN-1264"></a>
+
+کارت معرفی انگلیسی مقاله.
+
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+
+**پوستر پردازش دقیق سیگنال**
+
+<a href="./Precision%20Signal%20Conditioning%20Poster.jpg"><img src="./Precision%20Signal%20Conditioning%20Poster.jpg" width="260" alt="Precision Signal Conditioning educational poster"></a>
+
+پوستر آموزشی برای مرور کلی مفهوم Signal Conditioning در سامانه‌های اندازه‌گیری دقیق.
+
+</td>
+<td align="center" width="50%">
+
+**پردازش سیگنال در صنعت**
+
+<a href="./Precision%20Signal%20Conditioning%20for%20Industry.jpg"><img src="./Precision%20Signal%20Conditioning%20for%20Industry.jpg" width="260" alt="Precision signal conditioning for industrial applications"></a>
+
+نمایی از ارتباط آماده‌سازی سیگنال با نیازهای اندازه‌گیری و پایش صنعتی.
+
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+
+**مرجع ترجمه فارسی MES**
+
+<a href="./Ref%20MES-AN1264-FA.jpg"><img src="./Ref%20MES-AN1264-FA.jpg" width="260" alt="MES AN-1264 Persian translation reference"></a>
+
+تصویر مرجع برای معرفی نسخه فارسی تهیه‌شده توسط MES.
+
+</td>
+<td align="center" width="50%">
+
+**فهرست مطالب ترجمه فارسی**
+
+<a href="./Table%20of%20MES-AN1264-FA.jpg"><img src="./Table%20of%20MES-AN1264-FA.jpg" width="260" alt="MES AN-1264 Persian translation table of contents"></a>
+
+فهرست مطالب تصویری برای آشنایی سریع با ساختار سند ترجمه‌شده.
+
+</td>
+</tr>
+</table>
+
+---
+
 <a id="english"></a>
 
 ## English
@@ -100,19 +169,7 @@ This application note explores an analog signal-conditioning architecture and ex
 | [AN_1264_Precision_Signal_Conditioning_for_High_Resolution_Industrial.pdf](./AN_1264_Precision_Signal_Conditioning_for_High_Resolution_Industrial.pdf) | Original English application note |
 | [MES-AN1264-FA.pdf](./MES-AN1264-FA.pdf) | MES Persian technical translation in PDF format, including original figures and diagrams |
 
-The following files are currently available in this repository directory:
-
-
-### Available Supporting Images
-
-All six image assets in this directory are displayed in the gallery near the end of this page. Select any image to open its full-resolution version.
-
-- **Info FA.jpg:** Persian introduction card summarizing the subject and purpose of the AN-1264 signal-conditioning chain.
-- **Info EN.jpg:** English version of the introduction card, suitable for international reference and sharing.
-- **Precision Signal Conditioning Poster.jpg:** Educational poster providing a compact visual introduction to precision signal conditioning in measurement systems.
-- **Precision Signal Conditioning for Industry.jpg:** Industrial-context graphic highlighting the importance of accurate signal acquisition and conditioning.
-- **Ref MES-AN1264-FA.jpg:** Reference graphic identifying the MES Persian translation.
-- **Table of MES-AN1264-FA.jpg:** Table-of-contents image that helps readers navigate the structure of the Persian document.
+The six supporting image assets are presented in the gallery below, with concise descriptions of their purpose.
 
 ### Source and Copyright
 
@@ -130,68 +187,68 @@ All six image assets in this directory are displayed in the gallery near the end
 
 </div>
 
-## تصاویر و دیاگرام‌های راهنما
+### Supporting Image Gallery
 
-گالری زیر شامل تمام تصاویر موجود در پوشه است. اندازه نمایش تصاویر عمداً محدود شده تا متن README خوانا بماند؛ با کلیک روی هر تصویر می‌توان نسخه اصلی را مشاهده کرد.
+The gallery below contains all six image assets available in this directory. Images are displayed at a restrained width to keep the README readable. Select an image to open its full-resolution version.
 
 <table>
 <tr>
 <td align="center" width="50%">
 
-**معرفی فارسی مقاله | Persian Overview**
+**Persian Introduction Card**
 
-<a href="./Info%20FA.jpg"><img src="./Info%20FA.jpg" width="260" alt="معرفی فارسی مقاله AN-1264"></a>
+<a href="./Info%20FA.jpg"><img src="./Info%20FA.jpg" width="260" alt="Persian introduction card for AN-1264"></a>
 
-کارت معرفی فارسی مقاله و موضوع پردازش دقیق سیگنال.
+A Persian overview of the application note and its precision signal-conditioning subject.
 
 </td>
 <td align="center" width="50%">
 
-**English Overview | معرفی انگلیسی مقاله**
+**English Introduction Card**
 
-<a href="./Info%20EN.jpg"><img src="./Info%20EN.jpg" width="260" alt="English overview of AN-1264"></a>
+<a href="./Info%20EN.jpg"><img src="./Info%20EN.jpg" width="260" alt="English introduction card for AN-1264"></a>
 
-English introduction card for the application note.
+An English overview prepared for international readers.
 
 </td>
 </tr>
 <tr>
 <td align="center" width="50%">
 
-**پوستر پردازش دقیق سیگنال | Technical Poster**
+**Precision Signal Conditioning Poster**
 
 <a href="./Precision%20Signal%20Conditioning%20Poster.jpg"><img src="./Precision%20Signal%20Conditioning%20Poster.jpg" width="260" alt="Precision Signal Conditioning educational poster"></a>
 
-پوستر آموزشی برای مرور کلی مفهوم Signal Conditioning در سامانه‌های اندازه‌گیری دقیق.
+An educational poster introducing signal conditioning in precision measurement systems.
 
 </td>
 <td align="center" width="50%">
 
-**پردازش سیگنال در صنعت | Industrial Application**
+**Industrial Signal Conditioning**
 
 <a href="./Precision%20Signal%20Conditioning%20for%20Industry.jpg"><img src="./Precision%20Signal%20Conditioning%20for%20Industry.jpg" width="260" alt="Precision signal conditioning for industrial applications"></a>
 
-نمایی از ارتباط آماده‌سازی سیگنال با نیازهای اندازه‌گیری و پایش صنعتی.
+A visual overview of accurate signal acquisition and conditioning in industrial environments.
 
 </td>
 </tr>
 <tr>
 <td align="center" width="50%">
 
-**مرجع ترجمه فارسی MES | Persian Translation Reference**
+**MES Persian Translation Reference**
 
 <a href="./Ref%20MES-AN1264-FA.jpg"><img src="./Ref%20MES-AN1264-FA.jpg" width="260" alt="MES AN-1264 Persian translation reference"></a>
 
-تصویر مرجع برای معرفی نسخه فارسی تهیه‌شده توسط MES.
+Reference artwork identifying the MES Persian translation.
 
 </td>
 <td align="center" width="50%">
 
-**فهرست مطالب ترجمه فارسی | Persian Table of Contents**
+**Persian Translation Table of Contents**
 
-<a href="./Table%20of%20MES-AN1264-FA.jpg"><img src="./Table%20of%20MES-AN1264-FA.jpg" width="260" alt="MES AN-1264 Persian translation table of contents"></a>
+<a href="./Table%20of%20MES-AN1264-FA.jpg"><img src="./Table%20of%20MES-AN1264-FA.jpg" width="260" alt="MES AN-1264 Persian table of contents"></a>
 
-فهرست مطالب تصویری برای آشنایی سریع با ساختار سند ترجمه‌شده.
+A visual guide to the structure of the translated document.
 
 </td>
 </tr>
