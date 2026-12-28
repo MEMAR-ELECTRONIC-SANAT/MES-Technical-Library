@@ -2,7 +2,11 @@
 
 </p>
 
-# MES Animated GitHub Assets\n\n> [کتابخانه فنی MES | MES Technical Library](https://github.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/blob/main/README.md) · [نمایه پوشه بالادست | Parent index](../README.md)\n\n
+# MES Animated GitHub Assets
+
+> [کتابخانه فنی MES | MES Technical Library](https://github.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/blob/main/README.md) · [نمایه پوشه بالادست | Parent index](../README.md)
+
+
 
 مجموعه‌ای از فایل‌های SVG متحرک با هویت بصری **معمار الکترونیک صنعت (MES)** برای استفاده در README مخزن‌ها و پروفایل GitHub.
 
