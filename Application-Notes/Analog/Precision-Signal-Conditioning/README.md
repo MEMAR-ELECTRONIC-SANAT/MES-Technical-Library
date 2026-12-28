@@ -98,8 +98,8 @@ This application note explores an analog signal-conditioning architecture and ex
 
 | File | Description |
 |---|---|
-| AN-1264_Precision_Signal_Conditioning.pdf | Original English application note |
-| AN-1264_Precision_Signal_Conditioning_FA.docx | MES Persian technical translation in PDF format, including original figures and diagrams |
+| [AN_1264_Precision_Signal_Conditioning_for_High_Resolution_Industrial.pdf](./AN_1264_Precision_Signal_Conditioning_for_High_Resolution_Industrial.pdf) | Original English application note |
+| [MES-AN1264-FA.pdf](./MES-AN1264-FA.pdf) | MES Persian technical translation in PDF format, including original figures and diagrams |
 
 The following files are currently available in this repository directory:
 
