@@ -1,4 +1,4 @@
-# تصاویر راهنمای وریستور | Varistor Guide Images
+# تصاویر راهنمای وریستور | Varistor Guide Images\n\n> [کتابخانه فنی MES | MES Technical Library](https://github.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/blob/main/README.md) · [نمایه پوشه بالادست | Parent index](../README.md)\n\n
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Hero-Banner.svg" width="82%" alt="MES — Varistor Guide">
