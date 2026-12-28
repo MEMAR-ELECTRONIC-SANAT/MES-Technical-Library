@@ -4,7 +4,11 @@
 
 <div dir="rtl" align="right">
 
-# رگولاتور خطی LDO در برابر رگولاتور سوئیچینگ\n\n> [کتابخانه فنی MES | MES Technical Library](https://github.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/blob/main/README.md) · [نمایه پوشه بالادست | Parent index](../README.md)\n\n
+# رگولاتور خطی LDO در برابر رگولاتور سوئیچینگ
+
+> [کتابخانه فنی MES | MES Technical Library](https://github.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/blob/main/README.md) · [نمایه پوشه بالادست | Parent index](../README.md)
+
+
 
 این مجموعه به مقایسه و انتخاب دو روش رایج تنظیم ولتاژ اختصاص دارد: رگولاتور خطی **LDO (Low Dropout Regulator)** و رگولاتور سوئیچینگ **Switching Regulator**. محتوای موجود شامل سند اصلی انگلیسی، ترجمه فارسی تهیه‌شده توسط MES و تصاویر معرفی و مقایسه است.
 
