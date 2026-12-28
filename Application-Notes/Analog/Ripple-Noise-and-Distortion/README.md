@@ -4,7 +4,7 @@
 
 <div dir="rtl" align="right">
 
-# ریپل، نویز و اعوجاج در مدارهای الکترونیکی
+# ریپل، نویز و اعوجاج در مدارهای الکترونیکی\n\n> [کتابخانه فنی MES | MES Technical Library](https://github.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/blob/main/README.md) · [نمایه پوشه بالادست | Parent index](../README.md)\n\n
 ## Ripple, Noise, and Distortion in Electronic Circuits
 
 این یادداشت کاربردی، سه پدیده مهم در کیفیت سیگنال و تغذیه مدارهای الکترونیکی را معرفی می‌کند: **ریپل (Ripple)، نویز (Noise) و اعوجاج (Distortion)**. هدف، ایجاد یک چارچوب فنی برای تشخیص، اندازه‌گیری و کاهش این مؤلفه‌ها در مدارهای آنالوگ، منابع تغذیه و زنجیره‌های سیگنال است.
