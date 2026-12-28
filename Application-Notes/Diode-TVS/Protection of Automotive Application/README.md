@@ -4,7 +4,11 @@
 
 <div dir="rtl" align="right">
 
-# حفاظت در کاربردهای خودرویی با دیود TVS نامتقارن\n\n> [کتابخانه فنی MES | MES Technical Library](https://github.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/blob/main/README.md) · [نمایه پوشه بالادست | Parent index](../README.md)\n\n
+# حفاظت در کاربردهای خودرویی با دیود TVS نامتقارن
+
+> [کتابخانه فنی MES | MES Technical Library](https://github.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/blob/main/README.md) · [نمایه پوشه بالادست | Parent index](../README.md)
+
+
 
 ## معرفی مجموعه
 
