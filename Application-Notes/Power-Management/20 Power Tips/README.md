@@ -4,7 +4,11 @@
 
 <div dir="rtl" align="right">
 
-# ۲۰ نکته کاربردی در طراحی منابع تغذیه | 20 Power Tips\n\n> [کتابخانه فنی MES | MES Technical Library](https://github.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/blob/main/README.md) · [نمایه پوشه بالادست | Parent index](../README.md)\n\n
+# ۲۰ نکته کاربردی در طراحی منابع تغذیه | 20 Power Tips
+
+> [کتابخانه فنی MES | MES Technical Library](https://github.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/blob/main/README.md) · [نمایه پوشه بالادست | Parent index](../README.md)
+
+
 
 این مجموعه شامل مقاله اصلی **20 Power Tips** و نسخه فارسی آماده‌شده توسط **معمار الکترونیک صنعت (MES)** است. هدف آن ارائه نکات عملی برای بهبود عملکرد، پایداری، قابلیت اطمینان و کیفیت طراحی منابع تغذیه و مدارهای الکترونیک قدرت است.
 
