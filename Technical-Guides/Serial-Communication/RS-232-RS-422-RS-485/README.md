@@ -5,7 +5,7 @@
 
 ![MES Divider](../../../Images/GitHub-Assets/MES-Divider.svg)
 
-# راهنمای ارتباط سریال RS-232، RS-422 و RS-485
+# راهنمای ارتباط سریال RS-232، RS-422 و RS-485\n\n> [کتابخانه فنی MES | MES Technical Library](https://github.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/blob/main/README.md) · [نمایه پوشه بالادست | Parent index](../README.md)\n\n
 
 این بخش از **کتابخانه فنی معمار الکترونیک صنعت (MES)** به معرفی و بررسی سه استاندارد پرکاربرد رابط سریال **RS-232، RS-422 و RS-485** می‌پردازد. محتوای این مجموعه برای شناخت لایه الکتریکی ارتباط، انتخاب رابط مناسب و طراحی اتصالات قابل‌اعتماد در سامانه‌های嵌ه‌شده و صنعتی گردآوری شده است.
 
