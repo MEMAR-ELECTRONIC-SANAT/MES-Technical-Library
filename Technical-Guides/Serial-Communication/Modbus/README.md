@@ -1,7 +1,7 @@
 <!-- فارسی | راست‌چین -->
 <div dir="rtl" align="right">
 
-# راهنمای پروتکل Modbus
+# راهنمای پروتکل Modbus\n\n> [کتابخانه فنی MES | MES Technical Library](https://github.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/blob/main/README.md) · [نمایه پوشه بالادست | Parent index](../README.md)\n\n
 
 این پوشه به مستندات و منابع فنی پروتکل Modbus، از جمله Modbus RTU و Modbus TCP، اختصاص دارد.
 
