@@ -7,7 +7,11 @@
 
 <div dir="rtl" align="right">
 
-# مرجع جیبی مهندسی آنالوگ\n\n> [کتابخانه فنی MES | MES Technical Library](https://github.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/blob/main/README.md) · [نمایه پوشه بالادست | Parent index](../README.md)\n\n
+# مرجع جیبی مهندسی آنالوگ
+
+> [کتابخانه فنی MES | MES Technical Library](https://github.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/blob/main/README.md) · [نمایه پوشه بالادست | Parent index](../README.md)
+
+
 ## Analog Engineer's Pocket Reference
 
 این پوشه شامل نسخه اصلی انگلیسی کتابچه مرجع **Analog Engineer's Pocket Reference** منتشرشده توسط **Texas Instruments (TI)** و ترجمه فارسی تهیه‌شده توسط MES در چهار بخش است.
