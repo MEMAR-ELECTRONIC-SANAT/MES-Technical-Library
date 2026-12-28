@@ -16,7 +16,7 @@
 
 | بخش | کاربرد و دامنه |
 |---|---|
-| [Application-Notes](./Application-Notes/README.md) | یادداشت‌های کاربردی سازندگان، راهنماهای طراحی مدار، منابع مهندسی و ترجمه‌های فارسی؛ شامل ۱۷ دسته موضوعی |
+| [Application-Notes](./Application-Notes/README.md) | یادداشت‌های کاربردی سازندگان، راهنماهای طراحی مدار، منابع مهندسی و ترجمه‌های فارسی؛ شامل ۱۷ دسته موضوعی و مجموعه‌های منتشرشده در Analog، CAP، Diode-TVS، Power Management و Varistor-VDR |
 | [Technical-Guides](./Technical-Guides/README.md) | راهنماهای تخصصی طراحی PCB، الکترونیک قدرت، ارتباطات سریال و USB Type-C |
 | [Datasheets](./Datasheets/) | دیتاشیت‌ها، مشخصات الکتریکی و اطلاعات فنی قطعات |
 | [Reference-Designs](./Reference-Designs/) | مدارها، شماتیک‌ها و طرح‌های مرجع برای پیاده‌سازی کاربردی |
@@ -41,14 +41,14 @@
 
 ## مجموعه‌های شاخص
 
-- **مدارهای آنالوگ:** مرجع Analog Engineer's Pocket Reference و مطالب مربوط به Ripple, Noise, and Distortion.
+- **مدارهای آنالوگ و پردازش سیگنال:** مرجع Analog Engineer's Pocket Reference، مجموعه Ripple, Noise, and Distortion و مقاله AN-1264 درباره Precision Signal Conditioning برای کاربردهای صنعتی با رزولوشن بالا.
 - **خازن‌ها:** حالت‌های خرابی، ESR/ESL، جریان ریپل، منحنی Bathtub و قابلیت اطمینان.
 - **حفاظت با TVS:** راهنمای حفاظت کاربردهای خودرویی.
 - **مدیریت توان:** مجموعه 20 Power Tips و مقایسه LDO با رگولاتور سوئیچینگ.
 - **وریستورها:** راهنمای انتخاب و کاربرد Varistor/MOV.
 - **ارتباطات سریال:** مجموعه راهنماهای فارسی RS-232، RS-422 و RS-485، به‌همراه بخش‌های CAN و Modbus.
 
-برای فهرست کامل دسته‌های Application Notes و محتوای هر دسته به [نمایه Application Notes](./Application-Notes/README.md) مراجعه کنید.
+برای فهرست کامل دسته‌های Application Notes و محتوای هر دسته به [نمایه Application Notes](./Application-Notes/README.md) مراجعه کنید. مقاله [AN-1264 — Precision Signal Conditioning](./Application-Notes/Analog/Precision-Signal-Conditioning/README.md) نیز در بخش Analog همراه با نسخه اصلی PDF، ترجمه فارسی PDF و تصاویر راهنما در دسترس است.
 
 <p align="center"><img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Status-Strip.svg" width="100%" alt="MES Technical Library"></p>
 
@@ -98,7 +98,7 @@ The library is intended to provide organized access to reliable technical refere
 
 ## Technical Guides
 
-The [Technical-Guides](./Technical-Guides/README.md) section is intended for focused technical guides and broader learning resources:
+The [Technical-Guides](./Technical-Guides/README.md) section is intended for focused technical guides and broader learning resources. The current serial-communication collection includes a documented RS-232/RS-422/RS-485 guide and introductory CAN and Modbus directories:
 
 | Directory | Scope |
 |---|---|
@@ -111,14 +111,14 @@ Consult each directory's README for its detailed contents and current status. Th
 
 ## Featured Collections
 
-- **Analog circuits:** Analog Engineer's Pocket Reference and resources on Ripple, Noise, and Distortion.
+- **Analog circuits and signal conditioning:** Analog Engineer's Pocket Reference, Ripple, Noise, and Distortion, and AN-1264 on precision signal conditioning for high-resolution industrial applications.
 - **Capacitors:** Failure modes, ESR/ESL, ripple current, the bathtub curve, and reliability.
 - **TVS protection:** A guide to TVS protection in automotive applications.
 - **Power management:** 20 Power Tips and an LDO versus switching-regulator comparison.
 - **Varistors:** Varistor/MOV selection and application guidance.
 - **Serial communication:** MES Persian guides to RS-232, RS-422, and RS-485, with introductory CAN and Modbus sections.
 
-For the complete Application Notes category list and the contents of each topic, see the [Application Notes index](./Application-Notes/README.md).
+For the complete Application Notes category list and the contents of each topic, see the [Application Notes index](./Application-Notes/README.md). The [AN-1264 — Precision Signal Conditioning](./Application-Notes/Analog/Precision-Signal-Conditioning/README.md) collection is available under Analog with its original PDF, MES Persian PDF translation, and supporting graphics.
 
 <p align="center"><img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Status-Strip.svg" width="100%" alt="MES Technical Library"></p>
 
