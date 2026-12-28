@@ -4,7 +4,11 @@
 
 <div dir="rtl" align="right">
 
-# مدیریت توان و طراحی منابع تغذیه | Power Management\n\n> [کتابخانه فنی MES | MES Technical Library](https://github.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/blob/main/README.md) · [نمایه پوشه بالادست | Parent index](../README.md)\n\n
+# مدیریت توان و طراحی منابع تغذیه | Power Management
+
+> [کتابخانه فنی MES | MES Technical Library](https://github.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/blob/main/README.md) · [نمایه پوشه بالادست | Parent index](../README.md)
+
+
 
 این بخش به گردآوری منابع مهندسی، Application Noteها و راهنماهای مرتبط با طراحی، تحلیل و ارزیابی منابع تغذیه و مدارهای مدیریت توان اختصاص دارد. محتوای مجموعه با هدف کمک به انتخاب قطعات، بهبود عملکرد و پایداری، طراحی PCB، بررسی ملاحظات حرارتی و عیب‌یابی مدارهای تغذیه سازمان‌دهی می‌شود.
 
