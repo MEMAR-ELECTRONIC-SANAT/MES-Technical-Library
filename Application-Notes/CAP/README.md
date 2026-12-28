@@ -14,7 +14,11 @@
 
 <div dir="rtl" align="right">
 
-# یادداشت‌ها و منابع فنی خازن‌ها | Capacitors (CAP)\n\n> [کتابخانه فنی MES | MES Technical Library](https://github.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/blob/main/README.md) · [نمایه پوشه بالادست | Parent index](../README.md)\n\n
+# یادداشت‌ها و منابع فنی خازن‌ها | Capacitors (CAP)
+
+> [کتابخانه فنی MES | MES Technical Library](https://github.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/blob/main/README.md) · [نمایه پوشه بالادست | Parent index](../README.md)
+
+
 
 این بخش به گردآوری و معرفی منابع کاربردی درباره **خازن‌ها، پارامترهای الکتریکی، جریان ریپل (Ripple Current)، تلفات و گرمایش داخلی، سازوکارهای خرابی، قابلیت اطمینان و برآورد طول عمر** اختصاص دارد. در این مجموعه، راهنماهای فنی، ترجمه‌های فارسی و تصاویر آموزشی برای پشتیبانی از انتخاب، طراحی و بهره‌برداری ایمن خازن‌ها ارائه می‌شوند.
 
