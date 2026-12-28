@@ -5,7 +5,11 @@
 
 ![MES Divider](../Images/GitHub-Assets/MES-Divider.svg)
 
-# راهنماهای فنی | Technical Guides\n\n> [کتابخانه فنی MES | MES Technical Library](https://github.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/blob/main/README.md) · [نمایه پوشه بالادست | Parent index](../README.md)\n\n
+# راهنماهای فنی | Technical Guides
+
+> [کتابخانه فنی MES | MES Technical Library](https://github.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/blob/main/README.md) · [نمایه پوشه بالادست | Parent index](../README.md)
+
+
 
 این بخش از کتابخانه فنی **معمار الکترونیک صنعت (MES)** برای گردآوری راهنماهای مهندسی، مستندات طراحی، مراجع کاربردی و محتوای آموزشی در حوزه‌های مختلف الکترونیک و طراحی سیستم‌های嵌ه‌شده ایجاد شده است.
 
