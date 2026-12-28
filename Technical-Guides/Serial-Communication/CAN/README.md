@@ -1,7 +1,7 @@
 <!-- فارسی | راست‌چین -->
 <div dir="rtl" align="right">
 
-# راهنمای گذرگاه CAN
+# راهنمای گذرگاه CAN\n\n> [کتابخانه فنی MES | MES Technical Library](https://github.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/blob/main/README.md) · [نمایه پوشه بالادست | Parent index](../README.md)\n\n
 
 این پوشه به مستندات و منابع فنی گذرگاه ارتباطی CAN (Controller Area Network) اختصاص دارد.
 
