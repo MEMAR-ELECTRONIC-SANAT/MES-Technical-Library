@@ -3,7 +3,11 @@
 
 <div dir="rtl" align="right">
 
-# دیودهای TVS و حفاظت در برابر گذراهای ولتاژی\n\n> [کتابخانه فنی MES | MES Technical Library](https://github.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/blob/main/README.md) · [نمایه پوشه بالادست | Parent index](../README.md)\n\n
+# دیودهای TVS و حفاظت در برابر گذراهای ولتاژی
+
+> [کتابخانه فنی MES | MES Technical Library](https://github.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/blob/main/README.md) · [نمایه پوشه بالادست | Parent index](../README.md)
+
+
 
 ## معرفی بخش
 
