@@ -5,7 +5,7 @@
 
 ![MES Divider](../../Images/GitHub-Assets/MES-Divider.svg)
 
-# راهنمای ارتباطات سریال | Serial Communication
+# راهنمای ارتباطات سریال | Serial Communication\n\n> [کتابخانه فنی MES | MES Technical Library](https://github.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/blob/main/README.md) · [نمایه پوشه بالادست | Parent index](../README.md)\n\n
 
 این بخش از کتابخانه فنی **معمار الکترونیک صنعت (MES)** به گردآوری منابع مربوط به ارتباطات سریال سیمی، رابط‌های الکتریکی و پروتکل‌های صنعتی اختصاص دارد. هدف، ایجاد مرجعی برای شناخت لایه فیزیکی، انتخاب بستر ارتباطی، طراحی شبکه و پیاده‌سازی ارتباط مطمئن میان تجهیزات است.
 
