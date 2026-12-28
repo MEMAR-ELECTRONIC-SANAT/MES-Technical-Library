@@ -25,7 +25,9 @@
 این بخش مجموعه‌ای از منابع کاربردی الکترونیک آنالوگ را برای تحلیل مدار، بررسی کیفیت سیگنال، اندازه‌گیری و تصمیم‌گیری‌های طراحی گردآوری می‌کند. منابع موجود را از فهرست زیر مشاهده و دریافت کنید.
 
 ### منابع موجود
-\n- [Precision Signal Conditioning — AN-1264](./Precision-Signal-Conditioning/README.md): طراحی زنجیره آماده‌سازی دقیق سیگنال برای اندازه‌گیری صنعتی با رزولوشن بالا؛ شامل مقاله اصلی، ترجمه فارسی MES و تصاویر راهنما.\n
+
+- [Precision Signal Conditioning — AN-1264](./Precision-Signal-Conditioning/README.md): طراحی زنجیره آماده‌سازی دقیق سیگنال برای اندازه‌گیری صنعتی با رزولوشن بالا؛ شامل مقاله اصلی، ترجمه فارسی MES و تصاویر راهنما.
+
 <details open>
 <summary><strong>ریپل، نویز و اعوجاج در مدارهای الکترونیکی</strong> — MES-APR5-FA</summary>
 
@@ -105,7 +107,9 @@
 This section collects practical analog-electronics resources for circuit analysis, signal quality, measurement, and design decisions. Browse the available documents below.
 
 ### Available Resources
-\n- [Precision Signal Conditioning — AN-1264](./Precision-Signal-Conditioning/README.md): precision analog signal-chain design for high-resolution industrial measurement, including the original application note, MES Persian translation, and supporting graphics.\n
+
+- [Precision Signal Conditioning — AN-1264](./Precision-Signal-Conditioning/README.md): precision analog signal-chain design for high-resolution industrial measurement, including the original application note, MES Persian translation, and supporting graphics.
+
 <details open>
 <summary><strong>Ripple, Noise, and Distortion in Electronic Circuits</strong> — MES-APR5-FA</summary>
 
