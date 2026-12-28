@@ -14,7 +14,7 @@
 
 | ردیف | دسته | حوزه و محتوای موضوعی | وضعیت فعلی |
 |:---:|---|---|---|
-| ۱ | [Analog](./Analog/) | مدارهای آنالوگ، کیفیت سیگنال، تقویت‌کننده‌ها، فیلترها و اندازه‌گیری؛ شامل Ripple, Noise, and Distortion و مرجع Analog Engineer's Pocket Reference | دارای مستندات |
+| ۱ | [Analog](./Analog/) | مدارهای آنالوگ، کیفیت سیگنال، تقویت‌کننده‌ها، فیلترها و اندازه‌گیری؛ شامل Analog Engineer's Pocket Reference، Ripple, Noise, and Distortion و Precision Signal Conditioning (AN-1264) | دارای مستندات |
 | ۲ | [CAP — Capacitors](./CAP/) | خازن‌ها، ESR/ESL، جریان ریپل، قابلیت اطمینان، حالت‌های خرابی و طول عمر | دارای مستندات |
 | ۳ | [Diode](./Diode/) | دیودهای عمومی، یکسوسازی، سوئیچینگ و کاربردهای نیمه‌هادی | ساختار اولیه |
 | ۴ | [Diode-TVS](./Diode-TVS/) | حفاظت گذرا، ESD و کاربرد دیودهای TVS، از جمله حفاظت مدارهای خودرویی | دارای مستندات |
@@ -40,7 +40,7 @@
 
 ### ۱. مدارهای آنالوگ | Analog
 - [Analog Engineer's Pocket Reference](./Analog/Analog%20Engineer's%20Pocket%20Reference/) از Texas Instruments (TI)، همراه با نسخه فارسی MES.
-- [Ripple, Noise, and Distortion](./Analog/Ripple-Noise-and-Distortion/README.md): مفاهیم ریپل، نویز و اعوجاج، روش‌های اندازه‌گیری و راهکارهای کاهش آن‌ها.
+- [Ripple, Noise, and Distortion](./Analog/Ripple-Noise-and-Distortion/README.md): مفاهیم ریپل، نویز و اعوجاج، روش‌های اندازه‌گیری و راهکارهای کاهش آن‌ها.\n- [Precision Signal Conditioning — AN-1264](./Analog/Precision-Signal-Conditioning/README.md): آماده‌سازی دقیق سیگنال برای کاربردهای صنعتی با رزولوشن بالا؛ شامل سند اصلی، ترجمه فارسی PDF و تصاویر راهنما.
 
 ### ۲. خازن‌ها | CAP
 - [صفحه مجموعه خازن‌ها](./CAP/README.md)
@@ -115,7 +115,7 @@ The **Application Notes** section of the MEMAR ELECTRONIC SANAT (MES) Technical 
 
 ### 1. Analog
 - [Analog Engineer's Pocket Reference](./Analog/Analog%20Engineer's%20Pocket%20Reference/) by Texas Instruments (TI), with the MES Persian edition.
-- [Ripple, Noise, and Distortion](./Analog/Ripple-Noise-and-Distortion/README.md): definitions, measurement methods, sources, and mitigation techniques.
+- [Ripple, Noise, and Distortion](./Analog/Ripple-Noise-and-Distortion/README.md): definitions, measurement methods, sources, and mitigation techniques.\n- [Precision Signal Conditioning — AN-1264](./Analog/Precision-Signal-Conditioning/README.md): precision signal conditioning for high-resolution industrial applications, with the original document, MES Persian PDF translation, and supporting graphics.
 
 ### 2. Capacitors | CAP
 - [CAP collection README](./CAP/README.md)
