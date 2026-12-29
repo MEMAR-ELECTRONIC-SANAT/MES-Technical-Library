@@ -41,7 +41,7 @@
 
 ## مجموعه‌های شاخص
 
-- **مدارهای آنالوگ و پردازش سیگنال:** مرجع Analog Engineer's Pocket Reference، مجموعه Ripple, Noise, and Distortion و مقاله AN-1264 درباره Precision Signal Conditioning برای کاربردهای صنعتی با رزولوشن بالا.
+- **مدارهای آنالوگ و پردازش سیگنال:** مرجع Analog Engineer's Pocket Reference، راهنمای مقایسه Op-Amp با PDF و تصاویر مرجع، مجموعه Ripple, Noise, and Distortion و مقاله AN-1264 درباره Precision Signal Conditioning برای کاربردهای صنعتی با رزولوشن بالا.
 - **خازن‌ها:** حالت‌های خرابی، ESR/ESL، جریان ریپل، منحنی Bathtub و قابلیت اطمینان.
 - **حفاظت با TVS:** راهنمای حفاظت کاربردهای خودرویی.
 - **مدیریت توان:** مجموعه 20 Power Tips و مقایسه LDO با رگولاتور سوئیچینگ.
@@ -111,7 +111,7 @@ Consult each directory's README for its detailed contents and current status. Th
 
 ## Featured Collections
 
-- **Analog circuits and signal conditioning:** Analog Engineer's Pocket Reference, Ripple, Noise, and Distortion, and AN-1264 on precision signal conditioning for high-resolution industrial applications.
+- **Analog circuits and signal conditioning:** Analog Engineer's Pocket Reference, the Op-Amp Comparison Guide with PDF and visual references, Ripple, Noise, and Distortion, and AN-1264 on precision signal conditioning for high-resolution industrial applications.
 - **Capacitors:** Failure modes, ESR/ESL, ripple current, the bathtub curve, and reliability.
 - **TVS protection:** A guide to TVS protection in automotive applications.
 - **Power management:** 20 Power Tips and an LDO versus switching-regulator comparison.
