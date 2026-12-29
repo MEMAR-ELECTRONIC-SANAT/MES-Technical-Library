@@ -30,7 +30,8 @@
 | [MES OpAmp Comparison Guide FA.jpg](./MES%20OpAmp%20Comparison%20Guide%20FA.jpg) | تصویر جلد و معرفی راهنما |
 | [Info OpAmp Comparison Guide FA.jpg](./Info%20OpAmp%20Comparison%20Guide%20FA.jpg) | تصویر اطلاعات و مرور کلی موضوع |
 | [Comp OpAmp Comparison Guide FA.jpg](./Comp%20OpAmp%20Comparison%20Guide%20FA.jpg) | تصویر مقایسه‌ای پارامترها و قطعات |
-| [Ref OpAmp Comparison Guide FA.jpg](./Ref%20OpAmp%20Comparison%20Guide%20FA.jpg) | تصویر مرجع و نکات انتخاب |\n| [Comprehensive Guide to Classification and Selection of Operational Amplifiers.jpg](./Comprehensive%20Guide%20to%20Classification%20and%20Selection%20of%20Operational%20Amplifiers.jpg) | پوستر جامع دسته‌بندی خانواده‌ها، پارامترهای فنی و انتخاب بر اساس کاربرد |
+| [Ref OpAmp Comparison Guide FA.jpg](./Ref%20OpAmp%20Comparison%20Guide%20FA.jpg) | تصویر مرجع و نکات انتخاب |
+| [Comprehensive Guide to Classification and Selection of Operational Amplifiers.jpg](./Comprehensive%20Guide%20to%20Classification%20and%20Selection%20of%20Operational%20Amplifiers.jpg) | پوستر جامع دسته‌بندی خانواده‌ها، پارامترهای فنی و انتخاب بر اساس کاربرد |
 
 ### پیش‌نمایش اسناد و تصاویر
 
@@ -40,7 +41,15 @@
 <img src="./MES%20OpAmp%20Comparison%20Guide%20FA.jpg" alt="جلد راهنمای مقایسه Op-Amp" width="42%">
 </a>
 
-<a href="./Comprehensive%20Guide%20to%20Classification%20and%20Selection%20of%20Operational%20Amplifiers.jpg">\n<img src="./Comprehensive%20Guide%20to%20Classification%20and%20Selection%20of%20Operational%20Amplifiers.jpg" alt="پوستر جامع دسته‌بندی و انتخاب تقویت‌کننده‌های عملیاتی" width="48%">\n</a>\n\n<a href="./Comprehensive%20Guide%20to%20Classification%20and%20Selection%20of%20Operational%20Amplifiers.jpg">\n<img src="./Comprehensive%20Guide%20to%20Classification%20and%20Selection%20of%20Operational%20Amplifiers.jpg" alt="Comprehensive Op-Amp classification and selection poster" width="48%">\n</a>\n\n<a href="./Info%20OpAmp%20Comparison%20Guide%20FA.jpg">
+<a href="./Comprehensive%20Guide%20to%20Classification%20and%20Selection%20of%20Operational%20Amplifiers.jpg">
+<img src="./Comprehensive%20Guide%20to%20Classification%20and%20Selection%20of%20Operational%20Amplifiers.jpg" alt="پوستر جامع دسته‌بندی و انتخاب تقویت‌کننده‌های عملیاتی" width="48%">
+</a>
+
+<a href="./Comprehensive%20Guide%20to%20Classification%20and%20Selection%20of%20Operational%20Amplifiers.jpg">
+<img src="./Comprehensive%20Guide%20to%20Classification%20and%20Selection%20of%20Operational%20Amplifiers.jpg" alt="Comprehensive Op-Amp classification and selection poster" width="48%">
+</a>
+
+<a href="./Info%20OpAmp%20Comparison%20Guide%20FA.jpg">
 <img src="./Info%20OpAmp%20Comparison%20Guide%20FA.jpg" alt="نمای کلی و اطلاعات راهنما" width="42%">
 </a>
 
@@ -56,7 +65,19 @@
 
 *برای مشاهده جزئیات کامل، روی هر تصویر کلیک کنید یا فایل PDF را دریافت نمایید.*
 
-### دسته‌بندی کاربردی خانواده‌های Op-Amp\n\n| گروه کاربردی | اولویت طراحی | نمونه‌های درج‌شده در راهنما |\n|---|---|---|\n| عمومی (General Purpose) | کاربری عمومی، دسترسی و هزینه مناسب | LM741، LM358 |\n| دقیق (Precision) | آفست و رانش کم، دقت DC بالا | OPA277، OP07 |\n| سرعت بالا (High Speed) | پهنای باند و Slew Rate بالا | AD8001 |\n| کم‌نویز و صوتی (Low Noise / Audio) | نویز کم و اعوجاج پایین | NE5532 |\n| کم‌مصرف (Low Power) | جریان سکون و توان مصرفی پایین | MCP6001 |\n| ابزار دقیق (Instrumentation) | CMRR بالا و تقویت سیگنال‌های کوچک | INA128 |\n| تقویت‌کننده‌های تخصصی | انتخاب بر اساس توپولوژی، بار و نیاز سیستم | OPA333، OPA548 |\n\n### پارامترهای کلیدی در مقایسه Op-Amp
+### دسته‌بندی کاربردی خانواده‌های Op-Amp
+
+| گروه کاربردی | اولویت طراحی | نمونه‌های درج‌شده در راهنما |
+|---|---|---|
+| عمومی (General Purpose) | کاربری عمومی، دسترسی و هزینه مناسب | LM741، LM358 |
+| دقیق (Precision) | آفست و رانش کم، دقت DC بالا | OPA277، OP07 |
+| سرعت بالا (High Speed) | پهنای باند و Slew Rate بالا | AD8001 |
+| کم‌نویز و صوتی (Low Noise / Audio) | نویز کم و اعوجاج پایین | NE5532 |
+| کم‌مصرف (Low Power) | جریان سکون و توان مصرفی پایین | MCP6001 |
+| ابزار دقیق (Instrumentation) | CMRR بالا و تقویت سیگنال‌های کوچک | INA128 |
+| تقویت‌کننده‌های تخصصی | انتخاب بر اساس توپولوژی، بار و نیاز سیستم | OPA333، OPA548 |
+
+### پارامترهای کلیدی در مقایسه Op-Amp
 
 - **Input Offset Voltage (Vos):** آفست ورودی و خطای DC، به‌ویژه در مدارهای دقیق و بهره بالا.
 - **Input Bias / Offset Current:** جریان ورودی و خطای ناشی از مقاومت منبع یا شبکه فیدبک.
@@ -69,7 +90,20 @@
 - **Stability & Capacitive Load:** پایداری حلقه فیدبک، پاسخ گذرا و ملاحظات بار خازنی.
 - **Temperature Drift, Package & Availability:** تغییر مشخصات با دما، نوع پکیج و امکان تأمین قطعه.
 
-### راهنمای انتخاب بر اساس کاربرد\n\n| نوع کاربرد | اولویت‌های انتخاب |\n|---|---|\n| سنسور و اندازه‌گیری دقیق | Precision، Low Bias، Low Offset و Low Drift |\n| لودسل و پل مقاومتی | Instrumentation Amplifier و CMRR بالا |\n| ورودی ADC | محدوده ورودی/خروجی سازگار، settling و پایداری |\n| فیلتر فعال آنالوگ | GBW، نویز، فاز و پایداری |\n| صوت و سیگنال کم‌اعوجاج | Low Noise و Low Distortion |\n| تجهیزات باتری‌خور و IoT | Low Power و جریان سکون کم |\n| پردازش سیگنال سریع | High Speed، GBW و Slew Rate کافی |\n| راه‌اندازی بارهای سنگین | Power Op-Amp و توانایی جریان‌دهی مناسب |\n\n### نکات کاربردی انتخاب
+### راهنمای انتخاب بر اساس کاربرد
+
+| نوع کاربرد | اولویت‌های انتخاب |
+|---|---|
+| سنسور و اندازه‌گیری دقیق | Precision، Low Bias، Low Offset و Low Drift |
+| لودسل و پل مقاومتی | Instrumentation Amplifier و CMRR بالا |
+| ورودی ADC | محدوده ورودی/خروجی سازگار، settling و پایداری |
+| فیلتر فعال آنالوگ | GBW، نویز، فاز و پایداری |
+| صوت و سیگنال کم‌اعوجاج | Low Noise و Low Distortion |
+| تجهیزات باتری‌خور و IoT | Low Power و جریان سکون کم |
+| پردازش سیگنال سریع | High Speed، GBW و Slew Rate کافی |
+| راه‌اندازی بارهای سنگین | Power Op-Amp و توانایی جریان‌دهی مناسب |
+
+### نکات کاربردی انتخاب
 
 1. ابتدا الزامات مدار را مشخص کنید: دقت DC، پهنای باند، دامنه سیگنال، امپدانس منبع، تغذیه و بار خروجی.
 2. مشخصات را در شرایط واقعی کاربرد و در سراسر محدوده دمایی بررسی کنید؛ مقادیر Typical را با حدود تضمین‌شده Min/Max یکسان فرض نکنید.
@@ -105,7 +139,8 @@ This collection is a practical reference for classifying and selecting operation
 | [MES OpAmp Comparison Guide FA.jpg](./MES%20OpAmp%20Comparison%20Guide%20FA.jpg) | Guide cover and overview |
 | [Info OpAmp Comparison Guide FA.jpg](./Info%20OpAmp%20Comparison%20Guide%20FA.jpg) | Information graphic and topic overview |
 | [Comp OpAmp Comparison Guide FA.jpg](./Comp%20OpAmp%20Comparison%20Guide%20FA.jpg) | Comparison graphic for devices and parameters |
-| [Ref OpAmp Comparison Guide FA.jpg](./Ref%20OpAmp%20Comparison%20Guide%20FA.jpg) | Reference graphic and selection notes |\n| [Comprehensive Guide to Classification and Selection of Operational Amplifiers.jpg](./Comprehensive%20Guide%20to%20Classification%20and%20Selection%20of%20Operational%20Amplifiers.jpg) | Comprehensive poster covering families, specifications, and application-oriented selection |
+| [Ref OpAmp Comparison Guide FA.jpg](./Ref%20OpAmp%20Comparison%20Guide%20FA.jpg) | Reference graphic and selection notes |
+| [Comprehensive Guide to Classification and Selection of Operational Amplifiers.jpg](./Comprehensive%20Guide%20to%20Classification%20and%20Selection%20of%20Operational%20Amplifiers.jpg) | Comprehensive poster covering families, specifications, and application-oriented selection |
 
 ### Document and Graphic Preview
 
@@ -131,7 +166,19 @@ This collection is a practical reference for classifying and selecting operation
 
 *Click any preview to open the full-size image, or download the PDF for the complete guide.*
 
-### Application-Based Op-Amp Family Classification\n\n| Application group | Main design priority | Examples shown in the guide |\n|---|---|---|\n| General purpose | General use, availability, and cost | LM741, LM358 |\n| Precision | Low offset and drift; high DC accuracy | OPA277, OP07 |\n| High speed | High bandwidth and slew rate | AD8001 |\n| Low-noise / audio | Low noise and distortion | NE5532 |\n| Low power | Low quiescent current and power consumption | MCP6001 |\n| Instrumentation | High CMRR and small-signal amplification | INA128 |\n| Specialized amplifiers | Topology, load, and system-specific requirements | OPA333, OPA548 |\n\n### Key Op-Amp Comparison Parameters
+### Application-Based Op-Amp Family Classification
+
+| Application group | Main design priority | Examples shown in the guide |
+|---|---|---|
+| General purpose | General use, availability, and cost | LM741, LM358 |
+| Precision | Low offset and drift; high DC accuracy | OPA277, OP07 |
+| High speed | High bandwidth and slew rate | AD8001 |
+| Low-noise / audio | Low noise and distortion | NE5532 |
+| Low power | Low quiescent current and power consumption | MCP6001 |
+| Instrumentation | High CMRR and small-signal amplification | INA128 |
+| Specialized amplifiers | Topology, load, and system-specific requirements | OPA333, OPA548 |
+
+### Key Op-Amp Comparison Parameters
 
 - **Input Offset Voltage (Vos):** DC error, particularly relevant in precision and high-gain circuits.
 - **Input Bias / Offset Current:** Input current and its interaction with source and feedback resistances.
@@ -144,7 +191,20 @@ This collection is a practical reference for classifying and selecting operation
 - **Stability & Capacitive Load:** Feedback-loop stability, transient response, and capacitive-load behavior.
 - **Temperature Drift, Package & Availability:** Temperature dependence, package options, and sourcing.
 
-### Application-Based Selection Guide\n\n| Application | Selection priorities |\n|---|---|\n| Sensors and precision measurement | Precision, low bias, low offset, and low drift |\n| Load cells and bridge sensors | Instrumentation amplifier and high CMRR |\n| ADC input stages | Compatible input/output range, settling, and stability |\n| Active analog filters | GBW, noise, phase, and stability |\n| Audio and low-distortion signals | Low noise and low distortion |\n| Battery-powered and IoT equipment | Low power and low quiescent current |\n| High-speed signal processing | High speed, sufficient GBW, and slew rate |\n| Heavy-load driving | Power op amp with suitable output-current capability |\n\n### Practical Selection Checklist
+### Application-Based Selection Guide
+
+| Application | Selection priorities |
+|---|---|
+| Sensors and precision measurement | Precision, low bias, low offset, and low drift |
+| Load cells and bridge sensors | Instrumentation amplifier and high CMRR |
+| ADC input stages | Compatible input/output range, settling, and stability |
+| Active analog filters | GBW, noise, phase, and stability |
+| Audio and low-distortion signals | Low noise and low distortion |
+| Battery-powered and IoT equipment | Low power and low quiescent current |
+| High-speed signal processing | High speed, sufficient GBW, and slew rate |
+| Heavy-load driving | Power op amp with suitable output-current capability |
+
+### Practical Selection Checklist
 
 1. Define circuit requirements first: DC accuracy, bandwidth, signal range, source impedance, supply, and output load.
 2. Check specifications under actual operating conditions and across the required temperature range. Typical values are not guaranteed Min/Max limits.
