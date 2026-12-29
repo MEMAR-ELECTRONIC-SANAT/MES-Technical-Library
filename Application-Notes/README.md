@@ -14,7 +14,7 @@
 
 | ردیف | دسته | حوزه و محتوای موضوعی | وضعیت فعلی |
 |:---:|---|---|---|
-| ۱ | [Analog](./Analog/) | مدارهای آنالوگ، کیفیت سیگنال، تقویت‌کننده‌ها، فیلترها و اندازه‌گیری؛ شامل Analog Engineer's Pocket Reference، Ripple, Noise, and Distortion و Precision Signal Conditioning (AN-1264) | دارای مستندات |
+| ۱ | [Analog](./Analog/) | مدارهای آنالوگ، کیفیت سیگنال، تقویت‌کننده‌ها، فیلترها و اندازه‌گیری؛ شامل Analog Engineer's Pocket Reference، Ripple, Noise, and Distortion و Op-Amp Comparison Guide، Precision Signal Conditioning (AN-1264) | دارای مستندات |
 | ۲ | [CAP — Capacitors](./CAP/) | خازن‌ها، ESR/ESL، جریان ریپل، قابلیت اطمینان، حالت‌های خرابی و طول عمر | دارای مستندات |
 | ۳ | [Diode](./Diode/) | دیودهای عمومی، یکسوسازی، سوئیچینگ و کاربردهای نیمه‌هادی | ساختار اولیه |
 | ۴ | [Diode-TVS](./Diode-TVS/) | حفاظت گذرا، ESD و کاربرد دیودهای TVS، از جمله حفاظت مدارهای خودرویی | دارای مستندات |
