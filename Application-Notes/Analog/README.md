@@ -27,6 +27,7 @@
 ### منابع موجود
 
 - [Precision Signal Conditioning — AN-1264](./Precision-Signal-Conditioning/README.md): طراحی زنجیره آماده‌سازی دقیق سیگنال برای اندازه‌گیری صنعتی با رزولوشن بالا؛ شامل مقاله اصلی، ترجمه فارسی MES و تصاویر راهنما.
+- [راهنمای مقایسه تقویت‌کننده‌های عملیاتی | Op-Amp Comparison Guide](./OpAmp-Comparison-Guide/README.md): مرجع مقایسه پارامترهای کلیدی Op-Amp و ملاحظات انتخاب قطعه در طراحی مدارهای آنالوگ.
 
 <details open>
 <summary><strong>ریپل، نویز و اعوجاج در مدارهای الکترونیکی</strong> — MES-APR5-FA</summary>
@@ -109,6 +110,7 @@ This section collects practical analog-electronics resources for circuit analysi
 ### Available Resources
 
 - [Precision Signal Conditioning — AN-1264](./Precision-Signal-Conditioning/README.md): precision analog signal-chain design for high-resolution industrial measurement, including the original application note, MES Persian translation, and supporting graphics.
+- [Op-Amp Comparison Guide](./OpAmp-Comparison-Guide/README.md): a reference for comparing key op-amp parameters and selecting devices for analog circuit design.
 
 <details open>
 <summary><strong>Ripple, Noise, and Distortion in Electronic Circuits</strong> — MES-APR5-FA</summary>
