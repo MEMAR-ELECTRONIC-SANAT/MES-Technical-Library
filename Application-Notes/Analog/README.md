@@ -92,8 +92,10 @@
 
 | منبع | محتوای موجود |
 |---|---|
+| راهنمای جامع دسته‌بندی و انتخاب Op-Amp | PDF فارسی، پوستر جامع، تصویر جلد، اینفوگرافیک، مقایسه و مرجع انتخاب |
+| آماده‌سازی دقیق سیگنال (AN-1264) | سند اصلی، ترجمه فارسی MES، تصاویر اطلاعاتی و پوستر |
 | ریپل، نویز و اعوجاج | README مقاله فارسی، PDF، چکیده، اینفوگرافیک، فهرست مطالب و تصاویر تکمیلی |
-| راهنمای مقایسه Op-Amp | PDF فارسی، جلد، تصویر اطلاعاتی، جدول/گرافیک مقایسه و تصویر مرجع انتخاب |\n| مرجع جیبی مهندسی آنالوگ | PDF اصلی انگلیسی، مجموعه PDF فارسی چهارقسمتی، README معرفی و تصاویر پیش‌نمایش |
+| مرجع جیبی مهندسی آنالوگ | PDF اصلی انگلیسی، مجموعه PDF فارسی چهارقسمتی، README معرفی و تصاویر پیش‌نمایش |
 
 > این پوشه با آماده‌سازی یادداشت‌های طراحی آنالوگ، مراجع و منابع کاربردی مهندسی جدید توسعه خواهد یافت.
 
@@ -179,8 +181,10 @@ A handy analog-engineering reference collection for quick consultation during ci
 
 | Resource | Available content |
 |---|---|
+| Comprehensive Op-Amp Classification and Selection Guide | Persian PDF, comprehensive poster, cover, infographic, comparison, and selection reference |
+| Precision Signal Conditioning (AN-1264) | Original application note, MES Persian translation, information graphics, and poster |
 | Ripple, Noise, and Distortion | Persian article README, PDF, abstract, infographic, contents and supporting visuals |
-| Op-Amp Comparison Guide | Persian PDF guide, cover, overview, comparison and selection-reference graphics |\n| Analog Engineer's Pocket Reference | English reference PDF, Persian 4-part PDF set, project README and visual previews |
+| Analog Engineer's Pocket Reference | English reference PDF, Persian 4-part PDF set, project README and visual previews |
 
 > This directory is expanded as new analog design notes, references, and practical engineering resources are prepared.
 
