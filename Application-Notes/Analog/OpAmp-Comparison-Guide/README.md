@@ -4,7 +4,7 @@
 
 # راهنمای مقایسه تقویت‌کننده‌های عملیاتی | Op-Amp Comparison Guide
 
-**مرجع مقایسه و انتخاب تقویت‌کننده‌های عملیاتی برای طراحی مدارهای آنالوگ**
+**مرجع تصویری و فنی برای مقایسه، بررسی مشخصات و انتخاب Op-Amp در طراحی مدارهای آنالوگ**
 
 [فارسی](#فارسی) · [English](#english) · [الکترونیک آنالوگ](../README.md) · [کتابخانه فنی MES](../../../README.md)
 
@@ -13,57 +13,81 @@
 ---
 
 <div align="center">
-
 <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Divider.svg" alt="MES divider" width="100%">
-
 </div>
 
 <a id="فارسی"></a>
 
 ## فارسی
 
-این پوشه به **راهنمای مقایسه تقویت‌کننده‌های عملیاتی (Operational Amplifiers / Op-Amps)** اختصاص دارد و با هدف کمک به مهندسان و طراحان مدارهای آنالوگ برای بررسی مشخصات فنی، شناخت تفاوت خانواده‌ها و انتخاب قطعه مناسب در کاربردهای گوناگون تهیه شده است.
+این مجموعه شامل راهنمای مقایسه تقویت‌کننده‌های عملیاتی (Operational Amplifiers / Op-Amps)، فایل PDF فارسی و تصاویر مرجع است. محتوای آن برای کمک به مهندسان و طراحان مدار در شناخت پارامترهای مهم، مقایسه خانواده‌های مختلف و انتخاب قطعه متناسب با نیاز کاربرد تهیه شده است.
 
-### هدف و دامنه راهنما
+### فایل‌های موجود
 
-انتخاب Op-Amp مناسب تنها بر اساس پهنای باند یا ولتاژ تغذیه انجام نمی‌شود. پارامترهایی مانند ولتاژ آفست ورودی، جریان بایاس، نویز، بهره پهنای باند، نرخ تغییر خروجی، محدوده مد مشترک ورودی، توانایی درایو بار، مصرف توان و پایداری در مدار واقعی نیز باید در نظر گرفته شوند.
-
-این راهنما می‌تواند برای مقایسه قطعات عمومی، دقیق، کم‌نویز، کم‌مصرف، سریع و مناسب ورودی/خروجی Rail-to-Rail مورد استفاده قرار گیرد. مقادیر مشخصات باید با دیتاشیت رسمی سازنده و شرایط آزمون آن تطبیق داده شوند.
-
-### معیارهای فنی مقایسه
-
-- **Input Offset Voltage (Vos):** خطای آفست ورودی و اثر آن بر دقت DC
-- **Input Bias / Offset Current:** جریان‌های ورودی و اثر آن‌ها بر مقاومت‌های منبع
-- **Input Voltage Noise / Current Noise:** نویز ورودی و ملاحظات منابع با امپدانس بالا
-- **Gain-Bandwidth Product (GBW):** پهنای باند در حلقه‌بسته و محدودیت پاسخ فرکانسی
-- **Slew Rate:** محدودیت تغییر سریع خروجی و اعوجاج سیگنال‌های دینامیکی
-- **Input Common-Mode Range:** محدوده ولتاژ قابل قبول ورودی
-- **Output Swing & Load Drive:** دامنه خروجی و توانایی راه‌اندازی بار
-- **Supply Voltage & Quiescent Current:** محدوده تغذیه و مصرف توان
-- **Stability / Capacitive Load:** پایداری حلقه و رفتار در برابر بارهای خازنی
-- **Package, Temperature Range & Availability:** بسته‌بندی، محدوده دمای کاری و وضعیت تأمین
-
-### اسناد و فایل‌های این مجموعه
-
-فایل‌های مقایسه، جدول مشخصات، دیتاشیت‌ها، تصاویر راهنما و مدارهای نمونه مرتبط با این موضوع در همین پوشه نگهداری خواهند شد. پس از افزودن هر سند، لینک مستقیم آن در این بخش درج می‌شود.
-
-| نوع منبع | توضیحات |
+| فایل | توضیحات |
 |---|---|
-| جدول مقایسه Op-Amp | مقایسه پارامترهای کلیدی قطعات منتخب؛ در صورت افزودن فایل، لینک آن در این جدول درج می‌شود |
-| دیتاشیت سازندگان | مرجع نهایی برای حدود مجاز، شرایط آزمون و مشخصات تضمین‌شده |
-| مدارهای کاربردی | نمونه‌های تقویت، فیلتر، بافر و مدارهای اندازه‌گیری، در صورت موجود بودن |
+| [MES OpAmp Comparison Guide FA.pdf](./MES%20OpAmp%20Comparison%20Guide%20FA.pdf) | فایل کامل راهنمای فارسی |
+| [MES OpAmp Comparison Guide FA.jpg](./MES%20OpAmp%20Comparison%20Guide%20FA.jpg) | تصویر جلد و معرفی راهنما |
+| [Info OpAmp Comparison Guide FA.jpg](./Info%20OpAmp%20Comparison%20Guide%20FA.jpg) | تصویر اطلاعات و مرور کلی موضوع |
+| [Comp OpAmp Comparison Guide FA.jpg](./Comp%20OpAmp%20Comparison%20Guide%20FA.jpg) | تصویر مقایسه‌ای پارامترها و قطعات |
+| [Ref OpAmp Comparison Guide FA.jpg](./Ref%20OpAmp%20Comparison%20Guide%20FA.jpg) | تصویر مرجع و نکات انتخاب |
 
-### نکات مهم در انتخاب قطعه
+### پیش‌نمایش اسناد و تصاویر
 
-- مشخصات را در شرایط کاری مورد نیاز، از جمله دما، ولتاژ تغذیه و بهره حلقه‌بسته بررسی کنید.
-- مقدار Typical را با مقدار Guaranteed یا حدود Min/Max اشتباه نگیرید.
-- در کاربردهای دقیق، خطای آفست، رانش دمایی، نویز و جریان بایاس را همراه با خطاهای سایر اجزای زنجیره تحلیل کنید.
-- در طراحی‌های سریع، GBW و Slew Rate به‌تنهایی کافی نیستند؛ پایداری، پاسخ گذرا، بار خروجی و رفتار در مدار واقعی نیز بررسی شوند.
-- برای بار خازنی یا فیلترهای فعال، توصیه‌های سازنده درباره جبران‌سازی و پایداری را رعایت کنید.
+<div align="center">
 
-### منبع و حقوق نشر
+<a href="./MES%20OpAmp%20Comparison%20Guide%20FA.jpg">
+<img src="./MES%20OpAmp%20Comparison%20Guide%20FA.jpg" alt="جلد راهنمای مقایسه Op-Amp" width="42%">
+</a>
 
-این صفحه و ساختار راهنمای مقایسه توسط **معمار الکترونیک صنعت (MES)** برای سامان‌دهی و معرفی منابع فنی تهیه شده است. حقوق دیتاشیت‌ها، نمودارها و اسناد اصلی متعلق به سازندگان و ناشران مربوطه است. هنگام بازنشر یا استفاده از فایل‌های منبع، شرایط و مجوزهای ناشر اصلی رعایت شود.
+<a href="./Info%20OpAmp%20Comparison%20Guide%20FA.jpg">
+<img src="./Info%20OpAmp%20Comparison%20Guide%20FA.jpg" alt="نمای کلی و اطلاعات راهنما" width="42%">
+</a>
+
+<a href="./Comp%20OpAmp%20Comparison%20Guide%20FA.jpg">
+<img src="./Comp%20OpAmp%20Comparison%20Guide%20FA.jpg" alt="تصویر مقایسه تقویت‌کننده‌های عملیاتی" width="82%">
+</a>
+
+<a href="./Ref%20OpAmp%20Comparison%20Guide%20FA.jpg">
+<img src="./Ref%20OpAmp%20Comparison%20Guide%20FA.jpg" alt="تصویر مرجع انتخاب Op-Amp" width="82%">
+</a>
+
+</div>
+
+*برای مشاهده جزئیات کامل، روی هر تصویر کلیک کنید یا فایل PDF را دریافت نمایید.*
+
+### پارامترهای کلیدی در مقایسه Op-Amp
+
+- **Input Offset Voltage (Vos):** آفست ورودی و خطای DC، به‌ویژه در مدارهای دقیق و بهره بالا.
+- **Input Bias / Offset Current:** جریان ورودی و خطای ناشی از مقاومت منبع یا شبکه فیدبک.
+- **Voltage Noise / Current Noise:** نویز ولتاژ و جریان؛ اثر امپدانس منبع و پهنای باند اندازه‌گیری را در نظر بگیرید.
+- **Gain-Bandwidth Product (GBW):** رابطه بهره حلقه‌بسته و پهنای باند قابل استفاده.
+- **Slew Rate:** محدودیت نرخ تغییر خروجی و احتمال اعوجاج در سیگنال‌های سریع یا دامنه بزرگ.
+- **Input Common-Mode Range:** محدوده ولتاژ مجاز ورودی در شرایط تغذیه موردنظر.
+- **Output Swing & Load Drive:** فاصله خروجی از ریل‌های تغذیه و توانایی راه‌اندازی بار مقاومتی یا خازنی.
+- **Supply Voltage & Quiescent Current:** محدوده تغذیه، جریان سکون و بودجه توان.
+- **Stability & Capacitive Load:** پایداری حلقه فیدبک، پاسخ گذرا و ملاحظات بار خازنی.
+- **Temperature Drift, Package & Availability:** تغییر مشخصات با دما، نوع پکیج و امکان تأمین قطعه.
+
+### نکات کاربردی انتخاب
+
+1. ابتدا الزامات مدار را مشخص کنید: دقت DC، پهنای باند، دامنه سیگنال، امپدانس منبع، تغذیه و بار خروجی.
+2. مشخصات را در شرایط واقعی کاربرد و در سراسر محدوده دمایی بررسی کنید؛ مقادیر Typical را با حدود تضمین‌شده Min/Max یکسان فرض نکنید.
+3. در مدارهای دقیق، خطای آفست، رانش دما، جریان بایاس و نویز را به‌صورت بودجه خطای کل زنجیره محاسبه کنید.
+4. در طراحی سریع، GBW و Slew Rate کافی نیستند؛ پایداری، settling time، بار، چیدمان PCB و توصیه‌های سازنده را نیز ارزیابی کنید.
+5. برای ورودی/خروجی Rail-to-Rail، محدوده واقعی عملکرد را در بار و ولتاژ تغذیه موردنظر از دیتاشیت استخراج کنید.
+6. Op-Amp را به‌جای Comparator در کاربردهای سوئیچینگ سریع انتخاب نکنید، مگر آنکه زمان بازیابی از اشباع، محدوده ورودی و سطح خروجی آن به‌طور مشخص بررسی شده باشد.
+
+### منابع تکمیلی
+
+- [Analog Devices — Operational Amplifier Inputs](https://www.analog.com/en/resources/design-notes/operational-amplifier-inputs.html): ساختارهای ورودی و ارتباط آن‌ها با آفست و جریان بایاس.
+- [Analog Devices — Choosing a Precision Amplifier Topology](https://www.analog.com/en/resources/technical-articles/choosing-precision-amplifier-topology.html): انتخاب توپولوژی تقویت در زنجیره اندازه‌گیری دقیق.
+- [Analog Devices — Amplifiers as Comparators?](https://www.analog.com/en/resources/analog-dialogue/articles/amplifiers-as-comparators.html): تفاوت کاربرد تقویت‌کننده عملیاتی و Comparator.
+- [Analog Devices University — Op-Amp Tutorials](https://developer.analog.com/docs/system-level/university/courses/tutorials/): منابع آموزشی درباره مشخصات، نویز، پهنای باند و خطاهای Op-Amp.
+
+### حقوق نشر و وضعیت سند
+
+این صفحه و سامان‌دهی منابع توسط **معمار الکترونیک صنعت (MES)** انجام شده است. فایل‌ها و تصاویر این پوشه برای معرفی و استفاده آموزشی/مرجع ارائه شده‌اند؛ حقوق اثر اصلی و هر محتوای متعلق به ناشر یا سازنده، تابع مجوز و شرایط همان صاحب اثر است. پیش از بازنشر عمومی، مجوز مربوطه را بررسی کنید.
 
 ---
 
@@ -71,55 +95,79 @@
 
 ## English
 
-This directory is dedicated to the **Operational Amplifier (Op-Amp) Comparison Guide**. It is intended to help analog engineers and circuit designers review device specifications, understand differences between op-amp families, and select suitable parts for a range of applications.
+This collection contains an operational-amplifier comparison guide, its Persian PDF edition, and supporting reference graphics. It is intended to help engineers review key specifications, compare device families, and select an op amp suited to their application.
 
-### Scope and Purpose
+### Files in This Collection
 
-Choosing an op-amp should not rely on bandwidth or supply voltage alone. Input offset voltage, bias current, noise, gain-bandwidth product, slew rate, input common-mode range, output drive capability, power consumption, and stability in the actual circuit also need to be considered.
-
-The guide may cover general-purpose, precision, low-noise, low-power, high-speed, and rail-to-rail input/output devices. Specifications should always be checked against the manufacturer's official datasheet and its stated test conditions.
-
-### Key Comparison Parameters
-
-- **Input Offset Voltage (Vos):** DC input error and its impact on accuracy
-- **Input Bias / Offset Current:** Input currents and their interaction with source resistance
-- **Input Voltage Noise / Current Noise:** Noise performance, especially with high-impedance sources
-- **Gain-Bandwidth Product (GBW):** Closed-loop bandwidth and frequency-response limits
-- **Slew Rate:** Output transition limits and dynamic signal distortion
-- **Input Common-Mode Range:** Valid input voltage range
-- **Output Swing & Load Drive:** Output range and load-driving capability
-- **Supply Voltage & Quiescent Current:** Supply requirements and power consumption
-- **Stability / Capacitive Load:** Loop stability and capacitive-load behavior
-- **Package, Temperature Range & Availability:** Package options, operating temperature, and sourcing considerations
-
-### Documents in This Collection
-
-Comparison files, specification tables, datasheets, supporting graphics, and example circuits related to this topic will be organized in this directory. Direct links will be added here as individual resources become available.
-
-| Resource | Description |
+| File | Description |
 |---|---|
-| Op-Amp Comparison Table | Comparison of key parameters for selected devices; a direct link will be added when the file is available |
-| Manufacturer Datasheets | Primary reference for operating limits, test conditions, and guaranteed specifications |
-| Application Circuits | Example amplifier, filter, buffer, and measurement circuits, when available |
+| [MES OpAmp Comparison Guide FA.pdf](./MES%20OpAmp%20Comparison%20Guide%20FA.pdf) | Complete Persian guide PDF |
+| [MES OpAmp Comparison Guide FA.jpg](./MES%20OpAmp%20Comparison%20Guide%20FA.jpg) | Guide cover and overview |
+| [Info OpAmp Comparison Guide FA.jpg](./Info%20OpAmp%20Comparison%20Guide%20FA.jpg) | Information graphic and topic overview |
+| [Comp OpAmp Comparison Guide FA.jpg](./Comp%20OpAmp%20Comparison%20Guide%20FA.jpg) | Comparison graphic for devices and parameters |
+| [Ref OpAmp Comparison Guide FA.jpg](./Ref%20OpAmp%20Comparison%20Guide%20FA.jpg) | Reference graphic and selection notes |
 
-### Device Selection Notes
+### Document and Graphic Preview
 
-- Review specifications under the intended operating conditions, including temperature, supply voltage, and closed-loop gain.
-- Do not treat typical values as guaranteed minimum or maximum limits.
-- For precision applications, consider offset, temperature drift, noise, and bias-current errors together with the rest of the signal chain.
-- In high-speed designs, GBW and slew rate are not sufficient by themselves; stability, transient response, output loading, and real-circuit behavior must also be assessed.
-- For capacitive loads and active filters, follow the manufacturer's recommendations for compensation and stability.
+<div align="center">
 
-### Source and Copyright
+<a href="./MES%20OpAmp%20Comparison%20Guide%20FA.jpg">
+<img src="./MES%20OpAmp%20Comparison%20Guide%20FA.jpg" alt="Op-Amp comparison guide cover" width="42%">
+</a>
 
-This guide structure and resource index are maintained by **Memar Electronic Sanat (MES)** for technical reference and organization. Copyright in original datasheets, graphics, and documents belongs to their respective manufacturers and publishers. Respect the original source's copyright and licensing terms when redistributing or using source files.
+<a href="./Info%20OpAmp%20Comparison%20Guide%20FA.jpg">
+<img src="./Info%20OpAmp%20Comparison%20Guide%20FA.jpg" alt="Guide overview infographic" width="42%">
+</a>
+
+<a href="./Comp%20OpAmp%20Comparison%20Guide%20FA.jpg">
+<img src="./Comp%20OpAmp%20Comparison%20Guide%20FA.jpg" alt="Operational amplifier comparison graphic" width="82%">
+</a>
+
+<a href="./Ref%20OpAmp%20Comparison%20Guide%20FA.jpg">
+<img src="./Ref%20OpAmp%20Comparison%20Guide%20FA.jpg" alt="Op-Amp selection reference graphic" width="82%">
+</a>
+
+</div>
+
+*Click any preview to open the full-size image, or download the PDF for the complete guide.*
+
+### Key Op-Amp Comparison Parameters
+
+- **Input Offset Voltage (Vos):** DC error, particularly relevant in precision and high-gain circuits.
+- **Input Bias / Offset Current:** Input current and its interaction with source and feedback resistances.
+- **Voltage Noise / Current Noise:** Noise contributions, including source impedance and measurement bandwidth.
+- **Gain-Bandwidth Product (GBW):** Closed-loop gain versus usable bandwidth.
+- **Slew Rate:** Output transition limit and potential distortion with fast or large-amplitude signals.
+- **Input Common-Mode Range:** Valid input voltage range under the intended supply conditions.
+- **Output Swing & Load Drive:** Output headroom and capability to drive resistive or capacitive loads.
+- **Supply Voltage & Quiescent Current:** Supply requirements and power budget.
+- **Stability & Capacitive Load:** Feedback-loop stability, transient response, and capacitive-load behavior.
+- **Temperature Drift, Package & Availability:** Temperature dependence, package options, and sourcing.
+
+### Practical Selection Checklist
+
+1. Define circuit requirements first: DC accuracy, bandwidth, signal range, source impedance, supply, and output load.
+2. Check specifications under actual operating conditions and across the required temperature range. Typical values are not guaranteed Min/Max limits.
+3. For precision circuits, calculate offset, drift, bias-current, and noise contributions as a total signal-chain error budget.
+4. For high-speed designs, GBW and slew rate are not enough; evaluate stability, settling time, loading, PCB layout, and manufacturer guidance.
+5. For rail-to-rail devices, verify the actual input and output operating range at the intended supply and load.
+6. Do not use an op amp as a fast switching comparator unless saturation recovery, input range, and output logic compatibility have been evaluated.
+
+### Further Reading
+
+- [Analog Devices — Operational Amplifier Inputs](https://www.analog.com/en/resources/design-notes/operational-amplifier-inputs.html): input architectures and their offset/bias-current tradeoffs.
+- [Analog Devices — Choosing a Precision Amplifier Topology](https://www.analog.com/en/resources/technical-articles/choosing-precision-amplifier-topology.html): amplifier topology selection in precision measurement chains.
+- [Analog Devices — Amplifiers as Comparators?](https://www.analog.com/en/resources/analog-dialogue/articles/amplifiers-as-comparators.html): differences between op amps and comparators.
+- [Analog Devices University — Op-Amp Tutorials](https://developer.analog.com/docs/system-level/university/courses/tutorials/): learning material on specifications, noise, bandwidth, and error sources.
+
+### Copyright and Document Status
+
+This page and resource organization are maintained by **Memar Electronic Sanat (MES)**. Files and graphics are provided for technical reference and educational context. Copyright and license terms for original publications or manufacturer content remain with their respective owners. Check applicable permissions before redistribution.
 
 ---
 
 <div align="center">
-
 <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/MES-Technical-Library/main/Images/GitHub-Assets/MES-Section-Header.svg" alt="MES section header" width="100%">
-
 </div>
 
 ## تهیه و تدوین
