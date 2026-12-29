@@ -26,8 +26,12 @@
 
 ### منابع موجود
 
-- [Op-Amp Comparison Guide](./OpAmp-Comparison-Guide/README.md): راهنمای فارسی مقایسه تقویت‌کننده‌های عملیاتی همراه با PDF، تصاویر مقایسه‌ای و نکات انتخاب قطعه.\n- [Precision Signal Conditioning — AN-1264](./Precision-Signal-Conditioning/README.md): طراحی زنجیره آماده‌سازی دقیق سیگنال برای اندازه‌گیری صنعتی با رزولوشن بالا؛ شامل مقاله اصلی، ترجمه فارسی MES و تصاویر راهنما.
-- [راهنمای مقایسه تقویت‌کننده‌های عملیاتی | Op-Amp Comparison Guide](./OpAmp-Comparison-Guide/README.md): مرجع مقایسه پارامترهای کلیدی Op-Amp و ملاحظات انتخاب قطعه در طراحی مدارهای آنالوگ.
+| ردیف | عنوان منبع | موضوع و کاربرد | محتوای موجود |
+|---:|---|---|---|
+| ۱ | [راهنمای جامع دسته‌بندی و انتخاب تقویت‌کننده‌های عملیاتی (Op-Amp)](./OpAmp-Comparison-Guide/README.md) | دسته‌بندی خانواده‌های Op-Amp، مقایسه پارامترهای تعیین‌کننده و انتخاب بر اساس کاربرد | راهنمای PDF فارسی، جلد، اینفوگرافیک، تصویر مقایسه و مرجع انتخاب |
+| ۲ | [آماده‌سازی دقیق سیگنال — Precision Signal Conditioning (AN-1264)](./Precision-Signal-Conditioning/README.md) | طراحی زنجیره آماده‌سازی سیگنال دقیق برای اندازه‌گیری صنعتی با رزولوشن بالا | سند اصلی AN-1264، ترجمه فارسی MES، تصاویر اطلاعاتی و پوستر |
+| ۳ | [ریپل، نویز و اعوجاج در مدارهای الکترونیکی](./Ripple-Noise-and-Distortion/README.md) | تفاوت ریپل، نویز و اعوجاج، منابع ایجاد، اندازه‌گیری و روش‌های کاهش | مقاله فارسی، PDF، چکیده، فهرست مطالب و تصاویر آموزشی |
+| ۴ | [مرجع جیبی مهندسی الکترونیک آنالوگ — Analog Engineer's Pocket Reference](./Analog%20Engineer's%20Pocket%20Reference/README.md) | مرجع سریع برای طراحی، تحلیل و عیب‌یابی مدارهای آنالوگ | نسخه اصلی انگلیسی، ترجمه فارسی چهارقسمتی، PDF و تصاویر پیش‌نمایش |
 
 <details open>
 <summary><strong>ریپل، نویز و اعوجاج در مدارهای الکترونیکی</strong> — MES-APR5-FA</summary>
@@ -109,8 +113,12 @@ This section collects practical analog-electronics resources for circuit analysi
 
 ### Available Resources
 
-- [Precision Signal Conditioning — AN-1264](./Precision-Signal-Conditioning/README.md): precision analog signal-chain design for high-resolution industrial measurement, including the original application note, MES Persian translation, and supporting graphics.
-- [Op-Amp Comparison Guide](./OpAmp-Comparison-Guide/README.md): a Persian guide PDF with cover, overview, comparison, and selection-reference graphics for operational amplifiers.
+| No. | Resource | Scope and Application | Available Content |
+|---:|---|---|---|
+| 1 | [Comprehensive Op-Amp Classification and Selection Guide](./OpAmp-Comparison-Guide/README.md) | Op-amp family classification, key specification comparison, and application-oriented selection | Persian guide PDF, cover, infographic, comparison graphic, and selection reference |
+| 2 | [Precision Signal Conditioning — AN-1264](./Precision-Signal-Conditioning/README.md) | Precision signal-chain design for high-resolution industrial measurement | Original AN-1264, MES Persian translation, information graphics, and poster |
+| 3 | [Ripple, Noise, and Distortion](./Ripple-Noise-and-Distortion/README.md) | Differences, sources, measurement, and mitigation of ripple, noise, and distortion | Persian article, PDF, abstract, contents, and supporting visuals |
+| 4 | [Analog Engineer's Pocket Reference](./Analog%20Engineer's%20Pocket%20Reference/README.md) | Quick reference for analog circuit design, analysis, and troubleshooting | Original English reference, four-part Persian edition, PDFs, and preview graphics |
 
 <details open>
 <summary><strong>Ripple, Noise, and Distortion in Electronic Circuits</strong> — MES-APR5-FA</summary>
